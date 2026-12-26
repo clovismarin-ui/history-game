@@ -1,5 +1,3 @@
-Here is the updated, concise, user-oriented `README.md`:
-
 ```markdown
 # History Game
 
