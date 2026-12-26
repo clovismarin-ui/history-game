@@ -4,10 +4,14 @@ from dataclasses import dataclass
 
 import pygame
 
-
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 IMAGES_DIR = os.path.join(BASE_DIR, "images")
 CREDITS_PATH = os.path.join(IMAGES_DIR, "credits.json")
+
+# CARDS
+WIDTH, HEIGHT = 1280, 720
+FPS = 60
+CARD_W, CARD_H = 240, 150
 
 # HEART
 HEART_FULL = (220, 50, 50)

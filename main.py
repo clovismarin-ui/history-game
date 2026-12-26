@@ -11,54 +11,56 @@ from cards import (
     BG_COLOR,
     Card,
     Event,
-    draw_card,
+    WIDTH,
+    HEIGHT,
+    FPS,
     draw_hearts,
-    draw_pile,
-    draw_timeline_arrow,
 )
+import menu
+import ui_classic
+import ui_incremental
+import ui_compare
 
 
-WIDTH, HEIGHT = 1280, 720
-FPS = 60
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+EVENT_FILES = [
+    os.path.join(DATA_DIR, "people.json"),
+    os.path.join(DATA_DIR, "inventions.json"),
+    os.path.join(DATA_DIR, "general.json"),
+]
 
-CARD_W, CARD_H = 240, 150
-FOCUS_CARD_W, FOCUS_CARD_H = 264, 165
-NEIGHBOR_DX = 275
+MIN_YEAR_SPREAD = 600
+OLD_DATE_THRESHOLD = 1000
+RECENT_DATE_THRESHOLD = 1800
+OLD_DATE_GAP_FACTOR = 2.5
 
-# Classic mode spacing
-MIN_YEAR_SPREAD = 600         # base gap between two events in a round = MIN_YEAR_SPREAD / round_size
-OLD_DATE_THRESHOLD = 1000     # dates strictly before this year require a larger gap
-RECENT_DATE_THRESHOLD = 1800  # if both dates are at/after this year, allow a tighter gap
-OLD_DATE_GAP_FACTOR = 2.5     # multiplier / divisor for the adjusted gap
+INC_GAP_OLD = 250
+INC_GAP_MID = 80
+INC_GAP_RECENT = 30
 
-# Incremental mode spacing
-INC_GAP_OLD = 250             # gap for events older than 1000
-INC_GAP_MID = 80              # gap for events between 1000 and 1800
-INC_GAP_RECENT = 30           # gap for events at/after 1800
-
-# Compare mode
-COMPARE_MIN_GAP = 25          # minimum gap in years between the two cards
+COMPARE_MIN_GAP = 25
 
 
-def load_events(path: str) -> list[Event]:
-    with open(path, "r", encoding="utf-8") as f:
-        raw = json.load(f)
-
+def load_events() -> list[Event]:
     events = []
     seen_ids = set()
-    for item in raw:
-        ev = Event(
-            id=item["id"],
-            label=item["label"],
-            sort_year=int(item["sort_year"]),
-            date_display=item["date_display"],
-            category=item["category"],
-            wikipedia_url=item["wikipedia_url"],
-        )
-        if ev.id in seen_ids:
-            raise ValueError(f"Duplicate event id: {ev.id}")
-        seen_ids.add(ev.id)
-        events.append(ev)
+    for path in EVENT_FILES:
+        with open(path, "r", encoding="utf-8") as f:
+            raw = json.load(f)
+        for item in raw:
+            ev = Event(
+                id=item["id"],
+                label=item["label"],
+                sort_year=int(item["sort_year"]),
+                date_display=item["date_display"],
+                category=item["category"],
+                wikipedia_url=item["wikipedia_url"],
+            )
+            if ev.id in seen_ids:
+                continue
+            seen_ids.add(ev.id)
+            events.append(ev)
     return events
 
 
@@ -68,8 +70,9 @@ class Game:
         self.all_events = all_events
         self.fonts = fonts
 
+        self.menu = menu.Menu()
         self.state = "MENU"
-        self.mode = None  # "classic", "incremental", "compare"
+        self.mode = None
 
         self.used_ids = set()
         self.round_num = 1
@@ -91,8 +94,6 @@ class Game:
         self.insert_index = 0
 
         self.run_start_time = time.time()
-
-    # ---------- Game setup / modes ----------
 
     def remaining_events(self):
         return [e for e in self.all_events if e.id not in self.used_ids]
@@ -351,18 +352,17 @@ class Game:
             self.handle_gameover_key(event.key)
 
     def handle_menu_key(self, key):
-        if key == pygame.K_a:
-            self.start_new_run("classic")
-        elif key == pygame.K_b:
-            self.start_new_run("incremental")
-        elif key == pygame.K_c:
-            self.start_new_run("compare")
+        chosen = self.menu.handle_key(key)
+        if chosen:
+            self.start_new_run(chosen)
 
     def handle_guessing_key(self, key):
         if self.mode == "classic":
             self._handle_classic_guessing_key(key)
-        else:
+        elif self.mode == "incremental":
             self._handle_incremental_guessing_key(key)
+        elif self.mode == "compare":
+            self._handle_compare_guessing_key(key)
 
     def _handle_classic_guessing_key(self, key):
         if key == pygame.K_LEFT:
@@ -393,33 +393,38 @@ class Game:
 
     def _handle_incremental_guessing_key(self, key):
         if key == pygame.K_LEFT:
-            if self.focus_index > 0:
-                i = self.focus_index
-                self.cards[i], self.cards[i - 1] = self.cards[i - 1], self.cards[i]
-                self.focus_index -= 1
+            if self.insert_index > 0:
                 self.insert_index -= 1
-
+                self._rebuild_incremental_cards()
         elif key == pygame.K_RIGHT:
-            if self.focus_index < len(self.cards) - 1:
-                i = self.focus_index
-                self.cards[i], self.cards[i + 1] = self.cards[i + 1], self.cards[i]
-                self.focus_index += 1
+            if self.insert_index < len(self.timeline):
                 self.insert_index += 1
+                self._rebuild_incremental_cards()
+        elif key in (pygame.K_RETURN, pygame.K_KP_ENTER):
+            self.submit_order()
 
+    def _handle_compare_guessing_key(self, key):
+        if key in (pygame.K_LEFT, pygame.K_RIGHT, pygame.K_SPACE):
+            self.cards[0], self.cards[1] = self.cards[1], self.cards[0]
         elif key in (pygame.K_RETURN, pygame.K_KP_ENTER):
             self.submit_order()
 
     def handle_revealing_key(self, key):
-        if key == pygame.K_LEFT:
-            if self.focus_index > 0:
-                self.focus_index -= 1
-        elif key == pygame.K_RIGHT:
-            if self.focus_index < len(self.cards) - 1:
-                self.focus_index += 1
-        elif key == pygame.K_w:
-            url = self.cards[self.focus_index].event.wikipedia_url
+        if key == pygame.K_w:
+            if self.mode == "incremental":
+                url = self.new_event.wikipedia_url if self.new_event else ""
+            else:
+                url = self.cards[self.focus_index].event.wikipedia_url
             if url:
                 webbrowser.open(url)
+            return
+
+        if key == pygame.K_LEFT:
+            if self.mode == "classic" and self.focus_index > 0:
+                self.focus_index -= 1
+        elif key == pygame.K_RIGHT:
+            if self.mode == "classic" and self.focus_index < len(self.cards) - 1:
+                self.focus_index += 1
         elif key in (pygame.K_RETURN, pygame.K_KP_ENTER, pygame.K_SPACE):
             if not self.round_passed and self.hearts <= 0:
                 self.state = "GAME_OVER"
@@ -431,13 +436,10 @@ class Game:
                     self.round_num += 1
                     self.round_size += 1
                 self.start_classic_round()
-
             elif self.mode == "compare":
                 self.round_num += 1
                 self.start_compare_round()
-
-            else:  # incremental
-                # Add the card to the timeline whether it was right or wrong
+            else:
                 self.timeline.append(self.new_event)
                 self.timeline.sort(key=lambda e: e.sort_year)
                 self.start_incremental_turn()
@@ -446,11 +448,13 @@ class Game:
         if key in (pygame.K_RETURN, pygame.K_KP_ENTER):
             self.state = "MENU"
             self.mode = None
+            self.menu = menu.Menu()
         elif key == pygame.K_r:
             self.start_new_run(self.mode)
         elif key == pygame.K_m:
             self.state = "MENU"
             self.mode = None
+            self.menu = menu.Menu()
 
     # ---------- Scoring ----------
 
@@ -516,53 +520,21 @@ class Game:
         self.screen.fill(BG_COLOR)
 
         if self.state == "MENU":
-            self.draw_menu()
+            self.menu.draw(self.screen, self.fonts)
         else:
             self.draw_hud()
 
             if self.state in ("GUESSING", "REVEALING"):
-                self.draw_lens()
-                draw_timeline_arrow(
-                    self.screen, WIDTH, HEIGHT - 78, self.fonts["hud_small"]
-                )
-                self.draw_instructions()
+                if self.mode == "classic":
+                    ui_classic.draw(self.screen, self, self.fonts)
+                elif self.mode == "incremental":
+                    ui_incremental.draw(self.screen, self, self.fonts)
+                elif self.mode == "compare":
+                    ui_compare.draw(self.screen, self, self.fonts)
             elif self.state == "GAME_OVER":
                 self.draw_gameover()
 
         pygame.display.flip()
-
-    def draw_menu(self):
-        cx = WIDTH // 2
-
-        title_surf = self.fonts["title"].render("History-Game", True, (235, 235, 240))
-        title_rect = title_surf.get_rect(center=(cx, 170))
-        self.screen.blit(title_surf, title_rect)
-
-        opt_a = self.fonts["banner"].render("[A]  Classic", True, (255, 205, 60))
-        self.screen.blit(opt_a, opt_a.get_rect(center=(cx, 290)))
-        desc_a = self.fonts["hud_small"].render(
-            "Sort a new set of cards each round", True, (170, 175, 190)
-        )
-        self.screen.blit(desc_a, desc_a.get_rect(center=(cx, 330)))
-
-        opt_b = self.fonts["banner"].render("[B]  Incremental", True, (80, 180, 255))
-        self.screen.blit(opt_b, opt_b.get_rect(center=(cx, 410)))
-        desc_b = self.fonts["hud_small"].render(
-            "Place one new event into your growing timeline", True, (170, 175, 190)
-        )
-        self.screen.blit(desc_b, desc_b.get_rect(center=(cx, 450)))
-
-        opt_c = self.fonts["banner"].render("[C]  Compare", True, (120, 225, 140))
-        self.screen.blit(opt_c, opt_c.get_rect(center=(cx, 530)))
-        desc_c = self.fonts["hud_small"].render(
-            "Two cards: which one came first?", True, (170, 175, 190)
-        )
-        self.screen.blit(desc_c, desc_c.get_rect(center=(cx, 570)))
-
-        hint = self.fonts["hud_small"].render(
-            "Press A, B or C to start     Esc: quit", True, (140, 145, 160)
-        )
-        self.screen.blit(hint, hint.get_rect(center=(cx, HEIGHT - 60)))
 
     def draw_hud(self):
         font = self.fonts["hud"]
@@ -594,111 +566,6 @@ class Game:
         score_text = f"Score: {self.score}"
         surf = font.render(score_text, True, (235, 235, 240))
         rect = surf.get_rect(topright=(WIDTH - 28, 22))
-        self.screen.blit(surf, rect)
-
-    def draw_lens(self):
-        cx = WIDTH // 2
-        cy = HEIGHT // 2 + 10
-
-        n = len(self.cards)
-        fi = self.focus_index
-
-        left_count = max(0, fi - 1)
-        right_count = max(0, n - 2 - fi)
-
-        draw_pile(self.screen, 95, cy, left_count, self.fonts["pile_count"])
-        draw_pile(self.screen, WIDTH - 95, cy, right_count, self.fonts["pile_count"])
-
-        reveal = self.state == "REVEALING"
-
-        if fi > 0:
-            draw_card(
-                self.screen,
-                self.cards[fi - 1],
-                cx - NEIGHBOR_DX,
-                cy,
-                self.fonts["card"],
-                self.fonts["date"],
-                card_w=CARD_W,
-                card_h=CARD_H,
-                focused=False,
-                held=False,
-                reveal=reveal,
-            )
-
-        if fi < n - 1:
-            draw_card(
-                self.screen,
-                self.cards[fi + 1],
-                cx + NEIGHBOR_DX,
-                cy,
-                self.fonts["card"],
-                self.fonts["date"],
-                card_w=CARD_W,
-                card_h=CARD_H,
-                focused=False,
-                held=False,
-                reveal=reveal,
-            )
-
-        draw_card(
-            self.screen,
-            self.cards[fi],
-            cx,
-            cy,
-            self.fonts["card_focus"],
-            self.fonts["date_focus"],
-            card_w=FOCUS_CARD_W,
-            card_h=FOCUS_CARD_H,
-            focused=True,
-            held=self.held and not reveal,
-            reveal=reveal,
-        )
-
-        if reveal:
-            if self.round_passed:
-                if self.mode in ("incremental", "compare"):
-                    msg = "Correct! +1 point — press Enter"
-                else:
-                    msg = f"Correct! +{self.round_points} points — press Enter"
-                color = (120, 225, 140)
-            elif self.hearts <= 0:
-                msg = "Incorrect — no hearts left — press Enter"
-                color = (245, 110, 110)
-            else:
-                msg = "Incorrect — lost a heart — press Enter"
-                color = (245, 110, 110)
-            font = self.fonts["banner"]
-        else:
-            if self.mode == "incremental":
-                msg = "Place the event in its correct chronological slot"
-            elif self.mode == "compare":
-                msg = "Put the earlier event on the left"
-            else:
-                msg = "Order these events in chronological order"
-            color = (150, 155, 170)
-            font = self.fonts["hud"]
-
-        surf = font.render(msg, True, color)
-        rect = surf.get_rect(center=(WIDTH // 2, 165))
-        self.screen.blit(surf, rect)
-
-    def draw_instructions(self):
-        font = self.fonts["hud_small"]
-        if self.state == "GUESSING":
-            if self.mode == "incremental":
-                text = "←/→: move the new event   Enter: place   Esc: quit"
-            elif self.mode == "compare":
-                text = "←/→: swap the two cards   Enter: submit   Esc: quit"
-            elif self.held:
-                text = "HOLDING CARD  —  ←/→: move card   Space: drop   Enter: submit   Esc: quit"
-            else:
-                text = "←/→: browse   Space: pick up   Enter: submit   Esc: quit"
-        else:
-            text = "REVEAL  —  ←/→: scroll cards   W: open Wikipedia   Enter/Space: continue"
-
-        surf = font.render(text, True, (150, 155, 170))
-        rect = surf.get_rect(center=(WIDTH // 2, HEIGHT - 30))
         self.screen.blit(surf, rect)
 
     def draw_gameover(self):
@@ -733,7 +600,6 @@ class Game:
         d_rect = detail_surf.get_rect(center=(cx, cy + 45))
         self.screen.blit(detail_surf, d_rect)
 
-        # Playtime
         elapsed = max(0, int(time.time() - self.run_start_time))
         hours, rem = divmod(elapsed, 3600)
         minutes, seconds = divmod(rem, 60)
@@ -757,9 +623,7 @@ class Game:
 
 
 def main():
-    base_dir = os.path.dirname(os.path.abspath(__file__))
-    events_path = os.path.join(base_dir, "events.json")
-    all_events = load_events(events_path)
+    all_events = load_events()
 
     pygame.init()
     screen = pygame.display.set_mode((WIDTH, HEIGHT))

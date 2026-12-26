@@ -1,9 +1,10 @@
 """
 Automatic image fetcher for History Game.
 
-Reads events.json, queries the MediaWiki API for each event's Wikipedia lead
-image, downloads a ~640px thumbnail into images/<event_id>.<ext>, and writes
-images/credits.json with attribution metadata.
+Reads data/people.json, data/inventions.json, and data/general.json, queries
+the MediaWiki API for each event's Wikipedia lead image, downloads a ~640px
+thumbnail into images/<event_id>.<ext>, and writes images/credits.json with
+attribution metadata.
 
 Usage:
     python fetch_images.py           # fetch missing images / missing credits
@@ -25,7 +26,12 @@ from email.utils import parsedate_to_datetime
 
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-EVENTS_PATH = os.path.join(BASE_DIR, "events.json")
+DATA_DIR = os.path.join(BASE_DIR, "data")
+EVENT_FILES = [
+    os.path.join(DATA_DIR, "people.json"),
+    os.path.join(DATA_DIR, "inventions.json"),
+    os.path.join(DATA_DIR, "general.json"),
+]
 IMAGES_DIR = os.path.join(BASE_DIR, "images")
 CREDITS_PATH = os.path.join(IMAGES_DIR, "credits.json")
 
@@ -237,15 +243,39 @@ def find_existing_image(event_id: str) -> str | None:
     return None
 
 
+def load_all_events() -> list[dict]:
+    """Load and merge events from data/people.json, inventions.json, general.json."""
+    all_events = []
+    seen_ids = set()
+
+    for path in EVENT_FILES:
+        if not os.path.exists(path):
+            print(f"WARNING: {path} not found, skipping")
+            continue
+
+        with open(path, "r", encoding="utf-8") as f:
+            events = json.load(f)
+
+        for e in events:
+            eid = e.get("id")
+            if eid in seen_ids:
+                print(f"WARNING: duplicate id '{eid}' in {os.path.basename(path)}, skipping")
+                continue
+            seen_ids.add(eid)
+            all_events.append(e)
+
+    return all_events
+
+
 def main():
     force = "--force" in sys.argv
 
-    if not os.path.exists(EVENTS_PATH):
-        print(f"events.json not found at {EVENTS_PATH}")
-        sys.exit(1)
+    for path in EVENT_FILES:
+        if not os.path.exists(path):
+            print(f"Missing data file: {path}")
+            sys.exit(1)
 
-    with open(EVENTS_PATH, "r", encoding="utf-8") as f:
-        events = json.load(f)
+    events = load_all_events()
 
     os.makedirs(IMAGES_DIR, exist_ok=True)
 
@@ -270,13 +300,11 @@ def main():
 
         if existing:
             existing_credit = credits.get(event_id) or {}
-            # If image exists and credit looks complete, skip
             if existing_credit.get("license") and existing_credit.get("file"):
                 print(f"[{i}/{len(events)}] {event_id}: already exists, skipping")
                 success += 1
                 continue
 
-            # Image exists but license metadata missing -> re-fetch metadata only
             if not title:
                 print(f"[{i}/{len(events)}] {event_id}: image exists, no title for metadata")
                 success += 1
