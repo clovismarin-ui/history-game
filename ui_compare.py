@@ -49,6 +49,9 @@ def draw(screen, game, fonts):
         if game.round_passed:
             msg = "Correct! +1 point — press Enter"
             color = (120, 225, 140)
+        elif game.unlimited:
+            msg = "Incorrect — press Enter for next pair"
+            color = (245, 110, 110)
         elif game.hearts <= 0:
             msg = "Incorrect — no hearts left — press Enter"
             color = (245, 110, 110)

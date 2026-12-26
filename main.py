@@ -24,11 +24,11 @@ import ui_compare
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
-EVENT_FILES = [
-    os.path.join(DATA_DIR, "people.json"),
-    os.path.join(DATA_DIR, "inventions.json"),
-    os.path.join(DATA_DIR, "general.json"),
-]
+EVENT_GROUPS = {
+    "people": os.path.join(DATA_DIR, "people.json"),
+    "inventions": os.path.join(DATA_DIR, "inventions.json"),
+    "general": os.path.join(DATA_DIR, "general.json"),
+}
 
 MIN_YEAR_SPREAD = 600
 OLD_DATE_THRESHOLD = 1000
@@ -42,12 +42,15 @@ INC_GAP_RECENT = 30
 COMPARE_MIN_GAP = 25
 
 
-def load_events() -> list[Event]:
-    events = []
+def load_events_by_group() -> dict[str, list[Event]]:
+    groups = {}
     seen_ids = set()
-    for path in EVENT_FILES:
+
+    for group, path in EVENT_GROUPS.items():
         with open(path, "r", encoding="utf-8") as f:
             raw = json.load(f)
+
+        events = []
         for item in raw:
             ev = Event(
                 id=item["id"],
@@ -61,18 +64,28 @@ def load_events() -> list[Event]:
                 continue
             seen_ids.add(ev.id)
             events.append(ev)
-    return events
+        groups[group] = events
+
+    return groups
 
 
 class Game:
-    def __init__(self, screen, all_events, fonts):
+    def __init__(self, screen, events_by_group: dict[str, list[Event]], fonts):
         self.screen = screen
-        self.all_events = all_events
+        self.events_by_group = events_by_group
         self.fonts = fonts
 
         self.menu = menu.Menu()
+        self.setup_menu: menu.SetupMenu | None = None
+        self.pending_mode: str | None = None
+
         self.state = "MENU"
         self.mode = None
+
+        # Run configuration (preserved across R-restart)
+        self.selected_groups = ["people", "inventions", "general"]
+        self.unlimited = False
+        self.active_events: list[Event] = []
 
         self.used_ids = set()
         self.round_num = 1
@@ -97,10 +110,19 @@ class Game:
         self.run_end_time = None
 
     def remaining_events(self):
-        return [e for e in self.all_events if e.id not in self.used_ids]
+        return [e for e in self.active_events if e.id not in self.used_ids]
 
-    def start_new_run(self, mode: str):
+    def start_new_run(self, mode: str, selected_groups=None, unlimited=None):
         self.mode = mode
+        if selected_groups is not None:
+            self.selected_groups = list(selected_groups)
+        if unlimited is not None:
+            self.unlimited = bool(unlimited)
+
+        self.active_events = []
+        for g in self.selected_groups:
+            self.active_events.extend(self.events_by_group.get(g, []))
+
         self.used_ids = set()
         self.round_num = 1
         self.round_size = 2
@@ -112,6 +134,7 @@ class Game:
         self.new_event = None
         self.insert_index = 0
         self.run_start_time = time.time()
+        self.run_end_time = None
 
         if mode == "classic":
             self.start_classic_round()
@@ -324,7 +347,8 @@ class Game:
         else:
             self.round_points = 0
             self.round_passed = False
-            self.hearts -= 1
+            if not self.unlimited:
+                self.hearts -= 1
 
         self.focus_index = 0
         self.state = "REVEALING"
@@ -340,11 +364,19 @@ class Game:
             return
 
         if event.key == pygame.K_ESCAPE:
+            if self.state == "SETUP":
+                self.state = "MENU"
+                self.menu = menu.Menu()
+                self.setup_menu = None
+                self.pending_mode = None
+                return
             pygame.quit()
             sys.exit()
 
         if self.state == "MENU":
             self.handle_menu_key(event.key)
+        elif self.state == "SETUP":
+            self.handle_setup_key(event.key)
         elif self.state == "GUESSING":
             self.handle_guessing_key(event.key)
         elif self.state == "REVEALING":
@@ -355,7 +387,24 @@ class Game:
     def handle_menu_key(self, key):
         chosen = self.menu.handle_key(key)
         if chosen:
-            self.start_new_run(chosen)
+            self.pending_mode = chosen
+            self.setup_menu = menu.SetupMenu(chosen)
+            self.state = "SETUP"
+
+    def handle_setup_key(self, key):
+        action = self.setup_menu.handle_key(key)
+        if action == "BACK":
+            self.state = "MENU"
+            self.menu = menu.Menu()
+            self.setup_menu = None
+            self.pending_mode = None
+        elif action == "START":
+            groups = self.setup_menu.selected_groups()
+            unlimited = self.setup_menu.unlimited()
+            mode = self.pending_mode
+            self.setup_menu = None
+            self.pending_mode = None
+            self.start_new_run(mode, selected_groups=groups, unlimited=unlimited)
 
     def handle_guessing_key(self, key):
         if self.mode == "classic":
@@ -427,7 +476,7 @@ class Game:
             if self.mode == "classic" and self.focus_index < len(self.cards) - 1:
                 self.focus_index += 1
         elif key in (pygame.K_RETURN, pygame.K_KP_ENTER, pygame.K_SPACE):
-            if not self.round_passed and self.hearts <= 0:
+            if not self.round_passed and not self.unlimited and self.hearts <= 0:
                 self.state = "GAME_OVER"
                 self.victory = False
                 return
@@ -483,7 +532,7 @@ class Game:
         self.score += self.round_points
         self.round_passed = len(incorrect_indices) == 0
 
-        if not self.round_passed:
+        if not self.round_passed and not self.unlimited:
             self.hearts -= 1
 
         self.focus_index = 0
@@ -503,7 +552,8 @@ class Game:
             self.round_points = 1
             self.round_passed = True
         else:
-            self.hearts -= 1
+            if not self.unlimited:
+                self.hearts -= 1
             self.round_points = 0
             self.round_passed = False
             self.cards[self.insert_index].is_incorrect = True
@@ -518,6 +568,8 @@ class Game:
 
         if self.state == "MENU":
             self.menu.draw(self.screen, self.fonts)
+        elif self.state == "SETUP":
+            self.setup_menu.draw(self.screen, self.fonts)
         else:
             if self.state == "GAME_OVER" and self.run_end_time is None:
                 self.run_end_time = time.time()
@@ -536,8 +588,6 @@ class Game:
 
         pygame.display.flip()
 
-        pygame.display.flip()
-
     def draw_hud(self):
         font = self.fonts["hud"]
 
@@ -551,19 +601,23 @@ class Game:
             surf = font.render(left_text, True, (235, 235, 240))
             self.screen.blit(surf, (28, 22))
 
-            heart_size = 96
-            heart_spacing = 128
-            total_width = (self.max_hearts - 1) * heart_spacing + heart_size
-            hearts_x = (WIDTH - total_width) // 2
-            draw_hearts(
-                self.screen,
-                self.hearts,
-                self.max_hearts,
-                hearts_x,
-                48,
-                size=heart_size,
-                spacing=heart_spacing,
-            )
+            if self.unlimited:
+                unlim_surf = font.render("UNLIMITED", True, (80, 180, 255))
+                self.screen.blit(unlim_surf, unlim_surf.get_rect(center=(WIDTH // 2, 85)))
+            else:
+                heart_size = 96
+                heart_spacing = 128
+                total_width = (self.max_hearts - 1) * heart_spacing + heart_size
+                hearts_x = (WIDTH - total_width) // 2
+                draw_hearts(
+                    self.screen,
+                    self.hearts,
+                    self.max_hearts,
+                    hearts_x,
+                    48,
+                    size=heart_size,
+                    spacing=heart_spacing,
+                )
 
         score_text = f"Score: {self.score}"
         surf = font.render(score_text, True, (235, 235, 240))
@@ -626,7 +680,7 @@ class Game:
 
 
 def main():
-    all_events = load_events()
+    events_by_group = load_events_by_group()
 
     pygame.init()
     screen = pygame.display.set_mode((WIDTH, HEIGHT))
@@ -645,7 +699,7 @@ def main():
         "title": pygame.font.Font(None, 72),
     }
 
-    game = Game(screen, all_events, fonts)
+    game = Game(screen, events_by_group, fonts)
 
     running = True
     while running:

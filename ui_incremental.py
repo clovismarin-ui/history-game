@@ -13,7 +13,7 @@ from cards import (
 SPACING = 28
 GAP_EXTRA = 40
 LINE_Y = HEIGHT // 2 + 115      # 475
-FLOAT_Y = LINE_Y - CARD_H - 28  # 297 (half of previous 55px gap)
+FLOAT_Y = LINE_Y - CARD_H - 28  # 297
 
 
 def draw(screen, game, fonts):
@@ -82,6 +82,9 @@ def draw(screen, game, fonts):
         if game.round_passed:
             msg = "Correct! +1 point — press Enter"
             color = (120, 225, 140)
+        elif game.unlimited:
+            msg = "Incorrect — press Enter to continue"
+            color = (245, 110, 110)
         elif game.hearts <= 0:
             msg = "Incorrect — no hearts left — press Enter"
             color = (245, 110, 110)
