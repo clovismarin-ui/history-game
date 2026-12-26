@@ -1,0 +1,4264 @@
+[
+  {
+    "id": "socrates_execution",
+    "label": "Trial and execution of Socrates",
+    "sort_year": -399,
+    "date_display": "399 BC",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Socrates"
+  },
+  {
+    "id": "second_temple_destruction",
+    "label": "Destruction of the Second Temple in Jerusalem",
+    "sort_year": 70,
+    "date_display": "70 CE",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)"
+  },
+  {
+    "id": "edict_of_milan",
+    "label": "Edict of Milan",
+    "sort_year": 313,
+    "date_display": "February 313",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Edict_of_Milan"
+  },
+  {
+    "id": "first_council_nicaea",
+    "label": "First Council of Nicaea",
+    "sort_year": 325,
+    "date_display": "20 May 325",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
+  },
+  {
+    "id": "council_of_chalcedon",
+    "label": "Council of Chalcedon",
+    "sort_year": 451,
+    "date_display": "8 October 451",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Council_of_Chalcedon"
+  },
+  {
+    "id": "hegira",
+    "label": "Hegira (Muhammad's migration to Medina)",
+    "sort_year": 622,
+    "date_display": "622 CE",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hegira"
+  },
+  {
+    "id": "conquest_of_mecca",
+    "label": "Conquest of Mecca",
+    "sort_year": 630,
+    "date_display": "11 January 630",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Conquest_of_Mecca"
+  },
+  {
+    "id": "charlemagne_coronation",
+    "label": "Coronation of Charlemagne as Emperor",
+    "sort_year": 800,
+    "date_display": "25 December 800",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Charlemagne"
+  },
+  {
+    "id": "east_west_schism",
+    "label": "East–West Schism",
+    "sort_year": 1054,
+    "date_display": "16 July 1054",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/East%E2%80%93West_Schism"
+  },
+  {
+    "id": "council_of_clermont",
+    "label": "Council of Clermont proclaims the First Crusade",
+    "sort_year": 1095,
+    "date_display": "27 November 1095",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Council_of_Clermont"
+  },
+  {
+    "id": "luther_95_theses",
+    "label": "Martin Luther posts the Ninety-five Theses",
+    "sort_year": 1517,
+    "date_display": "31 October 1517",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ninety-five_Theses"
+  },
+  {
+    "id": "diet_of_worms",
+    "label": "Diet of Worms",
+    "sort_year": 1521,
+    "date_display": "18 April 1521",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Diet_of_Worms"
+  },
+  {
+    "id": "council_of_trent",
+    "label": "Council of Trent convenes",
+    "sort_year": 1545,
+    "date_display": "13 December 1545",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Council_of_Trent"
+  },
+  {
+    "id": "st_bartholomew_massacre",
+    "label": "St. Bartholomew's Day massacre",
+    "sort_year": 1572,
+    "date_display": "24 August 1572",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre"
+  },
+  {
+    "id": "king_james_bible",
+    "label": "Publication of the King James Bible",
+    "sort_year": 1611,
+    "date_display": "1611",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/King_James_Version"
+  },
+  {
+    "id": "encyclopedie_first_volume",
+    "label": "Publication of the first Encyclopédie volume",
+    "sort_year": 1751,
+    "date_display": "1751",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Encyclop%C3%A9die"
+  },
+  {
+    "id": "social_contract",
+    "label": "Publication of Rousseau's The Social Contract",
+    "sort_year": 1762,
+    "date_display": "1762",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Social_Contract"
+  },
+  {
+    "id": "wealth_of_nations",
+    "label": "Publication of Adam Smith's The Wealth of Nations",
+    "sort_year": 1776,
+    "date_display": "9 March 1776",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Wealth_of_Nations"
+  },
+  {
+    "id": "critique_of_pure_reason",
+    "label": "Publication of Kant's Critique of Pure Reason",
+    "sort_year": 1781,
+    "date_display": "1781",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Critique_of_Pure_Reason"
+  },
+  {
+    "id": "vindication_rights_of_woman",
+    "label": "Publication of Wollstonecraft's A Vindication of the Rights of Woman",
+    "sort_year": 1792,
+    "date_display": "1792",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/A_Vindication_of_the_Rights_of_Woman"
+  },
+  {
+    "id": "lds_church_founded",
+    "label": "Founding of the Church of Jesus Christ of Latter-day Saints",
+    "sort_year": 1830,
+    "date_display": "6 April 1830",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Church_of_Jesus_Christ_of_Latter-day_Saints"
+  },
+  {
+    "id": "communist_manifesto",
+    "label": "Publication of The Communist Manifesto",
+    "sort_year": 1848,
+    "date_display": "21 February 1848",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+  },
+  {
+    "id": "das_kapital_vol1",
+    "label": "Publication of Marx's Das Kapital (Volume I)",
+    "sort_year": 1867,
+    "date_display": "14 September 1867",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Das_Kapital"
+  },
+  {
+    "id": "second_vatican_council",
+    "label": "Opening of the Second Vatican Council",
+    "sort_year": 1962,
+    "date_display": "11 October 1962",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Second_Vatican_Council"
+  },
+  {
+    "id": "iranian_revolution",
+    "label": "Iranian Revolution",
+    "sort_year": 1979,
+    "date_display": "11 February 1979",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iranian_Revolution"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "parthenon_completed",
+    "label": "Completion of the Parthenon",
+    "sort_year": -438,
+    "date_display": "438 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Parthenon"
+  },
+  {
+    "id": "colosseum_inaugurated",
+    "label": "Inauguration of the Colosseum",
+    "sort_year": 80,
+    "date_display": "80 CE",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Colosseum"
+  },
+  {
+    "id": "hagia_sophia_completed",
+    "label": "Completion of Hagia Sophia",
+    "sort_year": 537,
+    "date_display": "27 December 537",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  },
+  {
+    "id": "dome_of_the_rock_completed",
+    "label": "Completion of the Dome of the Rock",
+    "sort_year": 691,
+    "date_display": "691 CE",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dome_of_the_Rock"
+  },
+  {
+    "id": "chartres_cathedral_consecrated",
+    "label": "Consecration of Chartres Cathedral",
+    "sort_year": 1260,
+    "date_display": "1260",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chartres_Cathedral"
+  },
+  {
+    "id": "florence_cathedral_dome_consecrated",
+    "label": "Consecration of Florence Cathedral and its dome",
+    "sort_year": 1436,
+    "date_display": "25 March 1436",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+  },
+  {
+    "id": "st_peters_basilica_consecrated",
+    "label": "Consecration of St. Peter's Basilica",
+    "sort_year": 1626,
+    "date_display": "18 November 1626",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica"
+  },
+  {
+    "id": "taj_mahal_completed",
+    "label": "Completion of the Taj Mahal",
+    "sort_year": 1653,
+    "date_display": "1653",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+  },
+  {
+    "id": "hall_of_mirrors_versailles_completed",
+    "label": "Completion of the Hall of Mirrors at Versailles",
+    "sort_year": 1684,
+    "date_display": "1684",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hall_of_Mirrors"
+  },
+  {
+    "id": "st_pauls_cathedral_consecrated",
+    "label": "Consecration of St Paul's Cathedral",
+    "sort_year": 1711,
+    "date_display": "2 December 1711",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral"
+  },
+  {
+    "id": "brandenburg_gate_completed",
+    "label": "Completion of the Brandenburg Gate",
+    "sort_year": 1791,
+    "date_display": "6 August 1791",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Brandenburg_Gate"
+  },
+  {
+    "id": "white_house_completed",
+    "label": "Completion and first occupancy of the White House",
+    "sort_year": 1800,
+    "date_display": "1 November 1800",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/White_House"
+  },
+  {
+    "id": "arc_de_triomphe_completed",
+    "label": "Completion of the Arc de Triomphe",
+    "sort_year": 1836,
+    "date_display": "29 July 1836",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+  },
+  {
+    "id": "elizabeth_tower_completed",
+    "label": "Completion of the Elizabeth Tower (Big Ben)",
+    "sort_year": 1859,
+    "date_display": "31 May 1859",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Elizabeth_Tower"
+  },
+  {
+    "id": "suez_canal_opened",
+    "label": "Opening of the Suez Canal",
+    "sort_year": 1869,
+    "date_display": "17 November 1869",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Suez_Canal"
+  },
+  {
+    "id": "brooklyn_bridge_opened",
+    "label": "Opening of the Brooklyn Bridge",
+    "sort_year": 1883,
+    "date_display": "24 May 1883",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Brooklyn_Bridge"
+  },
+  {
+    "id": "statue_of_liberty_dedicated",
+    "label": "Dedication of the Statue of Liberty",
+    "sort_year": 1886,
+    "date_display": "28 October 1886",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+  },
+  {
+    "id": "eiffel_tower_inaugurated",
+    "label": "Inauguration of the Eiffel Tower",
+    "sort_year": 1889,
+    "date_display": "31 March 1889",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  },
+  {
+    "id": "panama_canal_opened",
+    "label": "Opening of the Panama Canal",
+    "sort_year": 1914,
+    "date_display": "15 August 1914",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Panama_Canal"
+  },
+  {
+    "id": "empire_state_building_opened",
+    "label": "Opening of the Empire State Building",
+    "sort_year": 1931,
+    "date_display": "1 May 1931",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Empire_State_Building"
+  },
+  {
+    "id": "hoover_dam_completed",
+    "label": "Completion of the Hoover Dam",
+    "sort_year": 1936,
+    "date_display": "1 March 1936",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hoover_Dam"
+  },
+  {
+    "id": "golden_gate_bridge_opened",
+    "label": "Opening of the Golden Gate Bridge",
+    "sort_year": 1937,
+    "date_display": "27 May 1937",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+  },
+  {
+    "id": "mount_rushmore_completed",
+    "label": "Completion of Mount Rushmore",
+    "sort_year": 1941,
+    "date_display": "31 October 1941",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mount_Rushmore"
+  },
+  {
+    "id": "sydney_opera_house_opened",
+    "label": "Opening of the Sydney Opera House",
+    "sort_year": 1973,
+    "date_display": "20 October 1973",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+  },
+  {
+    "id": "burj_khalifa_opened",
+    "label": "Opening of the Burj Khalifa",
+    "sort_year": 2010,
+    "date_display": "4 January 2010",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+  },
+
+  
+
+
+
+
+  
+
+
+
+
+
+
+  {
+    "id": "sputnik_1_launched",
+    "label": "Launch of Sputnik 1",
+    "sort_year": 1957,
+    "date_display": "4 October 1957",
+    "category": "space_exploration",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sputnik_1"
+  },
+  {
+    "id": "gagarin_first_human_spaceflight",
+    "label": "Yuri Gagarin becomes the first human in space",
+    "sort_year": 1961,
+    "date_display": "12 April 1961",
+    "category": "space_exploration",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+  },
+  {
+    "id": "tereshkova_first_woman_space",
+    "label": "Valentina Tereshkova becomes the first woman in space",
+    "sort_year": 1963,
+    "date_display": "16 June 1963",
+    "category": "space_exploration",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Valentina_Tereshkova"
+  },
+  {
+    "id": "apollo_11_moon_landing",
+    "label": "Apollo 11 Moon landing",
+    "sort_year": 1969,
+    "date_display": "20 July 1969",
+    "category": "space_exploration",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Apollo_11"
+  },
+  {
+    "id": "viking_1_mars_landing",
+    "label": "Viking 1 lands on Mars",
+    "sort_year": 1976,
+    "date_display": "20 July 1976",
+    "category": "space_exploration",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Viking_1"
+  },
+  {
+    "id": "voyager_1_launched",
+    "label": "Launch of the Voyager 1 space probe",
+    "sort_year": 1977,
+    "date_display": "5 September 1977",
+    "category": "space_exploration",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Voyager_1"
+  },
+  {
+    "id": "sts_1_first_shuttle_flight",
+    "label": "First flight of Space Shuttle Columbia (STS-1)",
+    "sort_year": 1981,
+    "date_display": "12 April 1981",
+    "category": "space_exploration",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/STS-1"
+  },
+  {
+    "id": "hubble_launched",
+    "label": "Launch of the Hubble Space Telescope",
+    "sort_year": 1990,
+    "date_display": "24 April 1990",
+    "category": "space_exploration",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  {
+    "id": "iss_zarya_launched",
+    "label": "Launch of Zarya, the first module of the International Space Station",
+    "sort_year": 1998,
+    "date_display": "20 November 1998",
+    "category": "space_exploration",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Zarya"
+  },
+  {
+    "id": "jwst_launched",
+    "label": "Launch of the James Webb Space Telescope",
+    "sort_year": 2021,
+    "date_display": "25 December 2021",
+    "category": "space_exploration",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "vesuvius_pompeii",
+    "label": "Eruption of Mount Vesuvius destroys Pompeii and Herculaneum",
+    "sort_year": 79,
+    "date_display": "79 CE",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+  },
+  {
+    "id": "great_fire_of_london",
+    "label": "Great Fire of London",
+    "sort_year": 1666,
+    "date_display": "2 September 1666",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Great_Fire_of_London"
+  },
+  {
+    "id": "lisbon_earthquake",
+    "label": "Lisbon earthquake and tsunami",
+    "sort_year": 1755,
+    "date_display": "1 November 1755",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
+  },
+  {
+    "id": "tambora_eruption",
+    "label": "Eruption of Mount Tambora",
+    "sort_year": 1815,
+    "date_display": "10 April 1815",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
+  },
+  {
+    "id": "great_chicago_fire",
+    "label": "Great Chicago Fire",
+    "sort_year": 1871,
+    "date_display": "8 October 1871",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Great_Chicago_Fire"
+  },
+  {
+    "id": "krakatoa_eruption",
+    "label": "Eruption of Krakatoa",
+    "sort_year": 1883,
+    "date_display": "27 August 1883",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+  },
+  {
+    "id": "san_francisco_earthquake",
+    "label": "San Francisco earthquake",
+    "sort_year": 1906,
+    "date_display": "18 April 1906",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake"
+  },
+  {
+    "id": "tunguska_event",
+    "label": "Tunguska event",
+    "sort_year": 1908,
+    "date_display": "30 June 1908",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tunguska_event"
+  },
+  {
+    "id": "titanic_sinking",
+    "label": "Sinking of the Titanic",
+    "sort_year": 1912,
+    "date_display": "15 April 1912",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+  },
+  {
+    "id": "halifax_explosion",
+    "label": "Halifax Explosion",
+    "sort_year": 1917,
+    "date_display": "6 December 1917",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Halifax_Explosion"
+  },
+  {
+    "id": "hindenburg_disaster",
+    "label": "Hindenburg disaster",
+    "sort_year": 1937,
+    "date_display": "6 May 1937",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hindenburg_disaster"
+  },
+  {
+    "id": "bhopal_disaster",
+    "label": "Bhopal gas disaster",
+    "sort_year": 1984,
+    "date_display": "3 December 1984",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bhopal_disaster"
+  },
+  {
+    "id": "challenger_disaster",
+    "label": "Space Shuttle Challenger disaster",
+    "sort_year": 1986,
+    "date_display": "28 January 1986",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+  },
+  {
+    "id": "chernobyl_disaster",
+    "label": "Chernobyl nuclear disaster",
+    "sort_year": 1986,
+    "date_display": "26 April 1986",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chernobyl_disaster"
+  },
+  {
+    "id": "exxon_valdez_spill",
+    "label": "Exxon Valdez oil spill",
+    "sort_year": 1989,
+    "date_display": "24 March 1989",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill"
+  },
+  {
+    "id": "columbia_disaster",
+    "label": "Space Shuttle Columbia disaster",
+    "sort_year": 2003,
+    "date_display": "1 February 2003",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Space_Shuttle_Columbia_disaster"
+  },
+  {
+    "id": "indian_ocean_tsunami",
+    "label": "2004 Indian Ocean earthquake and tsunami",
+    "sort_year": 2004,
+    "date_display": "26 December 2004",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+  },
+  {
+    "id": "hurricane_katrina",
+    "label": "Hurricane Katrina",
+    "sort_year": 2005,
+    "date_display": "29 August 2005",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hurricane_Katrina"
+  },
+  {
+    "id": "deepwater_horizon_spill",
+    "label": "Deepwater Horizon oil spill",
+    "sort_year": 2010,
+    "date_display": "20 April 2010",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Deepwater_Horizon_oil_spill"
+  },
+  {
+    "id": "fukushima_disaster",
+    "label": "Fukushima Daiichi nuclear disaster",
+    "sort_year": 2011,
+    "date_display": "11 March 2011",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Fukushima_Daiichi_nuclear_disaster"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "magna_carta",
+    "label": "Sealing of Magna Carta",
+    "sort_year": 1215,
+    "date_display": "15 June 1215",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Magna_Carta"
+  },
+  {
+    "id": "treaty_of_tordesillas",
+    "label": "Signing of the Treaty of Tordesillas",
+    "sort_year": 1494,
+    "date_display": "7 June 1494",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas"
+  },
+  {
+    "id": "peace_of_augsburg",
+    "label": "Peace of Augsburg",
+    "sort_year": 1555,
+    "date_display": "25 September 1555",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Peace_of_Augsburg"
+  },
+  {
+    "id": "edict_of_nantes",
+    "label": "Edict of Nantes",
+    "sort_year": 1598,
+    "date_display": "13 April 1598",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Edict_of_Nantes"
+  },
+  {
+    "id": "peace_of_westphalia",
+    "label": "Peace of Westphalia",
+    "sort_year": 1648,
+    "date_display": "24 October 1648",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
+  },
+  {
+    "id": "english_bill_of_rights",
+    "label": "English Bill of Rights",
+    "sort_year": 1689,
+    "date_display": "16 December 1689",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bill_of_Rights_1689"
+  },
+  {
+    "id": "treaty_of_utrecht",
+    "label": "Treaty of Utrecht",
+    "sort_year": 1713,
+    "date_display": "11 April 1713",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Treaty_of_Utrecht"
+  },
+  {
+    "id": "us_constitution_signed",
+    "label": "Signing of the United States Constitution",
+    "sort_year": 1787,
+    "date_display": "17 September 1787",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Constitution_of_the_United_States"
+  },
+  {
+    "id": "us_bill_of_rights_ratified",
+    "label": "Ratification of the United States Bill of Rights",
+    "sort_year": 1791,
+    "date_display": "15 December 1791",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights"
+  },
+  {
+    "id": "congress_of_vienna_final_act",
+    "label": "Final Act of the Congress of Vienna",
+    "sort_year": 1815,
+    "date_display": "9 June 1815",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Congress_of_Vienna"
+  },
+  {
+    "id": "treaty_of_nanking",
+    "label": "Signing of the Treaty of Nanking",
+    "sort_year": 1842,
+    "date_display": "29 August 1842",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking"
+  },
+  {
+    "id": "emancipation_proclamation",
+    "label": "Issuance of the Emancipation Proclamation",
+    "sort_year": 1863,
+    "date_display": "1 January 1863",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Emancipation_Proclamation"
+  },
+  {
+    "id": "first_geneva_convention",
+    "label": "First Geneva Convention",
+    "sort_year": 1864,
+    "date_display": "22 August 1864",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/First_Geneva_Convention"
+  },
+  {
+    "id": "treaty_of_versailles",
+    "label": "Signing of the Treaty of Versailles",
+    "sort_year": 1919,
+    "date_display": "28 June 1919",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+  },
+  {
+    "id": "universal_declaration_human_rights",
+    "label": "Adoption of the Universal Declaration of Human Rights",
+    "sort_year": 1948,
+    "date_display": "10 December 1948",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
+  },
+  {
+    "id": "geneva_conventions_1949",
+    "label": "Adoption of the Geneva Conventions of 1949",
+    "sort_year": 1949,
+    "date_display": "12 August 1949",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Geneva_Conventions"
+  },
+  {
+    "id": "treaty_of_rome",
+    "label": "Signing of the Treaty of Rome",
+    "sort_year": 1957,
+    "date_display": "25 March 1957",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Treaty_of_Rome"
+  },
+  {
+    "id": "civil_rights_act_1964",
+    "label": "Enactment of the Civil Rights Act of 1964",
+    "sort_year": 1964,
+    "date_display": "2 July 1964",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964"
+  },
+  {
+    "id": "maastricht_treaty",
+    "label": "Signing of the Maastricht Treaty",
+    "sort_year": 1992,
+    "date_display": "7 February 1992",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Maastricht_Treaty"
+  },
+  {
+    "id": "paris_agreement",
+    "label": "Adoption of the Paris Agreement",
+    "sort_year": 2015,
+    "date_display": "12 December 2015",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Paris_Agreement"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "antigone_premiere",
+    "label": "First performance of Sophocles' Antigone",
+    "sort_year": -441,
+    "date_display": "441 BC",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Antigone_(Sophocles_play)"
+  },
+  {
+    "id": "diamond_sutra_printed",
+    "label": "Printing of the Diamond Sutra",
+    "sort_year": 868,
+    "date_display": "11 May 868",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Diamond_Sutra"
+  },
+  {
+    "id": "divine_comedy_completed",
+    "label": "Completion of Dante's Divine Comedy",
+    "sort_year": 1321,
+    "date_display": "1321",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Divine_Comedy"
+  },
+  {
+    "id": "gutenberg_bible_printed",
+    "label": "Printing of the Gutenberg Bible",
+    "sort_year": 1455,
+    "date_display": "1455",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gutenberg_Bible"
+  },
+  {
+    "id": "michelangelo_david_unveiled",
+    "label": "Unveiling of Michelangelo's David",
+    "sort_year": 1504,
+    "date_display": "8 September 1504",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/David_(Michelangelo)"
+  },
+  {
+    "id": "sistine_chapel_ceiling_completed",
+    "label": "Completion of the Sistine Chapel ceiling",
+    "sort_year": 1512,
+    "date_display": "31 October 1512",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling"
+  },
+  {
+    "id": "don_quixote_published",
+    "label": "Publication of Don Quixote (Part I)",
+    "sort_year": 1605,
+    "date_display": "16 January 1605",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Don_Quixote"
+  },
+  {
+    "id": "shakespeare_first_folio",
+    "label": "Publication of Shakespeare's First Folio",
+    "sort_year": 1623,
+    "date_display": "8 November 1623",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/First_Folio"
+  },
+  {
+    "id": "paradise_lost_published",
+    "label": "Publication of Milton's Paradise Lost",
+    "sort_year": 1667,
+    "date_display": "1667",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Paradise_Lost"
+  },
+  {
+    "id": "messiah_premiere",
+    "label": "Premiere of Handel's Messiah",
+    "sort_year": 1742,
+    "date_display": "13 April 1742",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Messiah_(Handel)"
+  },
+  {
+    "id": "marriage_of_figaro_premiere",
+    "label": "Premiere of Mozart's The Marriage of Figaro",
+    "sort_year": 1786,
+    "date_display": "1 May 1786",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Marriage_of_Figaro"
+  },
+  {
+    "id": "magic_flute_premiere",
+    "label": "Premiere of Mozart's The Magic Flute",
+    "sort_year": 1791,
+    "date_display": "30 September 1791",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Magic_Flute"
+  },
+  {
+    "id": "beethoven_fifth_premiere",
+    "label": "Premiere of Beethoven's Symphony No. 5",
+    "sort_year": 1808,
+    "date_display": "22 December 1808",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)"
+  },
+  {
+    "id": "frankenstein_published",
+    "label": "Publication of Mary Shelley's Frankenstein",
+    "sort_year": 1818,
+    "date_display": "1 January 1818",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Frankenstein"
+  },
+  {
+    "id": "beethoven_ninth_premiere",
+    "label": "Premiere of Beethoven's Symphony No. 9",
+    "sort_year": 1824,
+    "date_display": "7 May 1824",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
+  },
+  {
+    "id": "christmas_carol_published",
+    "label": "Publication of A Christmas Carol",
+    "sort_year": 1843,
+    "date_display": "19 December 1843",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/A_Christmas_Carol"
+  },
+  {
+    "id": "the_raven_published",
+    "label": "Publication of Poe's The Raven",
+    "sort_year": 1845,
+    "date_display": "29 January 1845",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Raven"
+  },
+  {
+    "id": "moby_dick_published",
+    "label": "Publication of Moby-Dick",
+    "sort_year": 1851,
+    "date_display": "14 November 1851",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Moby-Dick"
+  },
+  {
+    "id": "madame_bovary_published",
+    "label": "Publication of Madame Bovary",
+    "sort_year": 1857,
+    "date_display": "1857",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Madame_Bovary"
+  },
+  {
+    "id": "les_miserables_published",
+    "label": "Publication of Les Misérables",
+    "sort_year": 1862,
+    "date_display": "1862",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables"
+  },
+  {
+    "id": "alice_in_wonderland_published",
+    "label": "Publication of Alice's Adventures in Wonderland",
+    "sort_year": 1865,
+    "date_display": "4 July 1865",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland"
+  },
+  {
+    "id": "first_impressionist_exhibition",
+    "label": "First Impressionist Exhibition in Paris",
+    "sort_year": 1874,
+    "date_display": "15 April 1874",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/First_Impressionist_Exhibition"
+  },
+  {
+    "id": "nutcracker_premiere",
+    "label": "Premiere of Tchaikovsky's The Nutcracker",
+    "sort_year": 1892,
+    "date_display": "18 December 1892",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Nutcracker"
+  },
+  {
+    "id": "lumiere_first_screening",
+    "label": "First public screening of motion pictures by the Lumière brothers",
+    "sort_year": 1895,
+    "date_display": "28 December 1895",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re"
+  },
+  {
+    "id": "dracula_published",
+    "label": "Publication of Bram Stoker's Dracula",
+    "sort_year": 1897,
+    "date_display": "26 May 1897",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dracula"
+  },
+  {
+    "id": "trip_to_the_moon_release",
+    "label": "Release of Georges Méliès' A Trip to the Moon",
+    "sort_year": 1902,
+    "date_display": "1 September 1902",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/A_Trip_to_the_Moon"
+  },
+  {
+    "id": "rite_of_spring_premiere",
+    "label": "Premiere of Stravinsky's The Rite of Spring",
+    "sort_year": 1913,
+    "date_display": "29 May 1913",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Rite_of_Spring"
+  },
+  {
+    "id": "ulysses_published",
+    "label": "Publication of James Joyce's Ulysses",
+    "sort_year": 1922,
+    "date_display": "2 February 1922",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ulysses_(novel)"
+  },
+  {
+    "id": "jazz_singer_release",
+    "label": "Release of The Jazz Singer",
+    "sort_year": 1927,
+    "date_display": "6 October 1927",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Jazz_Singer"
+  },
+  {
+    "id": "steamboat_willie_release",
+    "label": "Release of Walt Disney's Steamboat Willie",
+    "sort_year": 1928,
+    "date_display": "18 November 1928",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Steamboat_Willie"
+  },
+  {
+    "id": "gone_with_the_wind_published",
+    "label": "Publication of Gone with the Wind",
+    "sort_year": 1936,
+    "date_display": "30 June 1936",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(novel)"
+  },
+  {
+    "id": "wizard_of_oz_release",
+    "label": "Release of The Wizard of Oz film",
+    "sort_year": 1939,
+    "date_display": "15 August 1939",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)"
+  },
+  {
+    "id": "casablanca_premiere",
+    "label": "Premiere of Casablanca",
+    "sort_year": 1942,
+    "date_display": "26 November 1942",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Casablanca_(film)"
+  },
+  {
+    "id": "nineteen_eighty_four_published",
+    "label": "Publication of George Orwell's Nineteen Eighty-Four",
+    "sort_year": 1949,
+    "date_display": "8 June 1949",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four"
+  },
+  {
+    "id": "seven_samurai_release",
+    "label": "Release of Akira Kurosawa's Seven Samurai",
+    "sort_year": 1954,
+    "date_display": "26 April 1954",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Seven_Samurai"
+  },
+  {
+    "id": "love_me_do_release",
+    "label": "Release of The Beatles' first single Love Me Do",
+    "sort_year": 1962,
+    "date_display": "5 October 1962",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Love_Me_Do"
+  },
+  {
+    "id": "woodstock_festival",
+    "label": "Woodstock music festival",
+    "sort_year": 1969,
+    "date_display": "15 August 1969",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Woodstock"
+  },
+  {
+    "id": "star_wars_release",
+    "label": "Release of Star Wars",
+    "sort_year": 1977,
+    "date_display": "25 May 1977",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)"
+  },
+  {
+    "id": "thriller_release",
+    "label": "Release of Michael Jackson's Thriller album",
+    "sort_year": 1982,
+    "date_display": "30 November 1982",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Thriller_(album)"
+  },
+  {
+    "id": "titanic_release",
+    "label": "Release of James Cameron's Titanic",
+    "sort_year": 1997,
+    "date_display": "19 December 1997",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "marco_polo_sets_out",
+    "label": "Marco Polo sets out from Venice",
+    "sort_year": 1271,
+    "date_display": "1271",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Marco_Polo"
+  },
+  {
+    "id": "ibn_battuta_begins_travels",
+    "label": "Ibn Battuta begins his travels",
+    "sort_year": 1325,
+    "date_display": "June 1325",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ibn_Battuta"
+  },
+  {
+    "id": "zheng_he_first_voyage",
+    "label": "Zheng He's first voyage",
+    "sort_year": 1405,
+    "date_display": "1405",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Zheng_He"
+  },
+  {
+    "id": "dias_rounds_cape_good_hope",
+    "label": "Bartolomeu Dias rounds the Cape of Good Hope",
+    "sort_year": 1488,
+    "date_display": "1488",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bartolomeu_Dias"
+  },
+  {
+    "id": "columbus_reaches_americas",
+    "label": "Columbus reaches the Americas",
+    "sort_year": 1492,
+    "date_display": "12 October 1492",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus"
+  },
+  {
+    "id": "cabot_reaches_north_america",
+    "label": "John Cabot reaches North America",
+    "sort_year": 1497,
+    "date_display": "24 June 1497",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/John_Cabot"
+  },
+  {
+    "id": "vasco_da_gama_reaches_india",
+    "label": "Vasco da Gama reaches India",
+    "sort_year": 1498,
+    "date_display": "20 May 1498",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+  },
+  {
+    "id": "cabral_reaches_brazil",
+    "label": "Pedro Álvares Cabral reaches Brazil",
+    "sort_year": 1500,
+    "date_display": "22 April 1500",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral"
+  },
+  {
+    "id": "magellan_expedition_sets_sail",
+    "label": "Magellan's expedition sets sail",
+    "sort_year": 1519,
+    "date_display": "20 September 1519",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ferdinand_Magellan"
+  },
+  {
+    "id": "first_circumnavigation_completed",
+    "label": "First circumnavigation of the globe completed",
+    "sort_year": 1522,
+    "date_display": "6 September 1522",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Magellan%E2%80%93Elcano_circumnavigation"
+  },
+  {
+    "id": "cartier_reaches_canada",
+    "label": "Jacques Cartier reaches Canada",
+    "sort_year": 1534,
+    "date_display": "24 July 1534",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Jacques_Cartier"
+  },
+  {
+    "id": "drake_begins_circumnavigation",
+    "label": "Francis Drake sets sail to circumnavigate the globe",
+    "sort_year": 1577,
+    "date_display": "13 December 1577",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Francis_Drake"
+  },
+  {
+    "id": "tasman_reaches_tasmania",
+    "label": "Abel Tasman reaches Tasmania",
+    "sort_year": 1642,
+    "date_display": "24 November 1642",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+  },
+  {
+    "id": "cook_reaches_australia",
+    "label": "James Cook reaches Australia",
+    "sort_year": 1770,
+    "date_display": "29 April 1770",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/James_Cook"
+  },
+  {
+    "id": "rosetta_stone_discovered",
+    "label": "Discovery of the Rosetta Stone",
+    "sort_year": 1799,
+    "date_display": "15 July 1799",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+  },
+  {
+    "id": "lewis_and_clark_set_out",
+    "label": "Lewis and Clark expedition sets out",
+    "sort_year": 1804,
+    "date_display": "14 May 1804",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition"
+  },
+  {
+    "id": "beagle_departs_with_darwin",
+    "label": "HMS Beagle sets sail with Charles Darwin aboard",
+    "sort_year": 1831,
+    "date_display": "27 December 1831",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/HMS_Beagle"
+  },
+  {
+    "id": "livingstone_reaches_victoria_falls",
+    "label": "David Livingstone reaches Victoria Falls",
+    "sort_year": 1855,
+    "date_display": "16 November 1855",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/David_Livingstone"
+  },
+  {
+    "id": "first_ascent_matterhorn",
+    "label": "First ascent of the Matterhorn",
+    "sort_year": 1865,
+    "date_display": "14 July 1865",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Matterhorn"
+  },
+  {
+    "id": "stanley_meets_livingstone",
+    "label": "Henry Stanley meets David Livingstone",
+    "sort_year": 1871,
+    "date_display": "10 November 1871",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Henry_Morton_Stanley"
+  },
+  {
+    "id": "challenger_expedition_sets_sail",
+    "label": "Challenger expedition sets sail",
+    "sort_year": 1872,
+    "date_display": "21 December 1872",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Challenger_expedition"
+  },
+  {
+    "id": "amundsen_completes_northwest_passage",
+    "label": "Roald Amundsen completes the Northwest Passage",
+    "sort_year": 1906,
+    "date_display": "1906",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Roald_Amundsen"
+  },
+  {
+    "id": "amundsen_reaches_south_pole",
+    "label": "Roald Amundsen reaches the South Pole",
+    "sort_year": 1911,
+    "date_display": "14 December 1911",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Roald_Amundsen"
+  },
+  {
+    "id": "machu_picchu_brought_to_attention",
+    "label": "Hiram Bingham brings Machu Picchu to international attention",
+    "sort_year": 1911,
+    "date_display": "24 July 1911",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+  },
+  {
+    "id": "scott_reaches_south_pole",
+    "label": "Robert Falcon Scott reaches the South Pole",
+    "sort_year": 1912,
+    "date_display": "17 January 1912",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott"
+  },
+  {
+    "id": "shackleton_expedition_sets_out",
+    "label": "Shackleton's Imperial Trans-Antarctic Expedition sets out",
+    "sort_year": 1914,
+    "date_display": "8 August 1914",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+  },
+  {
+    "id": "tutankhamun_tomb_discovered",
+    "label": "Discovery of Tutankhamun's tomb",
+    "sort_year": 1922,
+    "date_display": "4 November 1922",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tutankhamun"
+  },
+  {
+    "id": "lindbergh_transatlantic_flight",
+    "label": "Lindbergh completes first solo transatlantic flight",
+    "sort_year": 1927,
+    "date_display": "21 May 1927",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Lindbergh"
+  },
+  {
+    "id": "lascaux_cave_discovered",
+    "label": "Discovery of the Lascaux cave paintings",
+    "sort_year": 1940,
+    "date_display": "12 September 1940",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lascaux"
+  },
+  {
+    "id": "dead_sea_scrolls_discovered",
+    "label": "Discovery of the Dead Sea Scrolls",
+    "sort_year": 1947,
+    "date_display": "1947",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+  },
+  {
+    "id": "kon_tiki_voyage",
+    "label": "Thor Heyerdahl's Kon-Tiki voyage begins",
+    "sort_year": 1947,
+    "date_display": "28 April 1947",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Kon-Tiki"
+  },
+  {
+    "id": "first_ascent_everest",
+    "label": "First ascent of Mount Everest",
+    "sort_year": 1953,
+    "date_display": "29 May 1953",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition"
+  },
+  {
+    "id": "challenger_deep_reached",
+    "label": "Challenger Deep reached for the first time",
+    "sort_year": 1960,
+    "date_display": "23 January 1960",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Challenger_Deep"
+  },
+  {
+    "id": "terracotta_army_discovered",
+    "label": "Discovery of the Terracotta Army",
+    "sort_year": 1974,
+    "date_display": "29 March 1974",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+  },
+  {
+    "id": "titanic_wreck_discovered",
+    "label": "Discovery of the Titanic wreck",
+    "sort_year": 1985,
+    "date_display": "1 September 1985",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "roman_republic_founded",
+    "label": "Founding of the Roman Republic",
+    "sort_year": -509,
+    "date_display": "509 BC",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Roman_Republic"
+  },
+  {
+    "id": "cleisthenes_athenian_democracy",
+    "label": "Cleisthenes establishes democracy in Athens",
+    "sort_year": -508,
+    "date_display": "508 BC",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cleisthenes"
+  },
+  {
+    "id": "alexander_becomes_king_macedon",
+    "label": "Alexander the Great becomes King of Macedon",
+    "sort_year": -336,
+    "date_display": "336 BC",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  },
+  {
+    "id": "partition_of_babylon",
+    "label": "Partition of Alexander's empire at Babylon",
+    "sort_year": -323,
+    "date_display": "323 BC",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Partition_of_Babylon"
+  },
+  {
+    "id": "qin_unification_china",
+    "label": "Qin Shi Huang unifies China and becomes First Emperor",
+    "sort_year": -221,
+    "date_display": "221 BC",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Qin%27s_wars_of_unification"
+  },
+  {
+    "id": "caesar_crosses_rubicon",
+    "label": "Julius Caesar crosses the Rubicon",
+    "sort_year": -49,
+    "date_display": "10 January 49 BC",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Crossing_the_Rubicon"
+  },
+  {
+    "id": "augustus_first_roman_emperor",
+    "label": "Augustus becomes the first Roman Emperor",
+    "sort_year": -27,
+    "date_display": "16 January 27 BC",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Augustus"
+  },
+  {
+    "id": "constantinople_founded",
+    "label": "Founding of Constantinople",
+    "sort_year": 330,
+    "date_display": "11 May 330",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Constantinople"
+  },
+  {
+    "id": "roman_empire_divided",
+    "label": "Division of the Roman Empire",
+    "sort_year": 395,
+    "date_display": "395 CE",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Division_of_the_Roman_Empire"
+  },
+  {
+    "id": "fall_western_roman_empire",
+    "label": "Fall of the Western Roman Empire",
+    "sort_year": 476,
+    "date_display": "4 September 476",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+  },
+  {
+    "id": "treaty_of_verdun",
+    "label": "Treaty of Verdun partitions the Carolingian Empire",
+    "sort_year": 843,
+    "date_display": "10 August 843",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Treaty_of_Verdun"
+  },
+  {
+    "id": "tang_dynasty_ends",
+    "label": "End of the Tang Dynasty",
+    "sort_year": 907,
+    "date_display": "907 CE",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tang_dynasty"
+  },
+  {
+    "id": "song_dynasty_founded",
+    "label": "Founding of the Song Dynasty",
+    "sort_year": 960,
+    "date_display": "960 CE",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Song_dynasty"
+  },
+  {
+    "id": "otto_i_crowned_holy_roman_emperor",
+    "label": "Otto I crowned Holy Roman Emperor",
+    "sort_year": 962,
+    "date_display": "2 February 962",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Otto_I,_Holy_Roman_Emperor"
+  },
+  {
+    "id": "hugh_capet_king_france",
+    "label": "Hugh Capet becomes King of France",
+    "sort_year": 987,
+    "date_display": "3 July 987",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hugh_Capet"
+  },
+  {
+    "id": "kingdom_of_jerusalem_established",
+    "label": "Establishment of the Kingdom of Jerusalem",
+    "sort_year": 1099,
+    "date_display": "1099 CE",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Kingdom_of_Jerusalem"
+  },
+  {
+    "id": "provisions_of_oxford",
+    "label": "Provisions of Oxford",
+    "sort_year": 1258,
+    "date_display": "1258 CE",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Provisions_of_Oxford"
+  },
+  {
+    "id": "simon_de_montfort_parliament",
+    "label": "Simon de Montfort's Parliament",
+    "sort_year": 1265,
+    "date_display": "20 January 1265",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Simon_de_Montfort%27s_Parliament"
+  },
+  {
+    "id": "swiss_confederation_founded",
+    "label": "Founding of the Old Swiss Confederacy",
+    "sort_year": 1291,
+    "date_display": "1 August 1291",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Old_Swiss_Confederacy"
+  },
+  {
+    "id": "estates_general_first_meeting",
+    "label": "First meeting of the French Estates General",
+    "sort_year": 1302,
+    "date_display": "10 April 1302",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Estates_General_(France)"
+  },
+  {
+    "id": "golden_bull_1356",
+    "label": "Golden Bull of 1356",
+    "sort_year": 1356,
+    "date_display": "1356 CE",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Golden_Bull_of_1356"
+  },
+  {
+    "id": "ming_dynasty_founded",
+    "label": "Founding of the Ming Dynasty",
+    "sort_year": 1368,
+    "date_display": "23 January 1368",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ming_dynasty"
+  },
+  {
+    "id": "charles_v_elected_holy_roman_emperor",
+    "label": "Charles V elected Holy Roman Emperor",
+    "sort_year": 1519,
+    "date_display": "28 June 1519",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+  },
+  {
+    "id": "act_of_supremacy_1534",
+    "label": "Act of Supremacy: Henry VIII becomes head of the Church of England",
+    "sort_year": 1534,
+    "date_display": "1534 CE",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Act_of_Supremacy"
+  },
+  {
+    "id": "union_of_the_crowns",
+    "label": "Union of the Crowns",
+    "sort_year": 1603,
+    "date_display": "24 March 1603",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Union_of_the_Crowns"
+  },
+  {
+    "id": "defenestration_of_prague",
+    "label": "Defenestration of Prague",
+    "sort_year": 1618,
+    "date_display": "23 May 1618",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague"
+  },
+  {
+    "id": "mayflower_compact",
+    "label": "Mayflower Compact signed",
+    "sort_year": 1620,
+    "date_display": "21 November 1620",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mayflower_Compact"
+  },
+  {
+    "id": "english_civil_war_begins",
+    "label": "First English Civil War begins",
+    "sort_year": 1642,
+    "date_display": "22 August 1642",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/First_English_Civil_War"
+  },
+  {
+    "id": "charles_i_executed",
+    "label": "Execution of Charles I and declaration of the Commonwealth",
+    "sort_year": 1649,
+    "date_display": "30 January 1649",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_I_of_England"
+  },
+  {
+    "id": "glorious_revolution",
+    "label": "Glorious Revolution",
+    "sort_year": 1688,
+    "date_display": "1688 CE",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Glorious_Revolution"
+  },
+  {
+    "id": "us_declaration_of_independence",
+    "label": "United States Declaration of Independence",
+    "sort_year": 1776,
+    "date_display": "4 July 1776",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+  },
+  {
+    "id": "french_revolution_begins",
+    "label": "French Revolution begins with the Storming of the Bastille",
+    "sort_year": 1789,
+    "date_display": "14 July 1789",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/French_Revolution"
+  },
+  {
+    "id": "napoleon_crowned_emperor",
+    "label": "Coronation of Napoleon as Emperor of the French",
+    "sort_year": 1804,
+    "date_display": "2 December 1804",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Coronation_of_Napoleon"
+  },
+  {
+    "id": "brazil_independence",
+    "label": "Independence of Brazil",
+    "sort_year": 1822,
+    "date_display": "7 September 1822",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Independence_of_Brazil"
+  },
+  {
+    "id": "revolutions_of_1848",
+    "label": "Revolutions of 1848 begin in France",
+    "sort_year": 1848,
+    "date_display": "22 February 1848",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Revolutions_of_1848"
+  },
+  {
+    "id": "confederate_states_formed",
+    "label": "Formation of the Confederate States of America",
+    "sort_year": 1861,
+    "date_display": "4 February 1861",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Confederate_States_of_America"
+  },
+  {
+    "id": "canadian_confederation",
+    "label": "Canadian Confederation",
+    "sort_year": 1867,
+    "date_display": "1 July 1867",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Canadian_Confederation"
+  },
+  {
+    "id": "french_third_republic_proclaimed",
+    "label": "Proclamation of the French Third Republic",
+    "sort_year": 1870,
+    "date_display": "4 September 1870",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/French_Third_Republic"
+  },
+  {
+    "id": "german_empire_proclaimed",
+    "label": "Proclamation of the German Empire",
+    "sort_year": 1871,
+    "date_display": "18 January 1871",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/German_Empire"
+  },
+  {
+    "id": "berlin_conference",
+    "label": "Berlin Conference begins",
+    "sort_year": 1885,
+    "date_display": "15 November 1885",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Berlin_Conference"
+  },
+  {
+    "id": "russian_revolution_1905",
+    "label": "Russian Revolution of 1905",
+    "sort_year": 1905,
+    "date_display": "22 January 1905",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Russian_Revolution_of_1905"
+  },
+  {
+    "id": "mexican_revolution",
+    "label": "Mexican Revolution",
+    "sort_year": 1910,
+    "date_display": "20 November 1910",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mexican_Revolution"
+  },
+  {
+    "id": "republic_of_china_established",
+    "label": "Establishment of the Republic of China",
+    "sort_year": 1912,
+    "date_display": "1 January 1912",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)"
+  },
+  {
+    "id": "russian_revolution_1917",
+    "label": "October Revolution in Russia",
+    "sort_year": 1917,
+    "date_display": "7 November 1917",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/October_Revolution"
+  },
+  {
+    "id": "weimar_constitution",
+    "label": "Adoption of the Weimar Constitution",
+    "sort_year": 1919,
+    "date_display": "11 August 1919",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Weimar_Constitution"
+  },
+  {
+    "id": "march_on_rome",
+    "label": "Mussolini's March on Rome",
+    "sort_year": 1922,
+    "date_display": "28 October 1922",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/March_on_Rome"
+  },
+  {
+    "id": "turkish_republic_proclaimed",
+    "label": "Proclamation of the Republic of Turkey",
+    "sort_year": 1923,
+    "date_display": "29 October 1923",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Republic_of_Turkey"
+  },
+  {
+    "id": "hitler_becomes_chancellor",
+    "label": "Adolf Hitler becomes Chancellor of Germany",
+    "sort_year": 1933,
+    "date_display": "30 January 1933",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+  },
+  {
+    "id": "spanish_civil_war_begins",
+    "label": "Spanish Civil War begins",
+    "sort_year": 1936,
+    "date_display": "17 July 1936",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Spanish_Civil_War"
+  },
+  {
+    "id": "united_nations_founded",
+    "label": "Founding of the United Nations",
+    "sort_year": 1945,
+    "date_display": "24 October 1945",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/United_Nations"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "battle_of_marathon",
+    "label": "Battle of Marathon",
+    "sort_year": -490,
+    "date_display": "490 BC",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Marathon"
+  },
+  {
+    "id": "battle_of_salamis",
+    "label": "Battle of Salamis",
+    "sort_year": -480,
+    "date_display": "480 BC",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Salamis"
+  },
+  {
+    "id": "battle_of_gaugamela",
+    "label": "Battle of Gaugamela",
+    "sort_year": -331,
+    "date_display": "1 October 331 BC",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Gaugamela"
+  },
+  {
+    "id": "battle_of_cannae",
+    "label": "Battle of Cannae",
+    "sort_year": -216,
+    "date_display": "2 August 216 BC",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Cannae"
+  },
+  {
+    "id": "battle_of_zama",
+    "label": "Battle of Zama",
+    "sort_year": -202,
+    "date_display": "202 BC",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Zama"
+  },
+  {
+    "id": "battle_of_actium",
+    "label": "Battle of Actium",
+    "sort_year": -31,
+    "date_display": "2 September 31 BC",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Actium"
+  },
+  {
+    "id": "battle_of_adrianople",
+    "label": "Battle of Adrianople",
+    "sort_year": 378,
+    "date_display": "9 August 378",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Adrianople"
+  },
+  {
+    "id": "battle_of_tours",
+    "label": "Battle of Tours",
+    "sort_year": 732,
+    "date_display": "10 October 732",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Tours"
+  },
+  {
+    "id": "battle_of_hastings",
+    "label": "Battle of Hastings",
+    "sort_year": 1066,
+    "date_display": "14 October 1066",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+  },
+  {
+    "id": "battle_of_hattin",
+    "label": "Battle of Hattin",
+    "sort_year": 1187,
+    "date_display": "4 July 1187",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Hattin"
+  },
+  {
+    "id": "battle_of_bannockburn",
+    "label": "Battle of Bannockburn",
+    "sort_year": 1314,
+    "date_display": "23 June 1314",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn"
+  },
+  {
+    "id": "battle_of_crecy",
+    "label": "Battle of Crécy",
+    "sort_year": 1346,
+    "date_display": "26 August 1346",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Cr%C3%A9cy"
+  },
+  {
+    "id": "battle_of_agincourt",
+    "label": "Battle of Agincourt",
+    "sort_year": 1415,
+    "date_display": "25 October 1415",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt"
+  },
+  {
+    "id": "fall_of_constantinople",
+    "label": "Fall of Constantinople",
+    "sort_year": 1453,
+    "date_display": "29 May 1453",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  },
+  {
+    "id": "battle_of_lepanto",
+    "label": "Battle of Lepanto",
+    "sort_year": 1571,
+    "date_display": "7 October 1571",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
+  },
+  {
+    "id": "spanish_armada_defeated",
+    "label": "Defeat of the Spanish Armada",
+    "sort_year": 1588,
+    "date_display": "8 August 1588",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Spanish_Armada"
+  },
+  {
+    "id": "battle_of_plassey",
+    "label": "Battle of Plassey",
+    "sort_year": 1757,
+    "date_display": "23 June 1757",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Plassey"
+  },
+  {
+    "id": "battle_of_quebec",
+    "label": "Battle of the Plains of Abraham (Quebec)",
+    "sort_year": 1759,
+    "date_display": "13 September 1759",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham"
+  },
+  {
+    "id": "siege_of_yorktown",
+    "label": "Siege of Yorktown",
+    "sort_year": 1781,
+    "date_display": "19 October 1781",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown"
+  },
+  {
+    "id": "battle_of_trafalgar",
+    "label": "Battle of Trafalgar",
+    "sort_year": 1805,
+    "date_display": "21 October 1805",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+    "id": "battle_of_borodino",
+    "label": "Battle of Borodino",
+    "sort_year": 1812,
+    "date_display": "7 September 1812",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Borodino"
+  },
+  {
+    "id": "battle_of_waterloo",
+    "label": "Battle of Waterloo",
+    "sort_year": 1815,
+    "date_display": "18 June 1815",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  },
+  {
+    "id": "battle_of_gettysburg",
+    "label": "Battle of Gettysburg",
+    "sort_year": 1863,
+    "date_display": "3 July 1863",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Gettysburg"
+  },
+  {
+    "id": "battle_of_sedan",
+    "label": "Battle of Sedan",
+    "sort_year": 1870,
+    "date_display": "2 September 1870",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Sedan"
+  },
+  {
+    "id": "first_battle_of_the_marne",
+    "label": "First Battle of the Marne",
+    "sort_year": 1914,
+    "date_display": "5 September 1914",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne"
+  },
+  {
+    "id": "battle_of_verdun",
+    "label": "Battle of Verdun",
+    "sort_year": 1916,
+    "date_display": "21 February 1916",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Verdun"
+  },
+  {
+    "id": "battle_of_midway",
+    "label": "Battle of Midway",
+    "sort_year": 1942,
+    "date_display": "4 June 1942",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Midway"
+  },
+  {
+    "id": "battle_of_stalingrad",
+    "label": "Battle of Stalingrad",
+    "sort_year": 1943,
+    "date_display": "2 February 1943",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
+  },
+  {
+    "id": "d_day",
+    "label": "D-Day (Normandy landings)",
+    "sort_year": 1944,
+    "date_display": "6 June 1944",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Normandy_landings"
+  },
+  {
+    "id": "six_day_war",
+    "label": "Six-Day War",
+    "sort_year": 1967,
+    "date_display": "5 June 1967",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Six-Day_War"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "euclid_elements",
+    "label": "Publication of Euclid's Elements",
+    "sort_year": -300,
+    "date_display": "300 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Euclid%27s_Elements"
+  },
+  {
+    "id": "eratosthenes_measures_earth",
+    "label": "Eratosthenes measures the circumference of the Earth",
+    "sort_year": -240,
+    "date_display": "240 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Eratosthenes"
+  },
+  {
+    "id": "fibonacci_liber_abaci",
+    "label": "Fibonacci publishes Liber Abaci",
+    "sort_year": 1202,
+    "date_display": "1202",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Liber_Abaci"
+  },
+  {
+    "id": "copernicus_de_revolutionibus",
+    "label": "Copernicus publishes De revolutionibus",
+    "sort_year": 1543,
+    "date_display": "1543",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium"
+  },
+  {
+    "id": "galileo_telescopic_observations",
+    "label": "Galileo's first telescopic astronomical observations",
+    "sort_year": 1609,
+    "date_display": "1609",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+  },
+  {
+    "id": "harvey_blood_circulation",
+    "label": "William Harvey describes the circulation of blood",
+    "sort_year": 1628,
+    "date_display": "1628",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/William_Harvey"
+  },
+  {
+    "id": "descartes_la_geometrie",
+    "label": "Descartes publishes La Géométrie (coordinate geometry)",
+    "sort_year": 1637,
+    "date_display": "1637",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/La_G%C3%A9om%C3%A9trie"
+  },
+  {
+    "id": "hooke_cells",
+    "label": "Robert Hooke observes and names cells",
+    "sort_year": 1665,
+    "date_display": "1665",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Micrographia"
+  },
+  {
+    "id": "leibniz_calculus",
+    "label": "Leibniz publishes the first paper on calculus",
+    "sort_year": 1684,
+    "date_display": "1684",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz"
+  },
+  {
+    "id": "newton_principia",
+    "label": "Publication of Newton's Principia",
+    "sort_year": 1687,
+    "date_display": "5 July 1687",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica"
+  },
+  {
+    "id": "newcomen_steam_engine",
+    "label": "Thomas Newcomen builds the first practical atmospheric steam engine",
+    "sort_year": 1712,
+    "date_display": "1712",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine"
+  },
+  {
+    "id": "kay_flying_shuttle",
+    "label": "John Kay patents the flying shuttle",
+    "sort_year": 1733,
+    "date_display": "26 May 1733",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Flying_shuttle"
+  },
+  {
+    "id": "linnaeus_systema_naturae",
+    "label": "Linnaeus publishes Systema Naturae",
+    "sort_year": 1735,
+    "date_display": "1735",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Systema_Naturae"
+  },
+  {
+    "id": "hargreaves_spinning_jenny",
+    "label": "Invention of the spinning jenny by James Hargreaves",
+    "sort_year": 1764,
+    "date_display": "1764",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Spinning_jenny"
+  },
+  {
+    "id": "watt_steam_engine",
+    "label": "James Watt patents the separate condenser steam engine",
+    "sort_year": 1769,
+    "date_display": "5 January 1769",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Watt_steam_engine"
+  },
+  {
+    "id": "herschel_discovers_uranus",
+    "label": "William Herschel discovers Uranus",
+    "sort_year": 1781,
+    "date_display": "13 March 1781",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Uranus"
+  },
+  {
+    "id": "montgolfier_balloon_demo",
+    "label": "First public demonstration of the Montgolfier hot-air balloon",
+    "sort_year": 1783,
+    "date_display": "4 June 1783",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
+  },
+  {
+    "id": "whitney_cotton_gin",
+    "label": "Eli Whitney patents the cotton gin",
+    "sort_year": 1793,
+    "date_display": "14 March 1793",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cotton_gin"
+  },
+  {
+    "id": "jenner_smallpox_vaccine",
+    "label": "Edward Jenner administers the first smallpox vaccine",
+    "sort_year": 1796,
+    "date_display": "14 May 1796",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+  },
+  {
+    "id": "volta_voltaic_pile",
+    "label": "Alessandro Volta invents the voltaic pile (first electric battery)",
+    "sort_year": 1800,
+    "date_display": "20 March 1800",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Voltaic_pile"
+  },
+  {
+    "id": "jacquard_loom",
+    "label": "Joseph Marie Jacquard patents the Jacquard loom",
+    "sort_year": 1801,
+    "date_display": "1801",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Jacquard_machine"
+  },
+  {
+    "id": "trevithick_locomotive",
+    "label": "Richard Trevithick runs the first steam locomotive on rails",
+    "sort_year": 1804,
+    "date_display": "21 February 1804",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Trevithick"
+  },
+  {
+    "id": "fulton_steamboat",
+    "label": "Robert Fulton's Clermont makes the first commercial steamboat voyage",
+    "sort_year": 1807,
+    "date_display": "17 August 1807",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/North_River_Steamboat"
+  },
+  {
+    "id": "stockton_darlington_railway",
+    "label": "Opening of the Stockton and Darlington Railway",
+    "sort_year": 1825,
+    "date_display": "27 September 1825",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway"
+  },
+  {
+    "id": "niepce_first_photograph",
+    "label": "Nicéphore Niépce produces the first permanent photograph",
+    "sort_year": 1826,
+    "date_display": "1826",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras"
+  },
+  {
+    "id": "faraday_electromagnetic_induction",
+    "label": "Michael Faraday discovers electromagnetic induction",
+    "sort_year": 1831,
+    "date_display": "29 August 1831",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Faraday"
+  },
+  {
+    "id": "daguerreotype_process",
+    "label": "Announcement of the daguerreotype photographic process",
+    "sort_year": 1839,
+    "date_display": "19 August 1839",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Daguerreotype"
+  },
+  {
+    "id": "morse_telegraph",
+    "label": "Samuel Morse sends the first telegraph message",
+    "sort_year": 1844,
+    "date_display": "24 May 1844",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Samuel_Morse"
+  },
+  {
+    "id": "howe_sewing_machine",
+    "label": "Elias Howe patents the sewing machine",
+    "sort_year": 1846,
+    "date_display": "10 September 1846",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Elias_Howe"
+  },
+  {
+    "id": "boole_logic",
+    "label": "George Boole publishes The Mathematical Analysis of Logic",
+    "sort_year": 1847,
+    "date_display": "1847",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mathematical_Analysis_of_Logic"
+  },
+  {
+    "id": "giffard_airship",
+    "label": "Henri Giffard makes the first powered airship flight",
+    "sort_year": 1852,
+    "date_display": "24 September 1852",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Henri_Giffard"
+  },
+  {
+    "id": "john_snow_cholera",
+    "label": "John Snow maps the Broad Street cholera outbreak",
+    "sort_year": 1854,
+    "date_display": "1854",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+  },
+  {
+    "id": "bessemer_process",
+    "label": "Henry Bessemer patents the Bessemer process for steel",
+    "sort_year": 1856,
+    "date_display": "1856",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bessemer_process"
+  },
+  {
+    "id": "darwin_origin_species",
+    "label": "Publication of Darwin's On the Origin of Species",
+    "sort_year": 1859,
+    "date_display": "24 November 1859",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+  },
+  {
+    "id": "london_underground_opens",
+    "label": "Opening of the London Underground",
+    "sort_year": 1863,
+    "date_display": "10 January 1863",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/London_Underground"
+  },
+  {
+    "id": "mendel_genetics",
+    "label": "Gregor Mendel presents his laws of inheritance",
+    "sort_year": 1865,
+    "date_display": "8 February 1865",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+  },
+  {
+    "id": "lister_antiseptic",
+    "label": "Joseph Lister introduces antiseptic surgery",
+    "sort_year": 1867,
+    "date_display": "1867",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_Lister"
+  },
+  {
+    "id": "mendeleev_periodic_table",
+    "label": "Dmitri Mendeleev presents the periodic table",
+    "sort_year": 1869,
+    "date_display": "6 March 1869",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Periodic_table"
+  },
+  {
+    "id": "bell_telephone",
+    "label": "Alexander Graham Bell patents the telephone",
+    "sort_year": 1876,
+    "date_display": "7 March 1876",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
+  },
+  {
+    "id": "koch_tuberculosis",
+    "label": "Robert Koch identifies the bacterium causing tuberculosis",
+    "sort_year": 1882,
+    "date_display": "24 March 1882",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Koch"
+  },
+  {
+    "id": "parsons_steam_turbine",
+    "label": "Charles Parsons patents the steam turbine",
+    "sort_year": 1884,
+    "date_display": "1884",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Steam_turbine"
+  },
+  {
+    "id": "benz_automobile",
+    "label": "Karl Benz patents the Benz Patent-Motorwagen",
+    "sort_year": 1886,
+    "date_display": "29 January 1886",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+  },
+  {
+    "id": "hertz_radio_waves",
+    "label": "Heinrich Hertz demonstrates radio waves",
+    "sort_year": 1888,
+    "date_display": "1888",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+  },
+  {
+    "id": "diesel_engine",
+    "label": "Rudolf Diesel patents the diesel engine",
+    "sort_year": 1892,
+    "date_display": "23 February 1892",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rudolf_Diesel"
+  },
+  {
+    "id": "rontgen_xrays",
+    "label": "Wilhelm Röntgen discovers X-rays",
+    "sort_year": 1895,
+    "date_display": "8 November 1895",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+  },
+  {
+    "id": "thomson_electron",
+    "label": "J. J. Thomson discovers the electron",
+    "sort_year": 1897,
+    "date_display": "30 April 1897",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/J._J._Thomson"
+  },
+  {
+    "id": "planck_quantum",
+    "label": "Max Planck introduces the quantum hypothesis",
+    "sort_year": 1900,
+    "date_display": "14 December 1900",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Planck"
+  },
+  {
+    "id": "landsteiner_blood_groups",
+    "label": "Karl Landsteiner identifies the ABO blood groups",
+    "sort_year": 1902,
+    "date_display": "1902",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Karl_Landsteiner"
+  },
+  {
+    "id": "wright_first_flight",
+    "label": "Wright brothers make the first powered airplane flight",
+    "sort_year": 1903,
+    "date_display": "17 December 1903",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wright_brothers"
+  },
+  {
+    "id": "einstein_relativity",
+    "label": "Einstein publishes the special theory of relativity",
+    "sort_year": 1905,
+    "date_display": "30 June 1905",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers"
+  },
+  {
+    "id": "de_forest_triode",
+    "label": "Lee de Forest invents the triode vacuum tube",
+    "sort_year": 1906,
+    "date_display": "1906",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lee_de_Forest"
+  },
+  {
+    "id": "baekeland_bakelite",
+    "label": "Leo Baekeland invents Bakelite, the first synthetic plastic",
+    "sort_year": 1907,
+    "date_display": "1907",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bakelite"
+  },
+  {
+    "id": "bleriot_channel_crossing",
+    "label": "Louis Blériot makes the first powered flight across the English Channel",
+    "sort_year": 1909,
+    "date_display": "25 July 1909",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Louis_Bl%C3%A9riot"
+  },
+  {
+    "id": "rutherford_nucleus",
+    "label": "Ernest Rutherford discovers the atomic nucleus",
+    "sort_year": 1911,
+    "date_display": "1911",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ernest_Rutherford"
+  },
+  {
+    "id": "first_scheduled_airline",
+    "label": "First scheduled airline passenger service (St. Petersburg–Tampa)",
+    "sort_year": 1914,
+    "date_display": "1 January 1914",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line"
+  },
+  {
+    "id": "wegener_continental_drift",
+    "label": "Alfred Wegener proposes continental drift",
+    "sort_year": 1915,
+    "date_display": "1915",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alfred_Wegener"
+  },
+  {
+    "id": "alcock_brown_transatlantic",
+    "label": "Alcock and Brown make the first non-stop transatlantic flight",
+    "sort_year": 1919,
+    "date_display": "15 June 1919",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alcock_and_Brown"
+  },
+  {
+    "id": "insulin_isolated",
+    "label": "Frederick Banting and Charles Best isolate insulin",
+    "sort_year": 1921,
+    "date_display": "1921",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Insulin"
+  },
+  {
+    "id": "fleming_penicillin",
+    "label": "Alexander Fleming discovers penicillin",
+    "sort_year": 1928,
+    "date_display": "28 September 1928",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Fleming"
+  },
+  {
+    "id": "godel_incompleteness",
+    "label": "Kurt Gödel publishes the incompleteness theorems",
+    "sort_year": 1931,
+    "date_display": "1931",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Kurt_G%C3%B6del"
+  },
+  {
+    "id": "dc3_first_flight",
+    "label": "First flight of the Douglas DC-3",
+    "sort_year": 1935,
+    "date_display": "17 December 1935",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Douglas_DC-3"
+  },
+  {
+    "id": "turing_computable_numbers",
+    "label": "Alan Turing publishes On Computable Numbers",
+    "sort_year": 1936,
+    "date_display": "12 November 1936",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Turing"
+  },
+  {
+    "id": "nuclear_fission_discovered",
+    "label": "Discovery of nuclear fission",
+    "sort_year": 1938,
+    "date_display": "17 December 1938",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nuclear_fission"
+  },
+  {
+    "id": "heinkel_he178_jet",
+    "label": "First flight of the Heinkel He 178, the first turbojet aircraft",
+    "sort_year": 1939,
+    "date_display": "27 August 1939",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Heinkel_He_178"
+  },
+  {
+    "id": "first_nuclear_chain_reaction",
+    "label": "First self-sustaining nuclear chain reaction (Chicago Pile-1)",
+    "sort_year": 1942,
+    "date_display": "2 December 1942",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
+  },
+  {
+    "id": "von_neumann_architecture",
+    "label": "John von Neumann describes the stored-program computer architecture",
+    "sort_year": 1945,
+    "date_display": "30 June 1945",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture"
+  },
+  {
+    "id": "transistor_invented",
+    "label": "Invention of the transistor at Bell Labs",
+    "sort_year": 1947,
+    "date_display": "23 December 1947",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Transistor"
+  },
+  {
+    "id": "comet_jetliner",
+    "label": "De Havilland Comet enters service as the first commercial jet airliner",
+    "sort_year": 1952,
+    "date_display": "2 May 1952",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/De_Havilland_Comet"
+  },
+  {
+    "id": "dna_double_helix",
+    "label": "Watson and Crick describe the double-helix structure of DNA",
+    "sort_year": 1953,
+    "date_display": "25 April 1953",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/DNA"
+  },
+  {
+    "id": "bell_labs_solar_cell",
+    "label": "Bell Labs demonstrates the first practical silicon solar cell",
+    "sort_year": 1954,
+    "date_display": "25 April 1954",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Solar_cell"
+  },
+  {
+    "id": "integrated_circuit",
+    "label": "Jack Kilby demonstrates the first integrated circuit",
+    "sort_year": 1958,
+    "date_display": "12 September 1958",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Integrated_circuit"
+  },
+  {
+    "id": "plate_tectonics_magnetic_stripes",
+    "label": "Magnetic striping evidence confirms seafloor spreading and plate tectonics",
+    "sort_year": 1963,
+    "date_display": "1963",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Plate_tectonics"
+  },
+  {
+    "id": "cmb_discovered",
+    "label": "Penzias and Wilson discover the cosmic microwave background",
+    "sort_year": 1964,
+    "date_display": "1964",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+  },
+  {
+    "id": "arpanet_first_message",
+    "label": "ARPANET sends its first message",
+    "sort_year": 1969,
+    "date_display": "29 October 1969",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/ARPANET"
+  },
+  {
+    "id": "intel_4004",
+    "label": "Release of the Intel 4004, the first commercial microprocessor",
+    "sort_year": 1971,
+    "date_display": "15 November 1971",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Intel_4004"
+  },
+  {
+    "id": "first_mobile_phone_call",
+    "label": "Martin Cooper makes the first handheld mobile phone call",
+    "sort_year": 1973,
+    "date_display": "3 April 1973",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)"
+  },
+  {
+    "id": "concorde_enters_service",
+    "label": "Concorde enters commercial service",
+    "sort_year": 1976,
+    "date_display": "21 January 1976",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Concorde"
+  },
+  {
+    "id": "first_ivf_baby",
+    "label": "Birth of Louise Brown, the first IVF baby",
+    "sort_year": 1978,
+    "date_display": "25 July 1978",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Louise_Brown"
+  },
+  {
+    "id": "tcp_ip_cutover",
+    "label": "ARPANET completes its switch to TCP/IP",
+    "sort_year": 1983,
+    "date_display": "1 January 1983",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+  },
+  {
+    "id": "berners_lee_www_proposal",
+    "label": "Tim Berners-Lee proposes the World Wide Web",
+    "sort_year": 1989,
+    "date_display": "12 March 1989",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+  },
+  {
+    "id": "first_website_launched",
+    "label": "Launch of the first World Wide Web website",
+    "sort_year": 1991,
+    "date_display": "6 August 1991",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+  },
+  {
+    "id": "wiles_fermat",
+    "label": "Andrew Wiles publishes his proof of Fermat's Last Theorem",
+    "sort_year": 1995,
+    "date_display": "1995",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Andrew_Wiles"
+  },
+  {
+    "id": "human_genome_completed",
+    "label": "Completion of the Human Genome Project",
+    "sort_year": 2003,
+    "date_display": "14 April 2003",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Human_Genome_Project"
+  },
+  {
+    "id": "crispr_demonstrated",
+    "label": "CRISPR-Cas9 genome editing demonstrated",
+    "sort_year": 2012,
+    "date_display": "28 June 2012",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
+  },
+  {
+    "id": "lindbergh_first_solo_transatlantic",
+    "label": "Charles Lindbergh completes the first solo non-stop transatlantic flight",
+    "sort_year": 1927,
+    "date_display": "20 May 1927",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Lindbergh"
+  },
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "confucius_death",
+    "label": "Death of Confucius",
+    "sort_year": -479,
+    "date_display": "479 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Confucius"
+  },
+  {
+    "id": "alexander_the_great_death",
+    "label": "Death of Alexander the Great",
+    "sort_year": -323,
+    "date_display": "10 June 323 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  },
+  {
+    "id": "archimedes_death",
+    "label": "Death of Archimedes",
+    "sort_year": -212,
+    "date_display": "212 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Archimedes"
+  },
+  {
+    "id": "qin_shi_huang_death",
+    "label": "Death of Qin Shi Huang",
+    "sort_year": -210,
+    "date_display": "10 September 210 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
+  },
+  {
+    "id": "cicero_death",
+    "label": "Death of Cicero",
+    "sort_year": -43,
+    "date_display": "7 December 43 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cicero"
+  },
+  {
+    "id": "cleopatra_death",
+    "label": "Death of Cleopatra",
+    "sort_year": -30,
+    "date_display": "10 August 30 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cleopatra"
+  },
+  {
+    "id": "augustus_death",
+    "label": "Death of Augustus",
+    "sort_year": 14,
+    "date_display": "19 August 14 CE",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Augustus"
+  },
+  {
+    "id": "attila_death",
+    "label": "Death of Attila the Hun",
+    "sort_year": 453,
+    "date_display": "453 CE",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Attila"
+  },
+  {
+    "id": "muhammad_death",
+    "label": "Death of Muhammad",
+    "sort_year": 632,
+    "date_display": "8 June 632",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Muhammad"
+  },
+  {
+    "id": "charlemagne_death",
+    "label": "Death of Charlemagne",
+    "sort_year": 814,
+    "date_display": "28 January 814",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Charlemagne"
+  },
+  {
+    "id": "genghis_khan_death",
+    "label": "Death of Genghis Khan",
+    "sort_year": 1227,
+    "date_display": "August 1227",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Genghis_Khan"
+  },
+  {
+    "id": "dante_death",
+    "label": "Death of Dante Alighieri",
+    "sort_year": 1321,
+    "date_display": "14 September 1321",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dante_Alighieri"
+  },
+  {
+    "id": "joan_of_arc_execution",
+    "label": "Execution of Joan of Arc",
+    "sort_year": 1431,
+    "date_display": "30 May 1431",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  },
+  {
+    "id": "leonardo_da_vinci_birth",
+    "label": "Birth of Leonardo da Vinci",
+    "sort_year": 1452,
+    "date_display": "15 April 1452",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+  },
+  {
+    "id": "michelangelo_birth",
+    "label": "Birth of Michelangelo",
+    "sort_year": 1475,
+    "date_display": "6 March 1475",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Michelangelo"
+  },
+  {
+    "id": "columbus_death",
+    "label": "Death of Christopher Columbus",
+    "sort_year": 1506,
+    "date_display": "20 May 1506",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Christopher_Columbus"
+  },
+  {
+    "id": "copernicus_death",
+    "label": "Death of Nicolaus Copernicus",
+    "sort_year": 1543,
+    "date_display": "24 May 1543",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+  },
+  {
+    "id": "martin_luther_death",
+    "label": "Death of Martin Luther",
+    "sort_year": 1546,
+    "date_display": "18 February 1546",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Martin_Luther"
+  },
+  {
+    "id": "shakespeare_death",
+    "label": "Death of William Shakespeare",
+    "sort_year": 1616,
+    "date_display": "23 April 1616",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/William_Shakespeare"
+  },
+  {
+    "id": "kepler_death",
+    "label": "Death of Johannes Kepler",
+    "sort_year": 1630,
+    "date_display": "15 November 1630",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+  },
+  {
+    "id": "galileo_death",
+    "label": "Death of Galileo Galilei",
+    "sort_year": 1642,
+    "date_display": "8 January 1642",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+  },
+  {
+    "id": "rembrandt_death",
+    "label": "Death of Rembrandt",
+    "sort_year": 1669,
+    "date_display": "4 October 1669",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rembrandt"
+  },
+  {
+    "id": "bach_birth",
+    "label": "Birth of Johann Sebastian Bach",
+    "sort_year": 1685,
+    "date_display": "31 March 1685",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+  },
+  {
+    "id": "voltaire_birth",
+    "label": "Birth of Voltaire",
+    "sort_year": 1694,
+    "date_display": "21 November 1694",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Voltaire"
+  },
+  {
+    "id": "benjamin_franklin_birth",
+    "label": "Birth of Benjamin Franklin",
+    "sort_year": 1706,
+    "date_display": "17 January 1706",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+  },
+  {
+    "id": "peter_the_great_death",
+    "label": "Death of Peter the Great",
+    "sort_year": 1725,
+    "date_display": "8 February 1725",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_the_Great"
+  },
+  {
+    "id": "newton_death",
+    "label": "Death of Isaac Newton",
+    "sort_year": 1727,
+    "date_display": "31 March 1727",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Isaac_Newton"
+  },
+  {
+    "id": "george_washington_birth",
+    "label": "Birth of George Washington",
+    "sort_year": 1732,
+    "date_display": "22 February 1732",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/George_Washington"
+  },
+  {
+    "id": "mozart_birth",
+    "label": "Birth of Mozart",
+    "sort_year": 1756,
+    "date_display": "27 January 1756",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+  },
+  {
+    "id": "napoleon_birth",
+    "label": "Birth of Napoleon Bonaparte",
+    "sort_year": 1769,
+    "date_display": "15 August 1769",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Napoleon"
+  },
+  {
+    "id": "beethoven_birth",
+    "label": "Birth of Ludwig van Beethoven",
+    "sort_year": 1770,
+    "date_display": "December 1770",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+  },
+  {
+    "id": "mozart_death",
+    "label": "Death of Mozart",
+    "sort_year": 1791,
+    "date_display": "5 December 1791",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+  },
+  {
+    "id": "darwin_birth",
+    "label": "Birth of Charles Darwin",
+    "sort_year": 1809,
+    "date_display": "12 February 1809",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Darwin"
+  },
+  {
+    "id": "marx_birth",
+    "label": "Birth of Karl Marx",
+    "sort_year": 1818,
+    "date_display": "5 May 1818",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Karl_Marx"
+  },
+  {
+    "id": "queen_victoria_birth",
+    "label": "Birth of Queen Victoria",
+    "sort_year": 1819,
+    "date_display": "24 May 1819",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Queen_Victoria"
+  },
+  {
+    "id": "napoleon_death",
+    "label": "Death of Napoleon Bonaparte",
+    "sort_year": 1821,
+    "date_display": "5 May 1821",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Napoleon"
+  },
+  {
+    "id": "beethoven_death",
+    "label": "Death of Ludwig van Beethoven",
+    "sort_year": 1827,
+    "date_display": "26 March 1827",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+  },
+  {
+    "id": "lincoln_assassination",
+    "label": "Assassination of Abraham Lincoln",
+    "sort_year": 1865,
+    "date_display": "15 April 1865",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Abraham_Lincoln"
+  },
+  {
+    "id": "marie_curie_birth",
+    "label": "Birth of Marie Curie",
+    "sort_year": 1867,
+    "date_display": "7 November 1867",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Marie_Curie"
+  },
+  {
+    "id": "gandhi_birth",
+    "label": "Birth of Mahatma Gandhi",
+    "sort_year": 1869,
+    "date_display": "2 October 1869",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+  },
+  {
+    "id": "churchill_birth",
+    "label": "Birth of Winston Churchill",
+    "sort_year": 1874,
+    "date_display": "30 November 1874",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Winston_Churchill"
+  },
+  {
+    "id": "einstein_birth",
+    "label": "Birth of Albert Einstein",
+    "sort_year": 1879,
+    "date_display": "14 March 1879",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Albert_Einstein"
+  },
+  {
+    "id": "kafka_death",
+    "label": "Death of Franz Kafka",
+    "sort_year": 1924,
+    "date_display": "3 June 1924",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Franz_Kafka"
+  },
+  {
+    "id": "tesla_death",
+    "label": "Death of Nikola Tesla",
+    "sort_year": 1943,
+    "date_display": "7 January 1943",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+  },
+  {
+    "id": "gandhi_assassination",
+    "label": "Assassination of Mahatma Gandhi",
+    "sort_year": 1948,
+    "date_display": "30 January 1948",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+  },
+  {
+    "id": "jfk_assassination",
+    "label": "Assassination of John F. Kennedy",
+    "sort_year": 1963,
+    "date_display": "22 November 1963",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/John_F._Kennedy"
+  },
+  {
+    "id": "mlk_assassination",
+    "label": "Assassination of Martin Luther King Jr.",
+    "sort_year": 1968,
+    "date_display": "4 April 1968",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr."
+  },
+  {
+    "id": "neil_armstrong_death",
+    "label": "Death of Neil Armstrong",
+    "sort_year": 2012,
+    "date_display": "25 August 2012",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Neil_Armstrong"
+  },
+  {
+    "id": "mandela_death",
+    "label": "Death of Nelson Mandela",
+    "sort_year": 2013,
+    "date_display": "5 December 2013",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+  },
+  {
+    "id": "hawking_death",
+    "label": "Death of Stephen Hawking",
+    "sort_year": 2018,
+    "date_display": "14 March 2018",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Stephen_Hawking"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "cloaca_maxima_built",
+    "label": "Construction of the Cloaca Maxima (Roman sewer)",
+    "sort_year": -600,
+    "date_display": "c. 600 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cloaca_Maxima"
+  },
+  {
+    "id": "wheel_invented",
+    "label": "Invention of the wheel",
+    "sort_year": -3500,
+    "date_display": "c. 3500 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wheel"
+  },
+  {
+    "id": "bronze_alloying_begins",
+    "label": "Bronze alloying begins in Mesopotamia",
+    "sort_year": -2800,
+    "date_display": "c. 2800 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bronze"
+  },
+  {
+    "id": "glass_vessels_made",
+    "label": "First glass vessels made in Egypt and Mesopotamia",
+    "sort_year": -1500,
+    "date_display": "c. 1500 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Glass"
+  },
+  {
+    "id": "iron_smelting_begins",
+    "label": "Iron smelting becomes widespread",
+    "sort_year": -1200,
+    "date_display": "c. 1200 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron_Age"
+  },
+  {
+    "id": "aqua_appia_built",
+    "label": "Construction of the Aqua Appia (first Roman aqueduct)",
+    "sort_year": -312,
+    "date_display": "312 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Aqua_Appia"
+  },
+  {
+    "id": "paper_invented",
+    "label": "Cai Lun standardizes papermaking",
+    "sort_year": 105,
+    "date_display": "105 CE",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Papermaking"
+  },
+  {
+    "id": "paper_money_issued",
+    "label": "First government-issued paper money (Song dynasty)",
+    "sort_year": 1024,
+    "date_display": "1024",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Banknote"
+  },
+  {
+    "id": "movable_type_invented",
+    "label": "Bi Sheng invents movable-type printing",
+    "sort_year": 1040,
+    "date_display": "c. 1040",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Movable_type"
+  },
+  {
+    "id": "pocket_watch_invented",
+    "label": "Peter Henlein builds the first pocket watch",
+    "sort_year": 1510,
+    "date_display": "c. 1510",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pocket_watch"
+  },
+  {
+    "id": "microscope_invented",
+    "label": "Zacharias Janssen invents the compound microscope",
+    "sort_year": 1590,
+    "date_display": "c. 1590",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Microscope"
+  },
+  {
+    "id": "telescope_invented",
+    "label": "Hans Lippershey demonstrates the telescope",
+    "sort_year": 1608,
+    "date_display": "1608",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Telescope"
+  },
+  {
+    "id": "submarine_built",
+    "label": "Cornelis Drebbel builds a working submarine",
+    "sort_year": 1620,
+    "date_display": "1620",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Submarine"
+  },
+  {
+    "id": "barometer_invented",
+    "label": "Evangelista Torricelli invents the barometer",
+    "sort_year": 1643,
+    "date_display": "1643",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Barometer"
+  },
+  {
+    "id": "pendulum_clock_invented",
+    "label": "Christiaan Huygens builds the first pendulum clock",
+    "sort_year": 1656,
+    "date_display": "1656",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pendulum_clock"
+  },
+  {
+    "id": "thermometer_fahrenheit",
+    "label": "Daniel Gabriel Fahrenheit invents the mercury thermometer",
+    "sort_year": 1714,
+    "date_display": "1714",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Thermometer"
+  },
+  {
+    "id": "eraser_invented",
+    "label": "Edward Nairne popularizes the rubber eraser",
+    "sort_year": 1770,
+    "date_display": "1770",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Eraser"
+  },
+  {
+    "id": "pencil_invented",
+    "label": "Nicolas-Jacques Conte patents the modern pencil",
+    "sort_year": 1795,
+    "date_display": "1795",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pencil"
+  },
+  {
+    "id": "parachute_jump",
+    "label": "Andre-Jacques Garnerin makes the first parachute jump from a balloon",
+    "sort_year": 1797,
+    "date_display": "22 October 1797",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Andr%C3%A9-Jacques_Garnerin"
+  },
+  {
+    "id": "tin_can_patented",
+    "label": "Peter Durand patents the tin can",
+    "sort_year": 1810,
+    "date_display": "25 August 1810",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tin_can"
+  },
+  {
+    "id": "camera_invented",
+    "label": "Nicephore Niepce constructs an early photographic camera",
+    "sort_year": 1816,
+    "date_display": "1816",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Camera"
+  },
+  {
+    "id": "stethoscope_invented",
+    "label": "Rene Laennec invents the stethoscope",
+    "sort_year": 1816,
+    "date_display": "1816",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Stethoscope"
+  },
+  {
+    "id": "draisine_invented",
+    "label": "Karl von Drais builds the draisine, forerunner of the bicycle",
+    "sort_year": 1817,
+    "date_display": "1817",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Draisine"
+  },
+  {
+    "id": "anesthesia_ether",
+    "label": "First public demonstration of ether anesthesia",
+    "sort_year": 1846,
+    "date_display": "16 October 1846",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Anesthesia"
+  },
+  {
+    "id": "safety_pin_patented",
+    "label": "Walter Hunt patents the safety pin",
+    "sort_year": 1849,
+    "date_display": "10 April 1849",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Safety_pin"
+  },
+  {
+    "id": "elevator_safety_brake",
+    "label": "Elisha Otis invents the elevator safety brake",
+    "sort_year": 1852,
+    "date_display": "1852",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Elisha_Otis"
+  },
+  {
+    "id": "glider_cayley",
+    "label": "George Cayley builds a successful manned glider",
+    "sort_year": 1853,
+    "date_display": "1853",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/George_Cayley"
+  },
+  {
+    "id": "internal_combustion_engine",
+    "label": "Etienne Lenoir builds the first commercially successful internal combustion engine",
+    "sort_year": 1860,
+    "date_display": "1860",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Internal_combustion_engine"
+  },
+  {
+    "id": "pasteurization_invented",
+    "label": "Louis Pasteur develops pasteurization",
+    "sort_year": 1864,
+    "date_display": "1864",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pasteurization"
+  },
+  {
+    "id": "traffic_light_installed",
+    "label": "First gas-lit traffic signal installed in London",
+    "sort_year": 1868,
+    "date_display": "9 December 1868",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Traffic_light"
+  },
+  {
+    "id": "typewriter_commercial",
+    "label": "Remington begins commercial production of the typewriter",
+    "sort_year": 1874,
+    "date_display": "1874",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Typewriter"
+  },
+  {
+    "id": "microphone_invented",
+    "label": "Emile Berliner invents the carbon microphone",
+    "sort_year": 1876,
+    "date_display": "1876",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Microphone"
+  },
+  {
+    "id": "loudspeaker_patented",
+    "label": "Ernst Siemens patents the moving-coil loudspeaker",
+    "sort_year": 1877,
+    "date_display": "14 December 1877",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Loudspeaker"
+  },
+  {
+    "id": "phonograph_invented",
+    "label": "Thomas Edison invents the phonograph",
+    "sort_year": 1877,
+    "date_display": "1877",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Phonograph"
+  },
+  {
+    "id": "electric_light_bulb",
+    "label": "Edison demonstrates a practical incandescent light bulb",
+    "sort_year": 1879,
+    "date_display": "21 October 1879",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+  },
+  {
+    "id": "motorcycle_daimler",
+    "label": "Gottlieb Daimler builds the first petroleum-fueled motorcycle",
+    "sort_year": 1885,
+    "date_display": "1885",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Daimler_Reitwagen"
+  },
+  {
+    "id": "escalator_invented",
+    "label": "Jesse Reno invents the escalator",
+    "sort_year": 1891,
+    "date_display": "1891",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Escalator"
+  },
+  {
+    "id": "tractor_froelich",
+    "label": "John Froelich builds the first gasoline tractor",
+    "sort_year": 1892,
+    "date_display": "1892",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tractor"
+  },
+  {
+    "id": "radio_marconi",
+    "label": "Guglielmo Marconi transmits radio signals",
+    "sort_year": 1895,
+    "date_display": "1895",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+  },
+  {
+    "id": "vacuum_cleaner_invented",
+    "label": "Hubert Cecil Booth invents the powered vacuum cleaner",
+    "sort_year": 1901,
+    "date_display": "1901",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Vacuum_cleaner"
+  },
+  {
+    "id": "air_conditioning_invented",
+    "label": "Willis Carrier builds the first modern air conditioner",
+    "sort_year": 1902,
+    "date_display": "17 July 1902",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Air_conditioning"
+  },
+  {
+    "id": "helicopter_cornu",
+    "label": "Paul Cornu makes the first free flight in a helicopter",
+    "sort_year": 1907,
+    "date_display": "13 November 1907",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Cornu"
+  },
+  {
+    "id": "washing_machine_thor",
+    "label": "The Thor, the first electric washing machine, is introduced",
+    "sort_year": 1908,
+    "date_display": "1908",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Washing_machine"
+  },
+  {
+    "id": "zipper_invented",
+    "label": "Gideon Sundback perfects the modern zipper",
+    "sort_year": 1913,
+    "date_display": "1913",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Zipper"
+  },
+  {
+    "id": "refrigerator_frigidaire",
+    "label": "Frigidaire introduces the first self-contained home refrigerator",
+    "sort_year": 1923,
+    "date_display": "1923",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Refrigerator"
+  },
+  {
+    "id": "television_farnsworth",
+    "label": "Philo Farnsworth demonstrates the first electronic television",
+    "sort_year": 1927,
+    "date_display": "7 September 1927",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+  },
+  {
+    "id": "jet_engine_whittle",
+    "label": "Frank Whittle patents the turbojet engine",
+    "sort_year": 1930,
+    "date_display": "16 January 1930",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Frank_Whittle"
+  },
+  {
+    "id": "radar_demonstrated",
+    "label": "Robert Watson-Watt demonstrates radar",
+    "sort_year": 1935,
+    "date_display": "26 February 1935",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Radar"
+  },
+  {
+    "id": "ballpoint_pen_patented",
+    "label": "Laszlo Biro patents the ballpoint pen",
+    "sort_year": 1938,
+    "date_display": "1938",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ballpoint_pen"
+  },
+  {
+    "id": "velcro_invented",
+    "label": "George de Mestral invents Velcro",
+    "sort_year": 1941,
+    "date_display": "1941",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Velcro"
+  },
+  {
+    "id": "microwave_oven_patented",
+    "label": "Percy Spencer patents the microwave oven",
+    "sort_year": 1945,
+    "date_display": "8 October 1945",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Microwave_oven"
+  },
+  {
+    "id": "credit_card_diners",
+    "label": "Diners Club introduces the first credit card",
+    "sort_year": 1950,
+    "date_display": "1950",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Credit_card"
+  },
+  {
+    "id": "barcode_invented",
+    "label": "Norman Joseph Woodland patents the barcode",
+    "sort_year": 1952,
+    "date_display": "1952",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Barcode"
+  },
+  {
+    "id": "atm_installed",
+    "label": "Barclays installs the first ATM",
+    "sort_year": 1967,
+    "date_display": "27 June 1967",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/ATM"
+  },
+  {
+    "id": "post_it_adhesive",
+    "label": "Spencer Silver invents the Post-it note adhesive",
+    "sort_year": 1968,
+    "date_display": "1968",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Post-it_note"
+  },
+  {
+    "id": "email_sent",
+    "label": "Ray Tomlinson sends the first network email",
+    "sort_year": 1971,
+    "date_display": "1971",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Email"
+  },
+  {
+    "id": "gps_first_satellite",
+    "label": "Launch of the first GPS satellite",
+    "sort_year": 1978,
+    "date_display": "22 February 1978",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+  },
+  {
+    "id": "sms_sent",
+    "label": "First SMS text message sent",
+    "sort_year": 1992,
+    "date_display": "3 December 1992",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/SMS"
+  },
+  {
+    "id": "qr_code_invented",
+    "label": "Denso Wave invents the QR code",
+    "sort_year": 1994,
+    "date_display": "1994",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/QR_code"
+  },
+  {
+    "id": "pottery_invented",
+    "label": "Earliest known pottery vessels produced",
+    "sort_year": -20000,
+    "date_display": "c. 20,000 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pottery"
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "pythagoras_birth",
+    "label": "Birth of Pythagoras",
+    "sort_year": -570,
+    "date_display": "c. 570 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pythagoras"
+  },
+  {
+    "id": "hippocrates_birth",
+    "label": "Birth of Hippocrates",
+    "sort_year": -460,
+    "date_display": "c. 460 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hippocrates"
+  },
+  {
+    "id": "euclid_birth",
+    "label": "Birth of Euclid",
+    "sort_year": -325,
+    "date_display": "c. 325 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Euclid"
+  },
+  {
+    "id": "ptolemy_birth",
+    "label": "Birth of Claudius Ptolemy",
+    "sort_year": 100,
+    "date_display": "c. 100 CE",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ptolemy"
+  },
+  {
+    "id": "al_khwarizmi_birth",
+    "label": "Birth of Al-Khwarizmi",
+    "sort_year": 780,
+    "date_display": "c. 780",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Al-Khwarizmi"
+  },
+  {
+    "id": "avicenna_birth",
+    "label": "Birth of Avicenna (Ibn Sina)",
+    "sort_year": 980,
+    "date_display": "c. 980",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Avicenna"
+  },
+  {
+    "id": "galileo_birth",
+    "label": "Birth of Galileo Galilei",
+    "sort_year": 1564,
+    "date_display": "15 February 1564",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+  },
+  {
+    "id": "descartes_birth",
+    "label": "Birth of René Descartes",
+    "sort_year": 1596,
+    "date_display": "31 March 1596",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes"
+  },
+  {
+    "id": "pascal_birth",
+    "label": "Birth of Blaise Pascal",
+    "sort_year": 1623,
+    "date_display": "19 June 1623",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Blaise_Pascal"
+  },
+  {
+    "id": "leibniz_birth",
+    "label": "Birth of Gottfried Wilhelm Leibniz",
+    "sort_year": 1646,
+    "date_display": "1 July 1646",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz"
+  },
+  {
+    "id": "euler_birth",
+    "label": "Birth of Leonhard Euler",
+    "sort_year": 1707,
+    "date_display": "15 April 1707",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Leonhard_Euler"
+  },
+  {
+    "id": "lavoisier_birth",
+    "label": "Birth of Antoine Lavoisier",
+    "sort_year": 1743,
+    "date_display": "26 August 1743",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Antoine_Lavoisier"
+  },
+  {
+    "id": "gauss_birth",
+    "label": "Birth of Carl Friedrich Gauss",
+    "sort_year": 1777,
+    "date_display": "30 April 1777",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss"
+  },
+  {
+    "id": "faraday_birth",
+    "label": "Birth of Michael Faraday",
+    "sort_year": 1791,
+    "date_display": "22 September 1791",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Faraday"
+  },
+  {
+    "id": "maxwell_birth",
+    "label": "Birth of James Clerk Maxwell",
+    "sort_year": 1831,
+    "date_display": "13 June 1831",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell"
+  },
+  {
+    "id": "pasteur_birth",
+    "label": "Birth of Louis Pasteur",
+    "sort_year": 1822,
+    "date_display": "27 December 1822",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+  },
+  {
+    "id": "mendeleev_birth",
+    "label": "Birth of Dmitri Mendeleev",
+    "sort_year": 1834,
+    "date_display": "8 February 1834",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"
+  },
+  {
+    "id": "planck_birth",
+    "label": "Birth of Max Planck",
+    "sort_year": 1858,
+    "date_display": "23 April 1858",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Planck"
+  },
+  {
+    "id": "curie_pierre_birth",
+    "label": "Birth of Pierre Curie",
+    "sort_year": 1859,
+    "date_display": "15 May 1859",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pierre_Curie"
+  },
+  {
+    "id": "turing_birth",
+    "label": "Birth of Alan Turing",
+    "sort_year": 1912,
+    "date_display": "23 June 1912",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Turing"
+  },
+  {
+    "id": "vivaldi_birth",
+    "label": "Birth of Antonio Vivaldi",
+    "sort_year": 1678,
+    "date_display": "4 March 1678",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+  },
+  {
+    "id": "handel_birth",
+    "label": "Birth of George Frideric Handel",
+    "sort_year": 1685,
+    "date_display": "23 February 1685",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/George_Frideric_Handel"
+  },
+  {
+    "id": "haydn_birth",
+    "label": "Birth of Joseph Haydn",
+    "sort_year": 1732,
+    "date_display": "31 March 1732",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_Haydn"
+  },
+  {
+    "id": "schubert_birth",
+    "label": "Birth of Franz Schubert",
+    "sort_year": 1797,
+    "date_display": "31 January 1797",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Franz_Schubert"
+  },
+  {
+    "id": "chopin_birth",
+    "label": "Birth of Frédéric Chopin",
+    "sort_year": 1810,
+    "date_display": "1 March 1810",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+  },
+  {
+    "id": "wagner_birth",
+    "label": "Birth of Richard Wagner",
+    "sort_year": 1813,
+    "date_display": "22 May 1813",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Wagner"
+  },
+  {
+    "id": "brahms_birth",
+    "label": "Birth of Johannes Brahms",
+    "sort_year": 1833,
+    "date_display": "7 May 1833",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Johannes_Brahms"
+  },
+  {
+    "id": "tschaikovsky_birth",
+    "label": "Birth of Pyotr Ilyich Tchaikovsky",
+    "sort_year": 1840,
+    "date_display": "7 May 1840",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky"
+  },
+  {
+    "id": "debussy_birth",
+    "label": "Birth of Claude Debussy",
+    "sort_year": 1862,
+    "date_display": "22 August 1862",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Claude_Debussy"
+  },
+  {
+    "id": "stravinsky_birth",
+    "label": "Birth of Igor Stravinsky",
+    "sort_year": 1882,
+    "date_display": "17 June 1882",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Igor_Stravinsky"
+  },
+  {
+    "id": "botticelli_birth",
+    "label": "Birth of Sandro Botticelli",
+    "sort_year": 1445,
+    "date_display": "c. 1445",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sandro_Botticelli"
+  },
+  {
+    "id": "raphael_birth",
+    "label": "Birth of Raphael",
+    "sort_year": 1483,
+    "date_display": "28 March 1483",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Raphael"
+  },
+  {
+    "id": "caravaggio_birth",
+    "label": "Birth of Caravaggio",
+    "sort_year": 1571,
+    "date_display": "29 September 1571",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Caravaggio"
+  },
+  {
+    "id": "rubens_birth",
+    "label": "Birth of Peter Paul Rubens",
+    "sort_year": 1577,
+    "date_display": "28 June 1577",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+  },
+  {
+    "id": "velazquez_birth",
+    "label": "Birth of Diego Velázquez",
+    "sort_year": 1599,
+    "date_display": "6 June 1599",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+  },
+  {
+    "id": "vermeer_birth",
+    "label": "Birth of Johannes Vermeer",
+    "sort_year": 1632,
+    "date_display": "31 October 1632",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Johannes_Vermeer"
+  },
+  {
+    "id": "goya_birth",
+    "label": "Birth of Francisco Goya",
+    "sort_year": 1746,
+    "date_display": "30 March 1746",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Francisco_Goya"
+  },
+  {
+    "id": "turner_birth",
+    "label": "Birth of J. M. W. Turner",
+    "sort_year": 1775,
+    "date_display": "23 April 1775",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/J._M._W._Turner"
+  },
+  {
+    "id": "van_gogh_birth",
+    "label": "Birth of Vincent van Gogh",
+    "sort_year": 1853,
+    "date_display": "30 March 1853",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"
+  },
+  {
+    "id": "picasso_birth",
+    "label": "Birth of Pablo Picasso",
+    "sort_year": 1881,
+    "date_display": "25 October 1881",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pablo_Picasso"
+  },
+  {
+    "id": "jesse_owens_birth",
+    "label": "Birth of Jesse Owens",
+    "sort_year": 1913,
+    "date_display": "12 September 1913",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Jesse_Owens"
+  },
+  {
+    "id": "jesse_owens_olympics",
+    "label": "Jesse Owens wins four gold medals at the Berlin Olympics",
+    "sort_year": 1936,
+    "date_display": "9 August 1936",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Jesse_Owens"
+  },
+  {
+    "id": "pele_birth",
+    "label": "Birth of Pelé",
+    "sort_year": 1940,
+    "date_display": "23 October 1940",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+  },
+  {
+    "id": "muhammad_ali_birth",
+    "label": "Birth of Muhammad Ali",
+    "sort_year": 1942,
+    "date_display": "17 January 1942",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+  },
+  {
+    "id": "billie_jean_king_birth",
+    "label": "Birth of Billie Jean King",
+    "sort_year": 1943,
+    "date_display": "22 November 1943",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Billie_Jean_King"
+  },
+  {
+    "id": "maradona_birth",
+    "label": "Birth of Diego Maradona",
+    "sort_year": 1960,
+    "date_display": "30 October 1960",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Diego_Maradona"
+  },
+  {
+    "id": "michael_jordan_birth",
+    "label": "Birth of Michael Jordan",
+    "sort_year": 1963,
+    "date_display": "17 February 1963",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Jordan"
+  },
+  {
+    "id": "siddhartha_gautama_birth",
+    "label": "Birth of Siddhartha Gautama (Buddha)",
+    "sort_year": -563,
+    "date_display": "c. 563 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Buddha"
+  },
+  {
+    "id": "jesus_birth",
+    "label": "Birth of Jesus of Nazareth",
+    "sort_year": -4,
+    "date_display": "c. 4 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Jesus"
+  },
+  {
+    "id": "laozi_birth",
+    "label": "Birth of Laozi",
+    "sort_year": -571,
+    "date_display": "c. 571 BC",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Laozi"
+  },
+  {
+    "id": "guru_nanak_birth",
+    "label": "Birth of Guru Nanak",
+    "sort_year": 1469,
+    "date_display": "15 April 1469",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Guru_Nanak"
+  },
+  {
+    "id": "pope_gregory_i_birth",
+    "label": "Birth of Pope Gregory I",
+    "sort_year": 540,
+    "date_display": "c. 540",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pope_Gregory_I"
+  },
+  {
+    "id": "pope_leo_iii_birth",
+    "label": "Birth of Pope Leo III",
+    "sort_year": 750,
+    "date_display": "c. 750",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pope_Leo_III"
+  },
+  {
+    "id": "pope_urban_ii_birth",
+    "label": "Birth of Pope Urban II",
+    "sort_year": 1042,
+    "date_display": "c. 1042",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pope_Urban_II"
+  },
+  
+
+
+
+  {
+    "id": "cosimo_de_medici_birth",
+    "label": "Birth of Cosimo de' Medici",
+    "sort_year": 1389,
+    "date_display": "27 September 1389",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cosimo_de%27_Medici"
+  },
+  {
+    "id": "andrew_carnegie_birth",
+    "label": "Birth of Andrew Carnegie",
+    "sort_year": 1835,
+    "date_display": "25 November 1835",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Andrew_Carnegie"
+  },
+  {
+    "id": "rockefeller_birth",
+    "label": "Birth of John D. Rockefeller",
+    "sort_year": 1839,
+    "date_display": "8 July 1839",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/John_D._Rockefeller"
+  },
+  {
+    "id": "henry_ford_birth",
+    "label": "Birth of Henry Ford",
+    "sort_year": 1863,
+    "date_display": "30 July 1863",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Henry_Ford"
+  },
+  {
+    "id": "walt_disney_birth",
+    "label": "Birth of Walt Disney",
+    "sort_year": 1901,
+    "date_display": "5 December 1901",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Walt_Disney"
+  },
+  {
+    "id": "steve_jobs_birth",
+    "label": "Birth of Steve Jobs",
+    "sort_year": 1955,
+    "date_display": "24 February 1955",
+    "category": "people",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+  }
+]
