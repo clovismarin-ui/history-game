@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "euclid_elements",
+    "label": "Publication of Euclid's Elements",
+    "sort_year": -300,
+    "date_display": "300 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Euclid%27s_Elements"
+  },
+  {
+    "id": "eratosthenes_measures_earth",
+    "label": "Eratosthenes measures the circumference of the Earth",
+    "sort_year": -240,
+    "date_display": "240 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Eratosthenes"
+  },
+  {
+    "id": "fibonacci_liber_abaci",
+    "label": "Fibonacci publishes Liber Abaci",
+    "sort_year": 1202,
+    "date_display": "1202",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Liber_Abaci"
+  },
+  {
+    "id": "copernicus_de_revolutionibus",
+    "label": "Copernicus publishes De revolutionibus",
+    "sort_year": 1543,
+    "date_display": "1543",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium"
+  },
+  {
+    "id": "galileo_telescopic_observations",
+    "label": "Galileo's first telescopic astronomical observations",
+    "sort_year": 1609,
+    "date_display": "1609",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+  },
+  {
+    "id": "harvey_blood_circulation",
+    "label": "William Harvey describes the circulation of blood",
+    "sort_year": 1628,
+    "date_display": "1628",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/William_Harvey"
+  },
+  {
+    "id": "descartes_la_geometrie",
+    "label": "Descartes publishes La Géométrie (coordinate geometry)",
+    "sort_year": 1637,
+    "date_display": "1637",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/La_G%C3%A9om%C3%A9trie"
+  },
+  {
+    "id": "hooke_cells",
+    "label": "Robert Hooke observes and names cells",
+    "sort_year": 1665,
+    "date_display": "1665",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Micrographia"
+  },
+  {
+    "id": "leibniz_calculus",
+    "label": "Leibniz publishes the first paper on calculus",
+    "sort_year": 1684,
+    "date_display": "1684",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz"
+  },
+  {
+    "id": "newton_principia",
+    "label": "Publication of Newton's Principia",
+    "sort_year": 1687,
+    "date_display": "5 July 1687",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica"
+  },
+  {
+    "id": "newcomen_steam_engine",
+    "label": "Thomas Newcomen builds the first practical atmospheric steam engine",
+    "sort_year": 1712,
+    "date_display": "1712",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine"
+  },
+  {
+    "id": "kay_flying_shuttle",
+    "label": "John Kay patents the flying shuttle",
+    "sort_year": 1733,
+    "date_display": "26 May 1733",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Flying_shuttle"
+  },
+  {
+    "id": "linnaeus_systema_naturae",
+    "label": "Linnaeus publishes Systema Naturae",
+    "sort_year": 1735,
+    "date_display": "1735",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Systema_Naturae"
+  },
+  {
+    "id": "hargreaves_spinning_jenny",
+    "label": "Invention of the spinning jenny by James Hargreaves",
+    "sort_year": 1764,
+    "date_display": "1764",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Spinning_jenny"
+  },
+  {
+    "id": "watt_steam_engine",
+    "label": "James Watt patents the separate condenser steam engine",
+    "sort_year": 1769,
+    "date_display": "5 January 1769",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Watt_steam_engine"
+  },
+  {
+    "id": "herschel_discovers_uranus",
+    "label": "William Herschel discovers Uranus",
+    "sort_year": 1781,
+    "date_display": "13 March 1781",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Uranus"
+  },
+  {
+    "id": "montgolfier_balloon_demo",
+    "label": "First public demonstration of the Montgolfier hot-air balloon",
+    "sort_year": 1783,
+    "date_display": "4 June 1783",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
+  },
+  {
+    "id": "whitney_cotton_gin",
+    "label": "Eli Whitney patents the cotton gin",
+    "sort_year": 1793,
+    "date_display": "14 March 1793",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cotton_gin"
+  },
+  {
+    "id": "jenner_smallpox_vaccine",
+    "label": "Edward Jenner administers the first smallpox vaccine",
+    "sort_year": 1796,
+    "date_display": "14 May 1796",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+  },
+  {
+    "id": "volta_voltaic_pile",
+    "label": "Alessandro Volta invents the voltaic pile (first electric battery)",
+    "sort_year": 1800,
+    "date_display": "20 March 1800",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Voltaic_pile"
+  },
+  {
+    "id": "jacquard_loom",
+    "label": "Joseph Marie Jacquard patents the Jacquard loom",
+    "sort_year": 1801,
+    "date_display": "1801",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Jacquard_machine"
+  },
+  {
+    "id": "trevithick_locomotive",
+    "label": "Richard Trevithick runs the first steam locomotive on rails",
+    "sort_year": 1804,
+    "date_display": "21 February 1804",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Richard_Trevithick"
+  },
+  {
+    "id": "fulton_steamboat",
+    "label": "Robert Fulton's Clermont makes the first commercial steamboat voyage",
+    "sort_year": 1807,
+    "date_display": "17 August 1807",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/North_River_Steamboat"
+  },
+  {
+    "id": "stockton_darlington_railway",
+    "label": "Opening of the Stockton and Darlington Railway",
+    "sort_year": 1825,
+    "date_display": "27 September 1825",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway"
+  },
+  {
+    "id": "niepce_first_photograph",
+    "label": "Nicéphore Niépce produces the first permanent photograph",
+    "sort_year": 1826,
+    "date_display": "1826",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras"
+  },
+  {
+    "id": "faraday_electromagnetic_induction",
+    "label": "Michael Faraday discovers electromagnetic induction",
+    "sort_year": 1831,
+    "date_display": "29 August 1831",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Faraday"
+  },
+  {
+    "id": "daguerreotype_process",
+    "label": "Announcement of the daguerreotype photographic process",
+    "sort_year": 1839,
+    "date_display": "19 August 1839",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Daguerreotype"
+  },
+  {
+    "id": "morse_telegraph",
+    "label": "Samuel Morse sends the first telegraph message",
+    "sort_year": 1844,
+    "date_display": "24 May 1844",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Samuel_Morse"
+  },
+  {
+    "id": "howe_sewing_machine",
+    "label": "Elias Howe patents the sewing machine",
+    "sort_year": 1846,
+    "date_display": "10 September 1846",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Elias_Howe"
+  },
+  {
+    "id": "boole_logic",
+    "label": "George Boole publishes The Mathematical Analysis of Logic",
+    "sort_year": 1847,
+    "date_display": "1847",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mathematical_Analysis_of_Logic"
+  },
+  {
+    "id": "giffard_airship",
+    "label": "Henri Giffard makes the first powered airship flight",
+    "sort_year": 1852,
+    "date_display": "24 September 1852",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Henri_Giffard"
+  },
+  {
+    "id": "john_snow_cholera",
+    "label": "John Snow maps the Broad Street cholera outbreak",
+    "sort_year": 1854,
+    "date_display": "1854",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+  },
+  {
+    "id": "bessemer_process",
+    "label": "Henry Bessemer patents the Bessemer process for steel",
+    "sort_year": 1856,
+    "date_display": "1856",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bessemer_process"
+  },
+  {
+    "id": "darwin_origin_species",
+    "label": "Publication of Darwin's On the Origin of Species",
+    "sort_year": 1859,
+    "date_display": "24 November 1859",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+  },
+  {
+    "id": "london_underground_opens",
+    "label": "Opening of the London Underground",
+    "sort_year": 1863,
+    "date_display": "10 January 1863",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/London_Underground"
+  },
+  {
+    "id": "mendel_genetics",
+    "label": "Gregor Mendel presents his laws of inheritance",
+    "sort_year": 1865,
+    "date_display": "8 February 1865",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+  },
+  {
+    "id": "lister_antiseptic",
+    "label": "Joseph Lister introduces antiseptic surgery",
+    "sort_year": 1867,
+    "date_display": "1867",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Joseph_Lister"
+  },
+  {
+    "id": "mendeleev_periodic_table",
+    "label": "Dmitri Mendeleev presents the periodic table",
+    "sort_year": 1869,
+    "date_display": "6 March 1869",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Periodic_table"
+  },
+  {
+    "id": "bell_telephone",
+    "label": "Alexander Graham Bell patents the telephone",
+    "sort_year": 1876,
+    "date_display": "7 March 1876",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
+  },
+  {
+    "id": "koch_tuberculosis",
+    "label": "Robert Koch identifies the bacterium causing tuberculosis",
+    "sort_year": 1882,
+    "date_display": "24 March 1882",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Robert_Koch"
+  },
+  {
+    "id": "parsons_steam_turbine",
+    "label": "Charles Parsons patents the steam turbine",
+    "sort_year": 1884,
+    "date_display": "1884",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Steam_turbine"
+  },
+  {
+    "id": "benz_automobile",
+    "label": "Karl Benz patents the Benz Patent-Motorwagen",
+    "sort_year": 1886,
+    "date_display": "29 January 1886",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+  },
+  {
+    "id": "hertz_radio_waves",
+    "label": "Heinrich Hertz demonstrates radio waves",
+    "sort_year": 1888,
+    "date_display": "1888",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+  },
+  {
+    "id": "diesel_engine",
+    "label": "Rudolf Diesel patents the diesel engine",
+    "sort_year": 1892,
+    "date_display": "23 February 1892",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rudolf_Diesel"
+  },
+  {
+    "id": "rontgen_xrays",
+    "label": "Wilhelm Röntgen discovers X-rays",
+    "sort_year": 1895,
+    "date_display": "8 November 1895",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+  },
+  {
+    "id": "thomson_electron",
+    "label": "J. J. Thomson discovers the electron",
+    "sort_year": 1897,
+    "date_display": "30 April 1897",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/J._J._Thomson"
+  },
+  {
+    "id": "planck_quantum",
+    "label": "Max Planck introduces the quantum hypothesis",
+    "sort_year": 1900,
+    "date_display": "14 December 1900",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Planck"
+  },
+  {
+    "id": "landsteiner_blood_groups",
+    "label": "Karl Landsteiner identifies the ABO blood groups",
+    "sort_year": 1902,
+    "date_display": "1902",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Karl_Landsteiner"
+  },
+  {
+    "id": "wright_first_flight",
+    "label": "Wright brothers make the first powered airplane flight",
+    "sort_year": 1903,
+    "date_display": "17 December 1903",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wright_brothers"
+  },
+  {
+    "id": "einstein_relativity",
+    "label": "Einstein publishes the special theory of relativity",
+    "sort_year": 1905,
+    "date_display": "30 June 1905",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers"
+  },
+  {
+    "id": "de_forest_triode",
+    "label": "Lee de Forest invents the triode vacuum tube",
+    "sort_year": 1906,
+    "date_display": "1906",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lee_de_Forest"
+  },
+  {
+    "id": "baekeland_bakelite",
+    "label": "Leo Baekeland invents Bakelite, the first synthetic plastic",
+    "sort_year": 1907,
+    "date_display": "1907",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bakelite"
+  },
+  {
+    "id": "bleriot_channel_crossing",
+    "label": "Louis Blériot makes the first powered flight across the English Channel",
+    "sort_year": 1909,
+    "date_display": "25 July 1909",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Louis_Bl%C3%A9riot"
+  },
+  {
+    "id": "rutherford_nucleus",
+    "label": "Ernest Rutherford discovers the atomic nucleus",
+    "sort_year": 1911,
+    "date_display": "1911",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ernest_Rutherford"
+  },
+  {
+    "id": "first_scheduled_airline",
+    "label": "First scheduled airline passenger service (St. Petersburg–Tampa)",
+    "sort_year": 1914,
+    "date_display": "1 January 1914",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line"
+  },
+  {
+    "id": "wegener_continental_drift",
+    "label": "Alfred Wegener proposes continental drift",
+    "sort_year": 1915,
+    "date_display": "1915",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alfred_Wegener"
+  },
+  {
+    "id": "alcock_brown_transatlantic",
+    "label": "Alcock and Brown make the first non-stop transatlantic flight",
+    "sort_year": 1919,
+    "date_display": "15 June 1919",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alcock_and_Brown"
+  },
+  {
+    "id": "insulin_isolated",
+    "label": "Frederick Banting and Charles Best isolate insulin",
+    "sort_year": 1921,
+    "date_display": "1921",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Insulin"
+  },
+  {
+    "id": "fleming_penicillin",
+    "label": "Alexander Fleming discovers penicillin",
+    "sort_year": 1928,
+    "date_display": "28 September 1928",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alexander_Fleming"
+  },
+  {
+    "id": "godel_incompleteness",
+    "label": "Kurt Gödel publishes the incompleteness theorems",
+    "sort_year": 1931,
+    "date_display": "1931",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Kurt_G%C3%B6del"
+  },
+  {
+    "id": "dc3_first_flight",
+    "label": "First flight of the Douglas DC-3",
+    "sort_year": 1935,
+    "date_display": "17 December 1935",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Douglas_DC-3"
+  },
+  {
+    "id": "turing_computable_numbers",
+    "label": "Alan Turing publishes On Computable Numbers",
+    "sort_year": 1936,
+    "date_display": "12 November 1936",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Turing"
+  },
+  {
+    "id": "nuclear_fission_discovered",
+    "label": "Discovery of nuclear fission",
+    "sort_year": 1938,
+    "date_display": "17 December 1938",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nuclear_fission"
+  },
+  {
+    "id": "heinkel_he178_jet",
+    "label": "First flight of the Heinkel He 178, the first turbojet aircraft",
+    "sort_year": 1939,
+    "date_display": "27 August 1939",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Heinkel_He_178"
+  },
+  {
+    "id": "first_nuclear_chain_reaction",
+    "label": "First self-sustaining nuclear chain reaction (Chicago Pile-1)",
+    "sort_year": 1942,
+    "date_display": "2 December 1942",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
+  },
+  {
+    "id": "von_neumann_architecture",
+    "label": "John von Neumann describes the stored-program computer architecture",
+    "sort_year": 1945,
+    "date_display": "30 June 1945",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture"
+  },
+  {
+    "id": "transistor_invented",
+    "label": "Invention of the transistor at Bell Labs",
+    "sort_year": 1947,
+    "date_display": "23 December 1947",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Transistor"
+  },
+  {
+    "id": "comet_jetliner",
+    "label": "De Havilland Comet enters service as the first commercial jet airliner",
+    "sort_year": 1952,
+    "date_display": "2 May 1952",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/De_Havilland_Comet"
+  },
+  {
+    "id": "dna_double_helix",
+    "label": "Watson and Crick describe the double-helix structure of DNA",
+    "sort_year": 1953,
+    "date_display": "25 April 1953",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/DNA"
+  },
+  {
+    "id": "bell_labs_solar_cell",
+    "label": "Bell Labs demonstrates the first practical silicon solar cell",
+    "sort_year": 1954,
+    "date_display": "25 April 1954",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Solar_cell"
+  },
+  {
+    "id": "integrated_circuit",
+    "label": "Jack Kilby demonstrates the first integrated circuit",
+    "sort_year": 1958,
+    "date_display": "12 September 1958",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Integrated_circuit"
+  },
+  {
+    "id": "plate_tectonics_magnetic_stripes",
+    "label": "Magnetic striping evidence confirms seafloor spreading and plate tectonics",
+    "sort_year": 1963,
+    "date_display": "1963",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Plate_tectonics"
+  },
+  {
+    "id": "cmb_discovered",
+    "label": "Penzias and Wilson discover the cosmic microwave background",
+    "sort_year": 1964,
+    "date_display": "1964",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+  },
+  {
+    "id": "arpanet_first_message",
+    "label": "ARPANET sends its first message",
+    "sort_year": 1969,
+    "date_display": "29 October 1969",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/ARPANET"
+  },
+  {
+    "id": "intel_4004",
+    "label": "Release of the Intel 4004, the first commercial microprocessor",
+    "sort_year": 1971,
+    "date_display": "15 November 1971",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Intel_4004"
+  },
+  {
+    "id": "first_mobile_phone_call",
+    "label": "Martin Cooper makes the first handheld mobile phone call",
+    "sort_year": 1973,
+    "date_display": "3 April 1973",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)"
+  },
+  {
+    "id": "concorde_enters_service",
+    "label": "Concorde enters commercial service",
+    "sort_year": 1976,
+    "date_display": "21 January 1976",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Concorde"
+  },
+  {
+    "id": "first_ivf_baby",
+    "label": "Birth of Louise Brown, the first IVF baby",
+    "sort_year": 1978,
+    "date_display": "25 July 1978",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Louise_Brown"
+  },
+  {
+    "id": "tcp_ip_cutover",
+    "label": "ARPANET completes its switch to TCP/IP",
+    "sort_year": 1983,
+    "date_display": "1 January 1983",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+  },
+  {
+    "id": "berners_lee_www_proposal",
+    "label": "Tim Berners-Lee proposes the World Wide Web",
+    "sort_year": 1989,
+    "date_display": "12 March 1989",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+  },
+  {
+    "id": "first_website_launched",
+    "label": "Launch of the first World Wide Web website",
+    "sort_year": 1991,
+    "date_display": "6 August 1991",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+  },
+  {
+    "id": "wiles_fermat",
+    "label": "Andrew Wiles publishes his proof of Fermat's Last Theorem",
+    "sort_year": 1995,
+    "date_display": "1995",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Andrew_Wiles"
+  },
+  {
+    "id": "human_genome_completed",
+    "label": "Completion of the Human Genome Project",
+    "sort_year": 2003,
+    "date_display": "14 April 2003",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Human_Genome_Project"
+  },
+  {
+    "id": "crispr_demonstrated",
+    "label": "CRISPR-Cas9 genome editing demonstrated",
+    "sort_year": 2012,
+    "date_display": "28 June 2012",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
+  },
+  {
+    "id": "lindbergh_first_solo_transatlantic",
+    "label": "Charles Lindbergh completes the first solo non-stop transatlantic flight",
+    "sort_year": 1927,
+    "date_display": "20 May 1927",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Charles_Lindbergh"
+  },
+  {
+    "id": "cloaca_maxima_built",
+    "label": "Construction of the Cloaca Maxima (Roman sewer)",
+    "sort_year": -600,
+    "date_display": "c. 600 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cloaca_Maxima"
+  },
+  {
+    "id": "wheel_invented",
+    "label": "Invention of the wheel",
+    "sort_year": -3500,
+    "date_display": "c. 3500 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wheel"
+  },
+  {
+    "id": "bronze_alloying_begins",
+    "label": "Bronze alloying begins in Mesopotamia",
+    "sort_year": -2800,
+    "date_display": "c. 2800 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bronze"
+  },
+  {
+    "id": "glass_vessels_made",
+    "label": "First glass vessels made in Egypt and Mesopotamia",
+    "sort_year": -1500,
+    "date_display": "c. 1500 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Glass"
+  },
+  {
+    "id": "iron_smelting_begins",
+    "label": "Iron smelting becomes widespread",
+    "sort_year": -1200,
+    "date_display": "c. 1200 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iron_Age"
+  },
+  {
+    "id": "aqua_appia_built",
+    "label": "Construction of the Aqua Appia (first Roman aqueduct)",
+    "sort_year": -312,
+    "date_display": "312 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Aqua_Appia"
+  },
+  {
+    "id": "paper_invented",
+    "label": "Cai Lun standardizes papermaking",
+    "sort_year": 105,
+    "date_display": "105 CE",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Papermaking"
+  },
+  {
+    "id": "paper_money_issued",
+    "label": "First government-issued paper money (Song dynasty)",
+    "sort_year": 1024,
+    "date_display": "1024",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Banknote"
+  },
+  {
+    "id": "movable_type_invented",
+    "label": "Bi Sheng invents movable-type printing",
+    "sort_year": 1040,
+    "date_display": "c. 1040",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Movable_type"
+  },
+  {
+    "id": "pocket_watch_invented",
+    "label": "Peter Henlein builds the first pocket watch",
+    "sort_year": 1510,
+    "date_display": "c. 1510",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pocket_watch"
+  },
+  {
+    "id": "microscope_invented",
+    "label": "Zacharias Janssen invents the compound microscope",
+    "sort_year": 1590,
+    "date_display": "c. 1590",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Microscope"
+  },
+  {
+    "id": "telescope_invented",
+    "label": "Hans Lippershey demonstrates the telescope",
+    "sort_year": 1608,
+    "date_display": "1608",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Telescope"
+  },
+  {
+    "id": "submarine_built",
+    "label": "Cornelis Drebbel builds a working submarine",
+    "sort_year": 1620,
+    "date_display": "1620",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Submarine"
+  },
+  {
+    "id": "barometer_invented",
+    "label": "Evangelista Torricelli invents the barometer",
+    "sort_year": 1643,
+    "date_display": "1643",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Barometer"
+  },
+  {
+    "id": "pendulum_clock_invented",
+    "label": "Christiaan Huygens builds the first pendulum clock",
+    "sort_year": 1656,
+    "date_display": "1656",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pendulum_clock"
+  },
+  {
+    "id": "thermometer_fahrenheit",
+    "label": "Daniel Gabriel Fahrenheit invents the mercury thermometer",
+    "sort_year": 1714,
+    "date_display": "1714",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Thermometer"
+  },
+  {
+    "id": "eraser_invented",
+    "label": "Edward Nairne popularizes the rubber eraser",
+    "sort_year": 1770,
+    "date_display": "1770",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Eraser"
+  },
+  {
+    "id": "pencil_invented",
+    "label": "Nicolas-Jacques Conte patents the modern pencil",
+    "sort_year": 1795,
+    "date_display": "1795",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pencil"
+  },
+  {
+    "id": "parachute_jump",
+    "label": "Andre-Jacques Garnerin makes the first parachute jump from a balloon",
+    "sort_year": 1797,
+    "date_display": "22 October 1797",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Andr%C3%A9-Jacques_Garnerin"
+  },
+  {
+    "id": "tin_can_patented",
+    "label": "Peter Durand patents the tin can",
+    "sort_year": 1810,
+    "date_display": "25 August 1810",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tin_can"
+  },
+  {
+    "id": "camera_invented",
+    "label": "Nicephore Niepce constructs an early photographic camera",
+    "sort_year": 1816,
+    "date_display": "1816",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Camera"
+  },
+  {
+    "id": "stethoscope_invented",
+    "label": "Rene Laennec invents the stethoscope",
+    "sort_year": 1816,
+    "date_display": "1816",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Stethoscope"
+  },
+  {
+    "id": "draisine_invented",
+    "label": "Karl von Drais builds the draisine, forerunner of the bicycle",
+    "sort_year": 1817,
+    "date_display": "1817",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Draisine"
+  },
+  {
+    "id": "anesthesia_ether",
+    "label": "First public demonstration of ether anesthesia",
+    "sort_year": 1846,
+    "date_display": "16 October 1846",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Anesthesia"
+  },
+  {
+    "id": "safety_pin_patented",
+    "label": "Walter Hunt patents the safety pin",
+    "sort_year": 1849,
+    "date_display": "10 April 1849",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Safety_pin"
+  },
+  {
+    "id": "elevator_safety_brake",
+    "label": "Elisha Otis invents the elevator safety brake",
+    "sort_year": 1852,
+    "date_display": "1852",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Elisha_Otis"
+  },
+  {
+    "id": "glider_cayley",
+    "label": "George Cayley builds a successful manned glider",
+    "sort_year": 1853,
+    "date_display": "1853",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/George_Cayley"
+  },
+  {
+    "id": "internal_combustion_engine",
+    "label": "Etienne Lenoir builds the first commercially successful internal combustion engine",
+    "sort_year": 1860,
+    "date_display": "1860",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Internal_combustion_engine"
+  },
+  {
+    "id": "pasteurization_invented",
+    "label": "Louis Pasteur develops pasteurization",
+    "sort_year": 1864,
+    "date_display": "1864",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pasteurization"
+  },
+  {
+    "id": "traffic_light_installed",
+    "label": "First gas-lit traffic signal installed in London",
+    "sort_year": 1868,
+    "date_display": "9 December 1868",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Traffic_light"
+  },
+  {
+    "id": "typewriter_commercial",
+    "label": "Remington begins commercial production of the typewriter",
+    "sort_year": 1874,
+    "date_display": "1874",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Typewriter"
+  },
+  {
+    "id": "microphone_invented",
+    "label": "Emile Berliner invents the carbon microphone",
+    "sort_year": 1876,
+    "date_display": "1876",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Microphone"
+  },
+  {
+    "id": "loudspeaker_patented",
+    "label": "Ernst Siemens patents the moving-coil loudspeaker",
+    "sort_year": 1877,
+    "date_display": "14 December 1877",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Loudspeaker"
+  },
+  {
+    "id": "phonograph_invented",
+    "label": "Thomas Edison invents the phonograph",
+    "sort_year": 1877,
+    "date_display": "1877",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Phonograph"
+  },
+  {
+    "id": "electric_light_bulb",
+    "label": "Edison demonstrates a practical incandescent light bulb",
+    "sort_year": 1879,
+    "date_display": "21 October 1879",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+  },
+  {
+    "id": "motorcycle_daimler",
+    "label": "Gottlieb Daimler builds the first petroleum-fueled motorcycle",
+    "sort_year": 1885,
+    "date_display": "1885",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Daimler_Reitwagen"
+  },
+  {
+    "id": "escalator_invented",
+    "label": "Jesse Reno invents the escalator",
+    "sort_year": 1891,
+    "date_display": "1891",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Escalator"
+  },
+  {
+    "id": "tractor_froelich",
+    "label": "John Froelich builds the first gasoline tractor",
+    "sort_year": 1892,
+    "date_display": "1892",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tractor"
+  },
+  {
+    "id": "radio_marconi",
+    "label": "Guglielmo Marconi transmits radio signals",
+    "sort_year": 1895,
+    "date_display": "1895",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+  },
+  {
+    "id": "vacuum_cleaner_invented",
+    "label": "Hubert Cecil Booth invents the powered vacuum cleaner",
+    "sort_year": 1901,
+    "date_display": "1901",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Vacuum_cleaner"
+  },
+  {
+    "id": "air_conditioning_invented",
+    "label": "Willis Carrier builds the first modern air conditioner",
+    "sort_year": 1902,
+    "date_display": "17 July 1902",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Air_conditioning"
+  },
+  {
+    "id": "helicopter_cornu",
+    "label": "Paul Cornu makes the first free flight in a helicopter",
+    "sort_year": 1907,
+    "date_display": "13 November 1907",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Paul_Cornu"
+  },
+  {
+    "id": "washing_machine_thor",
+    "label": "The Thor, the first electric washing machine, is introduced",
+    "sort_year": 1908,
+    "date_display": "1908",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Washing_machine"
+  },
+  {
+    "id": "zipper_invented",
+    "label": "Gideon Sundback perfects the modern zipper",
+    "sort_year": 1913,
+    "date_display": "1913",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Zipper"
+  },
+  {
+    "id": "refrigerator_frigidaire",
+    "label": "Frigidaire introduces the first self-contained home refrigerator",
+    "sort_year": 1923,
+    "date_display": "1923",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Refrigerator"
+  },
+  {
+    "id": "television_farnsworth",
+    "label": "Philo Farnsworth demonstrates the first electronic television",
+    "sort_year": 1927,
+    "date_display": "7 September 1927",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+  },
+  {
+    "id": "jet_engine_whittle",
+    "label": "Frank Whittle patents the turbojet engine",
+    "sort_year": 1930,
+    "date_display": "16 January 1930",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Frank_Whittle"
+  },
+  {
+    "id": "radar_demonstrated",
+    "label": "Robert Watson-Watt demonstrates radar",
+    "sort_year": 1935,
+    "date_display": "26 February 1935",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Radar"
+  },
+  {
+    "id": "ballpoint_pen_patented",
+    "label": "Laszlo Biro patents the ballpoint pen",
+    "sort_year": 1938,
+    "date_display": "1938",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ballpoint_pen"
+  },
+  {
+    "id": "velcro_invented",
+    "label": "George de Mestral invents Velcro",
+    "sort_year": 1941,
+    "date_display": "1941",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Velcro"
+  },
+  {
+    "id": "microwave_oven_patented",
+    "label": "Percy Spencer patents the microwave oven",
+    "sort_year": 1945,
+    "date_display": "8 October 1945",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Microwave_oven"
+  },
+  {
+    "id": "credit_card_diners",
+    "label": "Diners Club introduces the first credit card",
+    "sort_year": 1950,
+    "date_display": "1950",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Credit_card"
+  },
+  {
+    "id": "barcode_invented",
+    "label": "Norman Joseph Woodland patents the barcode",
+    "sort_year": 1952,
+    "date_display": "1952",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Barcode"
+  },
+  {
+    "id": "atm_installed",
+    "label": "Barclays installs the first ATM",
+    "sort_year": 1967,
+    "date_display": "27 June 1967",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/ATM"
+  },
+  {
+    "id": "post_it_adhesive",
+    "label": "Spencer Silver invents the Post-it note adhesive",
+    "sort_year": 1968,
+    "date_display": "1968",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Post-it_note"
+  },
+  {
+    "id": "email_sent",
+    "label": "Ray Tomlinson sends the first network email",
+    "sort_year": 1971,
+    "date_display": "1971",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Email"
+  },
+  {
+    "id": "gps_first_satellite",
+    "label": "Launch of the first GPS satellite",
+    "sort_year": 1978,
+    "date_display": "22 February 1978",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+  },
+  {
+    "id": "sms_sent",
+    "label": "First SMS text message sent",
+    "sort_year": 1992,
+    "date_display": "3 December 1992",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/SMS"
+  },
+  {
+    "id": "qr_code_invented",
+    "label": "Denso Wave invents the QR code",
+    "sort_year": 1994,
+    "date_display": "1994",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/QR_code"
+  },
+  {
+    "id": "pottery_invented",
+    "label": "Earliest known pottery vessels produced",
+    "sort_year": -20000,
+    "date_display": "c. 20,000 BC",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pottery"
+  }
+]
