@@ -6,9 +6,9 @@ class Menu:
     def __init__(self):
         self.selected = 0
         self.options = [
-            ("classic", "Classic", "Sort a new set of cards each round", (255, 205, 60)),
-            ("incremental", "Incremental", "Place one new event into your growing timeline", (80, 180, 255)),
-            ("compare", "Compare", "Two cards: which one came first?", (120, 225, 140)),
+            ("classic", "A", "Classic", "Sort a new set of cards each round", (255, 205, 60)),
+            ("incremental", "B", "Incremental", "Place one new event into your growing timeline", (80, 180, 255)),
+            ("compare", "C", "Compare", "Two cards: which one came first?", (120, 225, 140)),
         ]
 
     def handle_key(self, key):
@@ -34,7 +34,7 @@ class Menu:
 
         start_y = 280
         spacing_y = 115
-        for i, (mode, title, desc, color) in enumerate(self.options):
+        for i, (mode, key_letter, title, desc, color) in enumerate(self.options):
             y = start_y + i * spacing_y
             if i == self.selected:
                 highlight = pygame.Surface((520, 88), pygame.SRCALPHA)
@@ -45,7 +45,6 @@ class Menu:
                 rect = highlight.get_rect(center=(cx, y + 8))
                 pygame.draw.rect(screen, color, rect, width=2, border_radius=14)
 
-            key_letter = title[0]
             opt_surf = fonts["banner"].render(f"[{key_letter}]  {title}", True, color)
             screen.blit(opt_surf, opt_surf.get_rect(center=(cx, y - 14)))
             desc_surf = fonts["hud_small"].render(desc, True, (175, 180, 195))

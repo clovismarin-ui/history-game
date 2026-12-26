@@ -1,73 +1,79 @@
+import pygame
 from cards import (
     WIDTH,
     HEIGHT,
     CARD_W,
     CARD_H,
     draw_card,
-    draw_pile,
+    draw_rounded_rect,
     draw_timeline_arrow,
 )
 
-FOCUS_CARD_W = 264
-FOCUS_CARD_H = 165
-NEIGHBOR_DX = 275
+SPACING = 28
+LINE_Y = HEIGHT // 2 + 115      # 475
+FLOAT_Y = LINE_Y - CARD_H - 28  # 297
 
 
 def draw(screen, game, fonts):
-    cx = WIDTH // 2
-    cy = HEIGHT // 2 + 10
     n = len(game.cards)
     fi = game.focus_index
-
-    left_count = max(0, fi - 1)
-    right_count = max(0, n - 2 - fi)
-    draw_pile(screen, 95, cy, left_count, fonts["pile_count"])
-    draw_pile(screen, WIDTH - 95, cy, right_count, fonts["pile_count"])
-
     reveal = game.state == "REVEALING"
+    lifted = game.held and not reveal
 
-    if fi > 0:
+    center_x = WIDTH // 2
+    focus_center_local = fi * (CARD_W + SPACING) + CARD_W // 2
+    x_start = center_x - focus_center_local
+
+    for slot in range(n):
+        cx = x_start + slot * (CARD_W + SPACING) + CARD_W // 2
+
+        if slot == fi and lifted:
+            rect = pygame.Rect(0, 0, CARD_W, CARD_H)
+            rect.center = (cx, LINE_Y)
+            draw_rounded_rect(screen, (62, 66, 78), rect, 16, width=2)
+        elif slot == fi:
+            draw_card(
+                screen,
+                game.cards[slot],
+                cx,
+                LINE_Y,
+                fonts["card"],
+                fonts["date"],
+                card_w=CARD_W,
+                card_h=CARD_H,
+                focused=True,
+                held=False,
+                reveal=reveal,
+            )
+        else:
+            draw_card(
+                screen,
+                game.cards[slot],
+                cx,
+                LINE_Y,
+                fonts["card"],
+                fonts["date"],
+                card_w=CARD_W,
+                card_h=CARD_H,
+                focused=False,
+                held=False,
+                reveal=reveal,
+            )
+
+    if lifted:
         draw_card(
             screen,
-            game.cards[fi - 1],
-            cx - NEIGHBOR_DX,
-            cy,
-            fonts["card"],
-            fonts["date"],
+            game.cards[fi],
+            center_x,
+            FLOAT_Y,
+            fonts["card_focus"],
+            fonts["date_focus"],
             card_w=CARD_W,
             card_h=CARD_H,
-            focused=False,
-            held=False,
-            reveal=reveal,
+            focused=True,
+            held=True,
+            reveal=False,
         )
-    if fi < n - 1:
-        draw_card(
-            screen,
-            game.cards[fi + 1],
-            cx + NEIGHBOR_DX,
-            cy,
-            fonts["card"],
-            fonts["date"],
-            card_w=CARD_W,
-            card_h=CARD_H,
-            focused=False,
-            held=False,
-            reveal=reveal,
-        )
-
-    draw_card(
-        screen,
-        game.cards[fi],
-        cx,
-        cy,
-        fonts["card_focus"],
-        fonts["date_focus"],
-        card_w=FOCUS_CARD_W,
-        card_h=FOCUS_CARD_H,
-        focused=True,
-        held=game.held and not reveal,
-        reveal=reveal,
-    )
 
     draw_timeline_arrow(screen, WIDTH, HEIGHT - 78, fonts["hud_small"])
 

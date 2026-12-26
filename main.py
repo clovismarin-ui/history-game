@@ -94,6 +94,7 @@ class Game:
         self.insert_index = 0
 
         self.run_start_time = time.time()
+        self.run_end_time = None
 
     def remaining_events(self):
         return [e for e in self.all_events if e.id not in self.used_ids]
@@ -445,16 +446,12 @@ class Game:
                 self.start_incremental_turn()
 
     def handle_gameover_key(self, key):
-        if key in (pygame.K_RETURN, pygame.K_KP_ENTER):
+        if key in (pygame.K_RETURN, pygame.K_KP_ENTER, pygame.K_m):
             self.state = "MENU"
             self.mode = None
             self.menu = menu.Menu()
         elif key == pygame.K_r:
             self.start_new_run(self.mode)
-        elif key == pygame.K_m:
-            self.state = "MENU"
-            self.mode = None
-            self.menu = menu.Menu()
 
     # ---------- Scoring ----------
 
@@ -522,6 +519,9 @@ class Game:
         if self.state == "MENU":
             self.menu.draw(self.screen, self.fonts)
         else:
+            if self.state == "GAME_OVER" and self.run_end_time is None:
+                self.run_end_time = time.time()
+
             self.draw_hud()
 
             if self.state in ("GUESSING", "REVEALING"):
@@ -533,6 +533,8 @@ class Game:
                     ui_compare.draw(self.screen, self, self.fonts)
             elif self.state == "GAME_OVER":
                 self.draw_gameover()
+
+        pygame.display.flip()
 
         pygame.display.flip()
 
@@ -600,7 +602,8 @@ class Game:
         d_rect = detail_surf.get_rect(center=(cx, cy + 45))
         self.screen.blit(detail_surf, d_rect)
 
-        elapsed = max(0, int(time.time() - self.run_start_time))
+        end_ts = self.run_end_time if self.run_end_time is not None else time.time()
+        elapsed = max(0, int(end_ts - self.run_start_time))
         hours, rem = divmod(elapsed, 3600)
         minutes, seconds = divmod(rem, 60)
         if hours > 0:
@@ -616,7 +619,7 @@ class Game:
         self.screen.blit(time_surf, time_surf.get_rect(center=(cx, cy + 85)))
 
         hint_surf = self.fonts["hud_small"].render(
-            "R: Restart     Enter / M: Main Menu     Esc: Quit", True, (150, 155, 170)
+            "R: Restart     Enter / M: Lobby Menu     Esc: Quit", True, (150, 155, 170)
         )
         h_rect = hint_surf.get_rect(center=(cx, cy + 135))
         self.screen.blit(hint_surf, h_rect)

@@ -13,7 +13,7 @@ from cards import (
 SPACING = 28
 GAP_EXTRA = 40
 LINE_Y = HEIGHT // 2 + 115      # 475
-FLOAT_Y = LINE_Y - CARD_H - 55  # 270
+FLOAT_Y = LINE_Y - CARD_H - 28  # 297 (half of previous 55px gap)
 
 
 def draw(screen, game, fonts):
@@ -25,16 +25,24 @@ def draw(screen, game, fonts):
         (CARD_W + GAP_EXTRA) if slot == insert else CARD_W
         for slot in range(m + 1)
     ]
-    total_width = sum(slot_widths) + m * SPACING
-    x = (WIDTH - total_width) // 2
-    gap_center_x = WIDTH // 2
+
+    local_x = 0
+    gap_center_local = 0
+    for slot, w in enumerate(slot_widths):
+        center = local_x + w // 2
+        if slot == insert:
+            gap_center_local = center
+            break
+        local_x += w + SPACING
+
+    center_x = WIDTH // 2
+    x = center_x - gap_center_local
 
     for slot in range(m + 1):
         w = slot_widths[slot]
         if slot == insert:
             rect = pygame.Rect(x, LINE_Y - CARD_H // 2, w, CARD_H)
             draw_rounded_rect(screen, (62, 66, 78), rect, 16, width=2)
-            gap_center_x = x + w // 2
         else:
             ev = game.timeline[slot] if slot < insert else game.timeline[slot - 1]
             card = Card(ev)
@@ -53,12 +61,11 @@ def draw(screen, game, fonts):
             )
         x += w + SPACING
 
-    # Floating card above the gap
     new_card = game.cards[insert]
     draw_card(
         screen,
         new_card,
-        gap_center_x,
+        center_x,
         FLOAT_Y,
         fonts["card_focus"],
         fonts["date_focus"],
