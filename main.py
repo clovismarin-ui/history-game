@@ -15,11 +15,11 @@ from cards import (
     HEIGHT,
     FPS,
 )
-import menu
-import ui_classic
-import ui_incremental
-import ui_compare
-import ui_common
+from ui import menu
+from ui import classic as ui_classic
+from ui import incremental as ui_incremental
+from ui import compare as ui_compare
+from ui import common as ui_common
 
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -643,3 +643,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
