@@ -1,3 +1,4 @@
+import ctypes
 import json
 import os
 import random
@@ -7,12 +8,11 @@ import webbrowser
 
 import pygame
 
+import cards
 from cards import (
     BG_COLOR,
     Card,
     Event,
-    WIDTH,
-    HEIGHT,
     FPS,
 )
 from ui import menu
@@ -39,6 +39,18 @@ GAP_RECENT_THRESHOLD = 1800
 
 GAP_SCORE_DECAY = 0.005
 GAP_MIN_SCALE = 0.2
+
+
+def _set_dpi_awareness():
+    if sys.platform != "win32":
+        return
+    try:
+        ctypes.windll.shcore.SetProcessDpiAwareness(2)
+    except Exception:
+        try:
+            ctypes.windll.user32.SetProcessDPIAware()
+        except Exception:
+            pass
 
 
 def load_events_by_group() -> dict[str, list[Event]]:
@@ -108,7 +120,6 @@ class Game:
         self.run_start_time = time.time()
         self.run_end_time = None
 
-        # Best-score tracking
         self.best_scores = scores.load_scores()
         self.is_new_best = False
 
@@ -306,10 +317,10 @@ class Game:
         self.state = "GUESSING"
 
     def _rebuild_incremental_cards(self):
-        cards = [Card(e) for e in self.timeline]
+        cards_list = [Card(e) for e in self.timeline]
         new_card = Card(self.new_event)
-        cards.insert(self.insert_index, new_card)
-        self.cards = cards
+        cards_list.insert(self.insert_index, new_card)
+        self.cards = cards_list
         self.focus_index = self.insert_index
 
     # ---------- Compare mode ----------
@@ -620,8 +631,21 @@ class Game:
 def main():
     events_by_group = load_events_by_group()
 
+    _set_dpi_awareness()
     pygame.init()
-    screen = pygame.display.set_mode((WIDTH, HEIGHT))
+
+    info = pygame.display.Info()
+    desktop_w, desktop_h = info.current_w, info.current_h
+
+    try:
+        screen = pygame.display.set_mode((desktop_w, desktop_h), pygame.FULLSCREEN)
+    except pygame.error:
+        try:
+            screen = pygame.display.set_mode((desktop_w, desktop_h), pygame.NOFRAME)
+        except pygame.error:
+            screen = pygame.display.set_mode((1280, 720))
+
+    cards.WIDTH, cards.HEIGHT = screen.get_size()
     pygame.display.set_caption("History Game")
     clock = pygame.time.Clock()
 

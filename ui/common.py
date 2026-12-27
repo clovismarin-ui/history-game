@@ -1,11 +1,13 @@
 import time
 import pygame
 
-from cards import WIDTH, HEIGHT, draw_hearts
+import cards
+from cards import draw_hearts
 import scores
 
 
 def draw_hud(screen, game, fonts):
+    width = cards.WIDTH
     font = fonts["hud"]
 
     if game.state != "GAME_OVER":
@@ -20,12 +22,12 @@ def draw_hud(screen, game, fonts):
 
         if game.unlimited:
             unlim_surf = font.render("UNLIMITED", True, (80, 180, 255))
-            screen.blit(unlim_surf, unlim_surf.get_rect(center=(WIDTH // 2, 85)))
+            screen.blit(unlim_surf, unlim_surf.get_rect(center=(width // 2, 85)))
         else:
             heart_size = 96
             heart_spacing = 128
             total_width = (game.max_hearts - 1) * heart_spacing + heart_size
-            hearts_x = (WIDTH - total_width) // 2
+            hearts_x = (width - total_width) // 2
             draw_hearts(
                 screen,
                 game.hearts,
@@ -38,12 +40,14 @@ def draw_hud(screen, game, fonts):
 
     score_text = f"Score: {game.score}"
     surf = font.render(score_text, True, (235, 235, 240))
-    rect = surf.get_rect(topright=(WIDTH - 28, 22))
+    rect = surf.get_rect(topright=(width - 28, 22))
     screen.blit(surf, rect)
 
 
 def draw_gameover(screen, game, fonts):
-    cx, cy = WIDTH // 2, HEIGHT // 2
+    width = cards.WIDTH
+    height = cards.HEIGHT
+    cx, cy = width // 2, height // 2
 
     title = "YOU WIN!" if game.victory else "GAME OVER"
     title_color = (120, 225, 140) if game.victory else (245, 110, 110)
@@ -62,7 +66,6 @@ def draw_gameover(screen, game, fonts):
     )
     screen.blit(score_surf, score_surf.get_rect(center=(cx, cy - 5)))
 
-    # Best score for this run's configuration
     best = scores.get_best(game.best_scores, game.mode, game.difficulty, game.unlimited)
     if game.is_new_best:
         best_text = f"NEW BEST!  Best: {best}"

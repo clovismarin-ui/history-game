@@ -1,7 +1,6 @@
 import pygame
+import cards
 from cards import (
-    WIDTH,
-    HEIGHT,
     CARD_W,
     CARD_H,
     draw_card,
@@ -10,17 +9,20 @@ from cards import (
 )
 
 SPACING = 28
-LINE_Y = HEIGHT // 2 + 115      # 475
-FLOAT_Y = LINE_Y - CARD_H - 28  # 297
 
 
 def draw(screen, game, fonts):
+    width = cards.WIDTH
+    height = cards.HEIGHT
+    line_y = height // 2 + 115
+    float_y = line_y - CARD_H - 28
+
     n = len(game.cards)
     fi = game.focus_index
     reveal = game.state == "REVEALING"
     lifted = game.held and not reveal
 
-    center_x = WIDTH // 2
+    center_x = width // 2
     focus_center_local = fi * (CARD_W + SPACING) + CARD_W // 2
     x_start = center_x - focus_center_local
 
@@ -29,14 +31,14 @@ def draw(screen, game, fonts):
 
         if slot == fi and lifted:
             rect = pygame.Rect(0, 0, CARD_W, CARD_H)
-            rect.center = (cx, LINE_Y)
+            rect.center = (cx, line_y)
             draw_rounded_rect(screen, (62, 66, 78), rect, 16, width=2)
         elif slot == fi:
             draw_card(
                 screen,
                 game.cards[slot],
                 cx,
-                LINE_Y,
+                line_y,
                 fonts["card"],
                 fonts["date"],
                 card_w=CARD_W,
@@ -50,7 +52,7 @@ def draw(screen, game, fonts):
                 screen,
                 game.cards[slot],
                 cx,
-                LINE_Y,
+                line_y,
                 fonts["card"],
                 fonts["date"],
                 card_w=CARD_W,
@@ -65,7 +67,7 @@ def draw(screen, game, fonts):
             screen,
             game.cards[fi],
             center_x,
-            FLOAT_Y,
+            float_y,
             fonts["card_focus"],
             fonts["date_focus"],
             card_w=CARD_W,
@@ -75,7 +77,7 @@ def draw(screen, game, fonts):
             reveal=False,
         )
 
-    draw_timeline_arrow(screen, WIDTH, HEIGHT - 78, fonts["hud_small"])
+    draw_timeline_arrow(screen, width, height - 78, fonts["hud_small"])
 
     if reveal:
         if game.round_passed:
@@ -97,7 +99,7 @@ def draw(screen, game, fonts):
         font = fonts["hud"]
 
     surf = font.render(msg, True, color)
-    screen.blit(surf, surf.get_rect(center=(WIDTH // 2, 165)))
+    screen.blit(surf, surf.get_rect(center=(width // 2, 165)))
 
     if game.state == "GUESSING":
         if game.held:
@@ -107,4 +109,4 @@ def draw(screen, game, fonts):
     else:
         text = "REVEAL  —  ←/→: scroll cards   W: open Wikipedia   Enter/Space: continue"
     surf2 = fonts["hud_small"].render(text, True, (150, 155, 170))
-    screen.blit(surf2, surf2.get_rect(center=(WIDTH // 2, HEIGHT - 30)))
+    screen.blit(surf2, surf2.get_rect(center=(width // 2, height - 30)))

@@ -1,8 +1,7 @@
 import pygame
+import cards
 from cards import (
     Card,
-    WIDTH,
-    HEIGHT,
     CARD_W,
     CARD_H,
     draw_card,
@@ -12,11 +11,14 @@ from cards import (
 
 SPACING = 28
 GAP_EXTRA = 40
-LINE_Y = HEIGHT // 2 + 115      # 475
-FLOAT_Y = LINE_Y - CARD_H - 28  # 297
 
 
 def draw(screen, game, fonts):
+    width = cards.WIDTH
+    height = cards.HEIGHT
+    line_y = height // 2 + 115
+    float_y = line_y - CARD_H - 28
+
     m = len(game.timeline)
     insert = game.insert_index
     reveal = game.state == "REVEALING"
@@ -35,13 +37,13 @@ def draw(screen, game, fonts):
             break
         local_x += w + SPACING
 
-    center_x = WIDTH // 2
+    center_x = width // 2
     x = center_x - gap_center_local
 
     for slot in range(m + 1):
         w = slot_widths[slot]
         if slot == insert:
-            rect = pygame.Rect(x, LINE_Y - CARD_H // 2, w, CARD_H)
+            rect = pygame.Rect(x, line_y - CARD_H // 2, w, CARD_H)
             draw_rounded_rect(screen, (62, 66, 78), rect, 16, width=2)
         else:
             ev = game.timeline[slot] if slot < insert else game.timeline[slot - 1]
@@ -50,7 +52,7 @@ def draw(screen, game, fonts):
                 screen,
                 card,
                 x + CARD_W // 2,
-                LINE_Y,
+                line_y,
                 fonts["card"],
                 fonts["date"],
                 card_w=CARD_W,
@@ -66,7 +68,7 @@ def draw(screen, game, fonts):
         screen,
         new_card,
         center_x,
-        FLOAT_Y,
+        float_y,
         fonts["card_focus"],
         fonts["date_focus"],
         card_w=CARD_W,
@@ -76,7 +78,7 @@ def draw(screen, game, fonts):
         reveal=reveal,
     )
 
-    draw_timeline_arrow(screen, WIDTH, HEIGHT - 78, fonts["hud_small"])
+    draw_timeline_arrow(screen, width, height - 78, fonts["hud_small"])
 
     if reveal:
         if game.round_passed:
@@ -98,11 +100,11 @@ def draw(screen, game, fonts):
         font = fonts["hud"]
 
     surf = font.render(msg, True, color)
-    screen.blit(surf, surf.get_rect(center=(WIDTH // 2, 165)))
+    screen.blit(surf, surf.get_rect(center=(width // 2, 165)))
 
     if game.state == "GUESSING":
         text = "←/→: move the new event   Enter: place   Esc: quit"
     else:
         text = "REVEAL  —  W: open Wikipedia   Enter/Space: continue"
     surf2 = fonts["hud_small"].render(text, True, (150, 155, 170))
-    screen.blit(surf2, surf2.get_rect(center=(WIDTH // 2, HEIGHT - 30)))
+    screen.blit(surf2, surf2.get_rect(center=(width // 2, height - 30)))

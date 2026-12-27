@@ -1,5 +1,5 @@
 import pygame
-from cards import WIDTH, HEIGHT
+import cards
 
 
 class Menu:
@@ -34,11 +34,15 @@ class Menu:
 
     def draw(self, screen, fonts, best_scores=None):
         best_scores = best_scores or {}
-        cx = WIDTH // 2
-        title_surf = fonts["title"].render("History-Game", True, (235, 235, 240))
-        screen.blit(title_surf, title_surf.get_rect(center=(cx, 160)))
+        width = cards.WIDTH
+        height = cards.HEIGHT
+        cx = width // 2
+        voff = (height - 720) // 2
 
-        start_y = 280
+        title_surf = fonts["title"].render("History-Game", True, (235, 235, 240))
+        screen.blit(title_surf, title_surf.get_rect(center=(cx, 160 + voff)))
+
+        start_y = 280 + voff
         spacing_y = 115
         for i, (mode, key_letter, title, desc, color) in enumerate(self.options):
             y = start_y + i * spacing_y
@@ -66,7 +70,7 @@ class Menu:
             True,
             (140, 145, 160),
         )
-        screen.blit(hint, hint.get_rect(center=(cx, HEIGHT - 55)))
+        screen.blit(hint, hint.get_rect(center=(cx, height - 55)))
 
 
 class SetupMenu:
@@ -143,21 +147,24 @@ class SetupMenu:
         return None
 
     def draw(self, screen, fonts):
-        cx = WIDTH // 2
+        width = cards.WIDTH
+        height = cards.HEIGHT
+        cx = width // 2
+        voff = (height - 720) // 2
 
         mode_title = self.MODE_TITLES.get(self.mode, self.mode)
         title_surf = fonts["title"].render(f"{mode_title} — Setup", True, (235, 235, 240))
-        screen.blit(title_surf, title_surf.get_rect(center=(cx, 105)))
+        screen.blit(title_surf, title_surf.get_rect(center=(cx, 105 + voff)))
 
         row1_label = fonts["hud"].render("Types of events", True, (190, 195, 210))
-        screen.blit(row1_label, row1_label.get_rect(center=(cx, 185)))
+        screen.blit(row1_label, row1_label.get_rect(center=(cx, 185 + voff)))
 
         pill_w = 260
         pill_h = 64
         gap = 26
         total_w = 3 * pill_w + 2 * gap
         start_x = cx - total_w // 2
-        y1 = 250
+        y1 = 250 + voff
 
         for i, (_key, label, selected) in enumerate(self.categories):
             x = start_x + i * (pill_w + gap)
@@ -186,11 +193,11 @@ class SetupMenu:
             screen.blit(warn, warn.get_rect(center=(cx, y1 + 56)))
 
         row2_label = fonts["hud"].render("Lives mode", True, (190, 195, 210))
-        screen.blit(row2_label, row2_label.get_rect(center=(cx, 355)))
+        screen.blit(row2_label, row2_label.get_rect(center=(cx, 355 + voff)))
 
         opt_w = 260
         opt_h = 64
-        y2 = 415
+        y2 = 415 + voff
         left_rect = pygame.Rect(cx - opt_w - 15, y2 - opt_h // 2, opt_w, opt_h)
         right_rect = pygame.Rect(cx + 15, y2 - opt_h // 2, opt_w, opt_h)
 
@@ -219,14 +226,14 @@ class SetupMenu:
             screen.blit(txt, txt.get_rect(center=rect.center))
 
         row3_label = fonts["hud"].render("Difficulty", True, (190, 195, 210))
-        screen.blit(row3_label, row3_label.get_rect(center=(cx, 495)))
+        screen.blit(row3_label, row3_label.get_rect(center=(cx, 495 + voff)))
 
         d_w = 260
         d_h = 64
         d_gap = 26
         d_total = 3 * d_w + 2 * d_gap
         d_start_x = cx - d_total // 2
-        y3 = 555
+        y3 = 555 + voff
 
         for i, (_key, label, _mult, color_on) in enumerate(self.difficulties):
             x = d_start_x + i * (d_w + d_gap)
@@ -254,4 +261,4 @@ class SetupMenu:
             True,
             (140, 145, 160),
         )
-        screen.blit(hint, hint.get_rect(center=(cx, HEIGHT - 40)))
+        screen.blit(hint, hint.get_rect(center=(cx, height - 40)))

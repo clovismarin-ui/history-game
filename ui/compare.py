@@ -1,6 +1,5 @@
+import cards
 from cards import (
-    WIDTH,
-    HEIGHT,
     CARD_W,
     CARD_H,
     draw_card,
@@ -9,8 +8,10 @@ from cards import (
 
 
 def draw(screen, game, fonts):
-    cx = WIDTH // 2
-    cy = HEIGHT // 2 + 30
+    width = cards.WIDTH
+    height = cards.HEIGHT
+    cx = width // 2
+    cy = height // 2 + 30
     spacing = 40
     x0 = cx - (CARD_W + spacing) // 2
     x1 = cx + (CARD_W + spacing) // 2
@@ -43,7 +44,7 @@ def draw(screen, game, fonts):
         reveal=reveal,
     )
 
-    draw_timeline_arrow(screen, WIDTH, HEIGHT - 78, fonts["hud_small"])
+    draw_timeline_arrow(screen, width, height - 78, fonts["hud_small"])
 
     if reveal:
         if game.round_passed:
@@ -65,11 +66,11 @@ def draw(screen, game, fonts):
         font = fonts["hud"]
 
     surf = font.render(msg, True, color)
-    screen.blit(surf, surf.get_rect(center=(WIDTH // 2, 165)))
+    screen.blit(surf, surf.get_rect(center=(width // 2, 165)))
 
     if game.state == "GUESSING":
         text = "←/→ or Space: swap the two cards   Enter: submit   Esc: quit"
     else:
         text = "REVEAL  —  W: open Wikipedia   Enter/Space: continue"
     surf2 = fonts["hud_small"].render(text, True, (150, 155, 170))
-    screen.blit(surf2, surf2.get_rect(center=(WIDTH // 2, HEIGHT - 30)))
+    screen.blit(surf2, surf2.get_rect(center=(width // 2, height - 30)))
