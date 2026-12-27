@@ -14,12 +14,12 @@ from cards import (
     WIDTH,
     HEIGHT,
     FPS,
-    draw_hearts,
 )
 import menu
 import ui_classic
 import ui_incremental
 import ui_compare
+import ui_common
 
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -30,16 +30,17 @@ EVENT_GROUPS = {
     "general": os.path.join(DATA_DIR, "general.json"),
 }
 
-MIN_YEAR_SPREAD = 600
-OLD_DATE_THRESHOLD = 1000
-RECENT_DATE_THRESHOLD = 1800
-OLD_DATE_GAP_FACTOR = 2.5
+# Unified spacing rules (years) — independent of game mode.
+# The earlier event of a pair determines the base gap: older => wider.
+GAP_OLD = 250           # earlier event < 1000
+GAP_MID = 80            # 1000 <= earlier event < 1800
+GAP_RECENT = 30         # earlier event >= 1800
+GAP_OLD_THRESHOLD = 1000
+GAP_RECENT_THRESHOLD = 1800
 
-INC_GAP_OLD = 250
-INC_GAP_MID = 80
-INC_GAP_RECENT = 30
-
-COMPARE_MIN_GAP = 25
+# As the player scores, required gaps shrink so runs can go on longer.
+GAP_SCORE_DECAY = 0.005   # each point reduces gap by 0.5%
+GAP_MIN_SCALE = 0.2       # never below 20% of the base gap
 
 
 def load_events_by_group() -> dict[str, list[Event]]:
@@ -143,60 +144,33 @@ class Game:
         else:
             self.start_incremental_run()
 
-    # ---------- Classic mode ----------
-
-    def start_classic_round(self):
-        pool = self.remaining_events()
-
-        if len(pool) < self.round_size:
-            self.state = "GAME_OVER"
-            self.victory = True
-            return
-
-        base_gap = MIN_YEAR_SPREAD / self.round_size
-        chosen = self._pick_spaced_events(pool, self.round_size, base_gap)
-
-        if chosen is None:
-            chosen = self._pick_distinct_year_events(pool, self.round_size)
-            if chosen is None:
-                self.state = "GAME_OVER"
-                self.victory = True
-                return
-
-        for e in chosen:
-            self.used_ids.add(e.id)
-
-        random.shuffle(chosen)
-
-        self.cards = [Card(e) for e in chosen]
-        self.focus_index = 0
-        self.held = False
-        self.round_points = 0
-        self.round_passed = False
-        self.state = "GUESSING"
+    # ---------- Unified spacing ----------
 
     @staticmethod
-    def _required_gap(year_a, year_b, base_gap):
+    def required_gap(year_a: int, year_b: int, score: int) -> float:
         earlier = min(year_a, year_b)
-        if earlier < OLD_DATE_THRESHOLD:
-            return base_gap * OLD_DATE_GAP_FACTOR
-        if earlier >= RECENT_DATE_THRESHOLD:
-            return base_gap / OLD_DATE_GAP_FACTOR
-        return base_gap
+        if earlier < GAP_OLD_THRESHOLD:
+            base = GAP_OLD
+        elif earlier < GAP_RECENT_THRESHOLD:
+            base = GAP_MID
+        else:
+            base = GAP_RECENT
 
-    def _years_spaced(self, years, base_gap):
-        s = sorted(years)
-        for i in range(len(s)):
-            for j in range(i + 1, len(s)):
-                if s[j] - s[i] < self._required_gap(s[i], s[j], base_gap):
+        scale = max(GAP_MIN_SCALE, 1.0 - score * GAP_SCORE_DECAY)
+        return base * scale
+
+    def _events_spaced(self, events, score: int) -> bool:
+        years = sorted(e.sort_year for e in events)
+        for i in range(len(years)):
+            for j in range(i + 1, len(years)):
+                if years[j] - years[i] < self.required_gap(years[i], years[j], score):
                     return False
         return True
 
-    def _pick_spaced_events(self, pool, n, base_gap):
+    def _pick_spaced_events(self, pool, n, score):
         for _ in range(500):
             candidate = random.sample(pool, n)
-            years = [e.sort_year for e in candidate]
-            if self._years_spaced(years, base_gap):
+            if self._events_spaced(candidate, score):
                 return candidate
 
         shuffled = pool[:]
@@ -205,7 +179,7 @@ class Game:
         for e in shuffled:
             y = e.sort_year
             if all(
-                abs(y - py) >= self._required_gap(y, py, base_gap)
+                abs(y - py) >= self.required_gap(y, py, score)
                 for py in picked_years
             ):
                 picked.append(e)
@@ -226,21 +200,42 @@ class Game:
                     return chosen
         return None
 
-    # ---------- Incremental mode ----------
+    # ---------- Classic mode ----------
 
-    @staticmethod
-    def _incremental_gap(year_a, year_b):
-        earlier = min(year_a, year_b)
-        if earlier < OLD_DATE_THRESHOLD:
-            return INC_GAP_OLD
-        if earlier < RECENT_DATE_THRESHOLD:
-            return INC_GAP_MID
-        return INC_GAP_RECENT
+    def start_classic_round(self):
+        pool = self.remaining_events()
+
+        if len(pool) < self.round_size:
+            self.state = "GAME_OVER"
+            self.victory = True
+            return
+
+        chosen = self._pick_spaced_events(pool, self.round_size, self.score)
+        if chosen is None:
+            chosen = self._pick_distinct_year_events(pool, self.round_size)
+            if chosen is None:
+                self.state = "GAME_OVER"
+                self.victory = True
+                return
+
+        for e in chosen:
+            self.used_ids.add(e.id)
+
+        random.shuffle(chosen)
+
+        self.cards = [Card(e) for e in chosen]
+        self.focus_index = 0
+        self.held = False
+        self.round_points = 0
+        self.round_passed = False
+        self.state = "GUESSING"
+
+    # ---------- Incremental mode ----------
 
     def _valid_for_timeline(self, event: Event) -> bool:
         y = event.sort_year
         return all(
-            abs(y - t.sort_year) >= self._incremental_gap(y, t.sort_year)
+            abs(y - t.sort_year) >= self.required_gap(y, t.sort_year, self.score)
             for t in self.timeline
         )
 
@@ -296,15 +291,20 @@ class Game:
     def _pick_compare_pair(self, pool):
         for _ in range(500):
             a, b = random.sample(pool, 2)
-            if abs(a.sort_year - b.sort_year) >= COMPARE_MIN_GAP:
+            if abs(a.sort_year - b.sort_year) >= self.required_gap(
+                a.sort_year, b.sort_year, self.score
+            ):
                 return [a, b]
 
         shuffled = pool[:]
         random.shuffle(shuffled)
         for i in range(len(shuffled)):
             for j in range(i + 1, len(shuffled)):
-                if abs(shuffled[i].sort_year - shuffled[j].sort_year) >= COMPARE_MIN_GAP:
-                    return [shuffled[i], shuffled[j]]
+                a, b = shuffled[i], shuffled[j]
+                if abs(a.sort_year - b.sort_year) >= self.required_gap(
+                    a.sort_year, b.sort_year, self.score
+                ):
+                    return [a, b]
         return None
 
     def start_compare_round(self):
@@ -574,7 +574,7 @@ class Game:
             if self.state == "GAME_OVER" and self.run_end_time is None:
                 self.run_end_time = time.time()
 
-            self.draw_hud()
+            ui_common.draw_hud(self.screen, self, self.fonts)
 
             if self.state in ("GUESSING", "REVEALING"):
                 if self.mode == "classic":
@@ -584,99 +584,9 @@ class Game:
                 elif self.mode == "compare":
                     ui_compare.draw(self.screen, self, self.fonts)
             elif self.state == "GAME_OVER":
-                self.draw_gameover()
+                ui_common.draw_gameover(self.screen, self, self.fonts)
 
         pygame.display.flip()
-
-    def draw_hud(self):
-        font = self.fonts["hud"]
-
-        if self.state != "GAME_OVER":
-            if self.mode == "classic":
-                left_text = f"Round {self.round_num}  ({len(self.cards)} cards)"
-            elif self.mode == "compare":
-                left_text = f"Compare  (pair #{self.round_num})"
-            else:
-                left_text = f"Incremental  ({len(self.timeline)} placed)"
-            surf = font.render(left_text, True, (235, 235, 240))
-            self.screen.blit(surf, (28, 22))
-
-            if self.unlimited:
-                unlim_surf = font.render("UNLIMITED", True, (80, 180, 255))
-                self.screen.blit(unlim_surf, unlim_surf.get_rect(center=(WIDTH // 2, 85)))
-            else:
-                heart_size = 96
-                heart_spacing = 128
-                total_width = (self.max_hearts - 1) * heart_spacing + heart_size
-                hearts_x = (WIDTH - total_width) // 2
-                draw_hearts(
-                    self.screen,
-                    self.hearts,
-                    self.max_hearts,
-                    hearts_x,
-                    48,
-                    size=heart_size,
-                    spacing=heart_spacing,
-                )
-
-        score_text = f"Score: {self.score}"
-        surf = font.render(score_text, True, (235, 235, 240))
-        rect = surf.get_rect(topright=(WIDTH - 28, 22))
-        self.screen.blit(surf, rect)
-
-    def draw_gameover(self):
-        cx, cy = WIDTH // 2, HEIGHT // 2
-
-        title = "YOU WIN!" if self.victory else "GAME OVER"
-        title_color = (120, 225, 140) if self.victory else (245, 110, 110)
-
-        t_surf = self.fonts["title"].render(title, True, title_color)
-        t_rect = t_surf.get_rect(center=(cx, cy - 110))
-        self.screen.blit(t_surf, t_rect)
-
-        if self.victory:
-            sub_surf = self.fonts["hud"].render(
-                "All events have been sorted", True, (180, 185, 200)
-            )
-            self.screen.blit(sub_surf, sub_surf.get_rect(center=(cx, cy - 55)))
-
-        score_surf = self.fonts["banner"].render(
-            f"Final Score: {self.score}", True, (235, 235, 240)
-        )
-        s_rect = score_surf.get_rect(center=(cx, cy - 5))
-        self.screen.blit(score_surf, s_rect)
-
-        if self.mode == "classic":
-            detail = f"Reached round {self.round_num}"
-        elif self.mode == "compare":
-            detail = f"{self.score} correct comparisons"
-        else:
-            detail = f"{len(self.timeline)} events placed on the timeline"
-        detail_surf = self.fonts["hud"].render(detail, True, (180, 185, 200))
-        d_rect = detail_surf.get_rect(center=(cx, cy + 45))
-        self.screen.blit(detail_surf, d_rect)
-
-        end_ts = self.run_end_time if self.run_end_time is not None else time.time()
-        elapsed = max(0, int(end_ts - self.run_start_time))
-        hours, rem = divmod(elapsed, 3600)
-        minutes, seconds = divmod(rem, 60)
-        if hours > 0:
-            time_str = f"{hours}h {minutes:02d}m {seconds:02d}s"
-        elif minutes > 0:
-            time_str = f"{minutes}m {seconds:02d}s"
-        else:
-            time_str = f"{seconds}s"
-
-        time_surf = self.fonts["hud_small"].render(
-            f"Time played: {time_str}", True, (180, 185, 200)
-        )
-        self.screen.blit(time_surf, time_surf.get_rect(center=(cx, cy + 85)))
-
-        hint_surf = self.fonts["hud_small"].render(
-            "R: Restart     Enter / M: Lobby Menu     Esc: Quit", True, (150, 155, 170)
-        )
-        h_rect = hint_surf.get_rect(center=(cx, cy + 135))
-        self.screen.blit(hint_surf, h_rect)
 
 
 def main():
