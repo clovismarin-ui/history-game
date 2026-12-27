@@ -1158,5 +1158,357 @@
     "date_display": "c. 20,000 BC",
     "category": "science_invention",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Pottery"
+  },
+  {
+    "id": "eyeglasses_invented",
+    "label": "Invention of eyeglasses in Italy",
+    "sort_year": 1286,
+    "date_display": "c. 1286",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Glasses"
+  },
+  {
+    "id": "printing_press_gutenberg",
+    "label": "Johannes Gutenberg builds the movable-type printing press",
+    "sort_year": 1440,
+    "date_display": "c. 1440",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Printing_press"
+  },
+  {
+    "id": "toothbrush_invented",
+    "label": "Invention of the bristle toothbrush in China",
+    "sort_year": 1498,
+    "date_display": "1498",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Toothbrush"
+  },
+  {
+    "id": "braille_system",
+    "label": "Louis Braille develops the braille writing system",
+    "sort_year": 1824,
+    "date_display": "1824",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Braille"
+  },
+  {
+    "id": "postage_stamp_penny_black",
+    "label": "Issue of the Penny Black, the first adhesive postage stamp",
+    "sort_year": 1840,
+    "date_display": "1 May 1840",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Penny_Black"
+  },
+  {
+    "id": "fax_machine_invented",
+    "label": "Alexander Bain patents the facsimile machine",
+    "sort_year": 1843,
+    "date_display": "27 May 1843",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Fax"
+  },
+  {
+    "id": "toilet_paper_invented",
+    "label": "Joseph Gayetty introduces toilet paper",
+    "sort_year": 1857,
+    "date_display": "1857",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Toilet_paper"
+  },
+  {
+    "id": "blue_jeans_patented",
+    "label": "Levi Strauss and Jacob Davis patent riveted blue jeans",
+    "sort_year": 1873,
+    "date_display": "20 May 1873",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Blue_jeans"
+  },
+  {
+    "id": "ferris_wheel",
+    "label": "Opening of the first Ferris Wheel",
+    "sort_year": 1893,
+    "date_display": "21 June 1893",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ferris_wheel"
+  },
+  {
+    "id": "corn_flakes",
+    "label": "Kellogg brothers develop corn flakes",
+    "sort_year": 1894,
+    "date_display": "1894",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Corn_flakes"
+  },
+  {
+    "id": "aspirin_registered",
+    "label": "Bayer registers Aspirin as a trademark",
+    "sort_year": 1899,
+    "date_display": "6 March 1899",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Aspirin"
+  },
+  {
+    "id": "ice_cream_cone",
+    "label": "Ice cream cone popularized at the St. Louis World's Fair",
+    "sort_year": 1904,
+    "date_display": "1904",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ice_cream_cone"
+  },
+  {
+    "id": "hair_dryer_invented",
+    "label": "First handheld hair dryer introduced",
+    "sort_year": 1920,
+    "date_display": "1920",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hair_dryer"
+  },
+  {
+    "id": "blender_invented",
+    "label": "Stephen Poplawski invents the blender",
+    "sort_year": 1922,
+    "date_display": "1922",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Blender"
+  },
+  {
+    "id": "frozen_food_birdseye",
+    "label": "Clarence Birdseye patents frozen food",
+    "sort_year": 1924,
+    "date_display": "1924",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Frozen_food"
+  },
+  {
+    "id": "masking_tape_3m",
+    "label": "Richard Drew invents masking tape",
+    "sort_year": 1925,
+    "date_display": "1925",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Masking_tape"
+  },
+  {
+    "id": "modern_wheelchair",
+    "label": "Harry Jennings invents the modern folding wheelchair",
+    "sort_year": 1933,
+    "date_display": "1933",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wheelchair"
+  },
+  {
+    "id": "dialysis_machine",
+    "label": "Willem Kolff develops the first dialysis machine",
+    "sort_year": 1943,
+    "date_display": "1943",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Kidney_dialysis"
+  },
+  {
+    "id": "tupperware_invented",
+    "label": "Earl Tupper develops Tupperware",
+    "sort_year": 1946,
+    "date_display": "1946",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tupperware"
+  },
+  {
+    "id": "vinyl_lp_record",
+    "label": "Columbia introduces the LP vinyl record",
+    "sort_year": 1948,
+    "date_display": "21 June 1948",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/LP_record"
+  },
+  {
+    "id": "polio_vaccine",
+    "label": "Jonas Salk's polio vaccine is declared safe and effective",
+    "sort_year": 1955,
+    "date_display": "12 April 1955",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Polio_vaccine"
+  },
+  {
+    "id": "frisbee_wham_o",
+    "label": "Wham-O introduces the Frisbee",
+    "sort_year": 1957,
+    "date_display": "1957",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Frisbee"
+  },
+  {
+    "id": "barbie_doll",
+    "label": "Barbie doll debuts",
+    "sort_year": 1959,
+    "date_display": "9 March 1959",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Barbie"
+  },
+  {
+    "id": "pampers_disposable_diaper",
+    "label": "Pampers introduces the first mass-marketed disposable diaper",
+    "sort_year": 1961,
+    "date_display": "1961",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pampers"
+  },
+  {
+    "id": "led_invented",
+    "label": "Nick Holonyak develops the first practical LED",
+    "sort_year": 1962,
+    "date_display": "1962",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Light-emitting_diode"
+  },
+  {
+    "id": "pong_released",
+    "label": "Atari releases Pong",
+    "sort_year": 1972,
+    "date_display": "29 November 1972",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pong"
+  },
+  {
+    "id": "rubiks_cube",
+    "label": "Ernő Rubik invents the Rubik's Cube",
+    "sort_year": 1974,
+    "date_display": "1974",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rubik%27s_Cube"
+  },
+  {
+    "id": "digital_camera_kodak",
+    "label": "Kodak develops the first digital camera",
+    "sort_year": 1975,
+    "date_display": "1975",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Digital_camera"
+  },
+  {
+    "id": "walkman_released",
+    "label": "Sony releases the Walkman",
+    "sort_year": 1979,
+    "date_display": "1 July 1979",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Walkman"
+  },
+  {
+    "id": "cd_released",
+    "label": "First commercial compact disc is released",
+    "sort_year": 1982,
+    "date_display": "1 October 1982",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Compact_disc"
+  },
+  {
+    "id": "macintosh_released",
+    "label": "Apple introduces the Macintosh",
+    "sort_year": 1984,
+    "date_display": "24 January 1984",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Macintosh_128K"
+  },
+  {
+    "id": "tamagotchi_released",
+    "label": "Bandai releases the Tamagotchi",
+    "sort_year": 1996,
+    "date_display": "23 November 1996",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tamagotchi"
+  },
+  {
+    "id": "wifi_standard",
+    "label": "IEEE 802.11 wireless networking standard established",
+    "sort_year": 1997,
+    "date_display": "1997",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/IEEE_802.11"
+  },
+  {
+    "id": "google_founded",
+    "label": "Google is founded",
+    "sort_year": 1998,
+    "date_display": "4 September 1998",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "id": "usb_flash_drive",
+    "label": "Trek Technology patents the USB flash drive",
+    "sort_year": 2000,
+    "date_display": "2000",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/USB_flash_drive"
+  },
+  {
+    "id": "wikipedia_launched",
+    "label": "Wikipedia is launched",
+    "sort_year": 2001,
+    "date_display": "15 January 2001",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wikipedia"
+  },
+  {
+    "id": "facebook_launched",
+    "label": "Facebook launches",
+    "sort_year": 2004,
+    "date_display": "4 February 2004",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Facebook"
+  },
+  {
+    "id": "youtube_launched",
+    "label": "YouTube launches",
+    "sort_year": 2005,
+    "date_display": "14 February 2005",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "id": "iphone_unveiled",
+    "label": "Apple unveils the first iPhone",
+    "sort_year": 2007,
+    "date_display": "9 January 2007",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+  },
+  {
+    "id": "instagram_launched",
+    "label": "Instagram launches",
+    "sort_year": 2010,
+    "date_display": "6 October 2010",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Instagram"
+  },
+  {
+    "id": "first_transatlantic_cable",
+    "label": "Completion of the first transatlantic telegraph cable",
+    "sort_year": 1858,
+    "date_display": "5 August 1858",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+  },
+  {
+    "id": "first_transcontinental_railroad",
+    "label": "Completion of the First Transcontinental Railroad",
+    "sort_year": 1869,
+    "date_display": "10 May 1869",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/First_transcontinental_railroad"
+  },
+  {
+    "id": "tesla_ac_motor",
+    "label": "Nikola Tesla patents the AC induction motor",
+    "sort_year": 1888,
+    "date_display": "1 May 1888",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Induction_motor"
+  },
+  {
+    "id": "haber_bosch_process",
+    "label": "First industrial ammonia synthesis (Haber–Bosch process)",
+    "sort_year": 1913,
+    "date_display": "1913",
+    "category": "science_invention",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Haber_process"
   }
 ]

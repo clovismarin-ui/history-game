@@ -2038,5 +2038,693 @@
     "date_display": "5 June 1967",
     "category": "battles_military",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Six-Day_War"
+  },
+  {
+    "id": "code_of_hammurabi",
+    "label": "Creation of the Code of Hammurabi",
+    "sort_year": -1754,
+    "date_display": "c. 1754 BC",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+  },
+  {
+    "id": "great_pyramid_giza_completed",
+    "label": "Completion of the Great Pyramid of Giza",
+    "sort_year": -2560,
+    "date_display": "c. 2560 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  },
+  {
+    "id": "temple_of_artemis_ephesus_completed",
+    "label": "Completion of the Temple of Artemis at Ephesus",
+    "sort_year": -550,
+    "date_display": "c. 550 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Temple_of_Artemis"
+  },
+  {
+    "id": "statue_of_zeus_olympia_completed",
+    "label": "Completion of the Statue of Zeus at Olympia",
+    "sort_year": -435,
+    "date_display": "c. 435 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Statue_of_Zeus_at_Olympia"
+  },
+  {
+    "id": "mausoleum_at_halicarnassus_completed",
+    "label": "Completion of the Mausoleum at Halicarnassus",
+    "sort_year": -350,
+    "date_display": "c. 350 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mausoleum_at_Halicarnassus"
+  },
+  {
+    "id": "colossus_of_rhodes_completed",
+    "label": "Completion of the Colossus of Rhodes",
+    "sort_year": -280,
+    "date_display": "c. 280 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Colossus_of_Rhodes"
+  },
+  {
+    "id": "lighthouse_of_alexandria_completed",
+    "label": "Completion of the Lighthouse of Alexandria",
+    "sort_year": -280,
+    "date_display": "c. 280 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+  },
+  {
+    "id": "great_wall_qin_construction",
+    "label": "Qin Shi Huang orders the linking of the Great Wall",
+    "sort_year": -221,
+    "date_display": "221 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+  },
+  {
+    "id": "han_dynasty_founded",
+    "label": "Founding of the Han Dynasty",
+    "sort_year": -202,
+    "date_display": "202 BC",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Han_dynasty"
+  },
+  {
+    "id": "battle_of_teutoburg_forest",
+    "label": "Battle of the Teutoburg Forest",
+    "sort_year": 9,
+    "date_display": "9 CE",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest"
+  },
+  {
+    "id": "edict_of_thessalonica",
+    "label": "Edict of Thessalonica makes Nicene Christianity the state religion",
+    "sort_year": 380,
+    "date_display": "27 February 380",
+    "category": "religion_ideas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Edict_of_Thessalonica"
+  },
+  {
+    "id": "justinian_code",
+    "label": "Promulgation of the Code of Justinian",
+    "sort_year": 529,
+    "date_display": "7 April 529",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Code_of_Justinian"
+  },
+  {
+    "id": "genghis_khan_unifies_mongols",
+    "label": "Genghis Khan unifies the Mongol tribes",
+    "sort_year": 1206,
+    "date_display": "1206",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Genghis_Khan"
+  },
+  {
+    "id": "mongol_sack_of_baghdad",
+    "label": "Mongol sack of Baghdad",
+    "sort_year": 1258,
+    "date_display": "10 February 1258",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)"
+  },
+  {
+    "id": "black_death_arrives_europe",
+    "label": "Black Death reaches Europe",
+    "sort_year": 1347,
+    "date_display": "October 1347",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Death"
+  },
+  {
+    "id": "fall_of_granada",
+    "label": "Fall of Granada",
+    "sort_year": 1492,
+    "date_display": "2 January 1492",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Granada_War"
+  },
+  {
+    "id": "sao_vicente_founded",
+    "label": "Founding of São Vicente, the first Portuguese colony in the Americas",
+    "sort_year": 1532,
+    "date_display": "22 January 1532",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/S%C3%A3o_Vicente,_S%C3%A3o_Paulo"
+  },
+  {
+    "id": "jamestown_founded",
+    "label": "Founding of Jamestown, the first permanent English settlement in North America",
+    "sort_year": 1607,
+    "date_display": "14 May 1607",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Jamestown,_Virginia"
+  },
+  {
+    "id": "hudson_bay_company_founded",
+    "label": "Founding of the Hudson's Bay Company",
+    "sort_year": 1670,
+    "date_display": "2 May 1670",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hudson%27s_Bay_Company"
+  },
+  {
+    "id": "seven_years_war_begins",
+    "label": "Seven Years' War begins",
+    "sort_year": 1756,
+    "date_display": "29 August 1756",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Seven_Years%27_War"
+  },
+  {
+    "id": "boston_tea_party",
+    "label": "Boston Tea Party",
+    "sort_year": 1773,
+    "date_display": "16 December 1773",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Boston_Tea_Party"
+  },
+  {
+    "id": "first_fleet_arrives_australia",
+    "label": "Arrival of the First Fleet at Sydney Cove",
+    "sort_year": 1788,
+    "date_display": "26 January 1788",
+    "category": "exploration_discovery",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/First_Fleet"
+  },
+  {
+    "id": "haitian_revolution_begins",
+    "label": "Haitian Revolution begins",
+    "sort_year": 1791,
+    "date_display": "21 August 1791",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+  },
+  {
+    "id": "louvre_museum_opened",
+    "label": "Opening of the Louvre Museum",
+    "sort_year": 1793,
+    "date_display": "10 August 1793",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Louvre"
+  },
+  {
+    "id": "swiss_modern_borders",
+    "label": "Federal Treaty establishes modern Swiss borders",
+    "sort_year": 1815,
+    "date_display": "7 August 1815",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Switzerland_in_the_Napoleonic_era"
+  },
+  {
+    "id": "abolition_slavery_act_1833",
+    "label": "Slavery Abolition Act 1833",
+    "sort_year": 1833,
+    "date_display": "28 August 1833",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833"
+  },
+  {
+    "id": "irish_potato_famine_begins",
+    "label": "Great Famine begins in Ireland",
+    "sort_year": 1845,
+    "date_display": "September 1845",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)"
+  },
+  {
+    "id": "taiping_rebellion_begins",
+    "label": "Taiping Rebellion begins",
+    "sort_year": 1851,
+    "date_display": "11 January 1851",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Taiping_Rebellion"
+  },
+  {
+    "id": "crimean_war_begins",
+    "label": "Crimean War begins",
+    "sort_year": 1853,
+    "date_display": "16 October 1853",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Crimean_War"
+  },
+  {
+    "id": "sepoy_rebellion_begins",
+    "label": "Indian Rebellion of 1857 begins",
+    "sort_year": 1857,
+    "date_display": "10 May 1857",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+  },
+  {
+    "id": "american_civil_war_begins",
+    "label": "American Civil War begins",
+    "sort_year": 1861,
+    "date_display": "12 April 1861",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/American_Civil_War"
+  },
+  {
+    "id": "meiji_restoration",
+    "label": "Meiji Restoration begins in Japan",
+    "sort_year": 1868,
+    "date_display": "3 January 1868",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+  },
+  {
+    "id": "satsuma_rebellion_end",
+    "label": "End of the Satsuma Rebellion (Battle of Shiroyama)",
+    "sort_year": 1877,
+    "date_display": "24 September 1877",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Satsuma_Rebellion"
+  },
+  {
+    "id": "first_modern_olympic_games",
+    "label": "First modern Olympic Games open in Athens",
+    "sort_year": 1896,
+    "date_display": "6 April 1896",
+    "category": "culture_arts",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/1896_Summer_Olympics"
+  },
+  {
+    "id": "assassination_archduke_ferdinand",
+    "label": "Assassination of Archduke Franz Ferdinand",
+    "sort_year": 1914,
+    "date_display": "28 June 1914",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
+  },
+  {
+    "id": "wall_street_crash_1929",
+    "label": "Wall Street Crash (Black Tuesday)",
+    "sort_year": 1929,
+    "date_display": "29 October 1929",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wall_Street_Crash_of_1929"
+  },
+  {
+    "id": "christ_the_redeemer_inaugurated",
+    "label": "Inauguration of Christ the Redeemer",
+    "sort_year": 1931,
+    "date_display": "12 October 1931",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)"
+  },
+  {
+    "id": "invasion_of_poland_1939",
+    "label": "Invasion of Poland begins World War II in Europe",
+    "sort_year": 1939,
+    "date_display": "1 September 1939",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+  },
+  {
+    "id": "pearl_harbor_attack",
+    "label": "Attack on Pearl Harbor",
+    "sort_year": 1941,
+    "date_display": "7 December 1941",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+  },
+  {
+    "id": "hiroshima_bombing",
+    "label": "Atomic bombing of Hiroshima",
+    "sort_year": 1945,
+    "date_display": "6 August 1945",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+  },
+  {
+    "id": "nato_founded",
+    "label": "Founding of NATO",
+    "sort_year": 1949,
+    "date_display": "4 April 1949",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/NATO"
+  },
+  {
+    "id": "prc_founded",
+    "label": "Proclamation of the People's Republic of China",
+    "sort_year": 1949,
+    "date_display": "1 October 1949",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/People%27s_Republic_of_China"
+  },
+  {
+    "id": "korean_war_begins",
+    "label": "Korean War begins",
+    "sort_year": 1950,
+    "date_display": "25 June 1950",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Korean_War"
+  },
+  {
+    "id": "warsaw_pact_founded",
+    "label": "Founding of the Warsaw Pact",
+    "sort_year": 1955,
+    "date_display": "14 May 1955",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Warsaw_Pact"
+  },
+  {
+    "id": "berlin_wall_built",
+    "label": "Construction of the Berlin Wall begins",
+    "sort_year": 1961,
+    "date_display": "13 August 1961",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Berlin_Wall"
+  },
+  {
+    "id": "cuban_missile_crisis",
+    "label": "Cuban Missile Crisis begins",
+    "sort_year": 1962,
+    "date_display": "16 October 1962",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+  },
+  {
+    "id": "fall_of_saigon",
+    "label": "Fall of Saigon",
+    "sort_year": 1975,
+    "date_display": "30 April 1975",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Fall_of_Saigon"
+  },
+  {
+    "id": "camp_david_accords",
+    "label": "Camp David Accords",
+    "sort_year": 1978,
+    "date_display": "17 September 1978",
+    "category": "treaties_laws",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Camp_David_Accords"
+  },
+  {
+    "id": "berlin_wall_fall",
+    "label": "Fall of the Berlin Wall",
+    "sort_year": 1989,
+    "date_display": "9 November 1989",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+  },
+  {
+    "id": "gulf_war_begins",
+    "label": "Gulf War begins",
+    "sort_year": 1990,
+    "date_display": "2 August 1990",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gulf_War"
+  },
+  {
+    "id": "dissolution_soviet_union",
+    "label": "Dissolution of the Soviet Union",
+    "sort_year": 1991,
+    "date_display": "26 December 1991",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+  },
+  {
+    "id": "september_11_attacks",
+    "label": "September 11 attacks",
+    "sort_year": 2001,
+    "date_display": "11 September 2001",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/September_11_attacks"
+  },
+  {
+    "id": "iraq_war_begins",
+    "label": "Iraq War begins",
+    "sort_year": 2003,
+    "date_display": "20 March 2003",
+    "category": "battles_military",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Iraq_War"
+  },
+  {
+    "id": "arab_spring_begins",
+    "label": "Arab Spring begins in Tunisia",
+    "sort_year": 2010,
+    "date_display": "17 December 2010",
+    "category": "politics_statehood",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Arab_Spring"
+  },
+  {
+    "id": "covid_19_pandemic_declared",
+    "label": "WHO declares COVID-19 a pandemic",
+    "sort_year": 2020,
+    "date_display": "11 March 2020",
+    "category": "disasters_accidents",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
+  },
+  {
+    "id": "stonehenge_completed",
+    "label": "Completion of Stonehenge's sarsen circle",
+    "sort_year": -2500,
+    "date_display": "c. 2500 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Stonehenge"
+  },
+  {
+    "id": "abu_simbel_completed",
+    "label": "Completion of the Great Temple of Abu Simbel",
+    "sort_year": -1265,
+    "date_display": "c. 1265 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+  },
+  {
+    "id": "terracotta_army_completed",
+    "label": "Completion of the Terracotta Army mausoleum complex",
+    "sort_year": -210,
+    "date_display": "c. 210 BC",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+  },
+  {
+    "id": "petra_al_khazneh_completed",
+    "label": "Completion of Al-Khazneh in Petra",
+    "sort_year": 100,
+    "date_display": "c. 100 CE",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Al-Khazneh"
+  },
+  {
+    "id": "pantheon_rome_completed",
+    "label": "Completion of the Pantheon in Rome",
+    "sort_year": 126,
+    "date_display": "c. 126 CE",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+  },
+  {
+    "id": "borobudur_completed",
+    "label": "Completion of Borobudur",
+    "sort_year": 825,
+    "date_display": "c. 825",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Borobudur"
+  },
+  {
+    "id": "st_marks_basilica_consecrated",
+    "label": "Consecration of St Mark's Basilica",
+    "sort_year": 1094,
+    "date_display": "1094",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/St_Mark%27s_Basilica"
+  },
+  {
+    "id": "angkor_wat_completed",
+    "label": "Completion of Angkor Wat",
+    "sort_year": 1150,
+    "date_display": "c. 1150",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+  },
+  {
+    "id": "notre_dame_paris_completed",
+    "label": "Completion of Notre-Dame de Paris",
+    "sort_year": 1345,
+    "date_display": "1345",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  },
+  {
+    "id": "leaning_tower_pisa_completed",
+    "label": "Completion of the Leaning Tower of Pisa",
+    "sort_year": 1372,
+    "date_display": "1372",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+  },
+  {
+    "id": "forbidden_city_completed",
+    "label": "Completion of the Forbidden City",
+    "sort_year": 1420,
+    "date_display": "1420",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Forbidden_City"
+  },
+  {
+    "id": "machu_picchu_built",
+    "label": "Construction of Machu Picchu",
+    "sort_year": 1450,
+    "date_display": "c. 1450",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+  },
+  {
+    "id": "sistine_chapel_completed",
+    "label": "Completion of the Sistine Chapel building",
+    "sort_year": 1481,
+    "date_display": "15 August 1483",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sistine_Chapel"
+  },
+  {
+    "id": "st_basils_cathedral_completed",
+    "label": "Completion of Saint Basil's Cathedral",
+    "sort_year": 1561,
+    "date_display": "12 July 1561",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Saint_Basil%27s_Cathedral"
+  },
+  {
+    "id": "harmandir_sahib_completed",
+    "label": "Completion of the Harmandir Sahib (Golden Temple)",
+    "sort_year": 1604,
+    "date_display": "1604",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Golden_Temple"
+  },
+  {
+    "id": "blue_mosque_completed",
+    "label": "Completion of the Blue Mosque (Sultan Ahmed Mosque)",
+    "sort_year": 1616,
+    "date_display": "1616",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sultan_Ahmed_Mosque"
+  },
+  {
+    "id": "winter_palace_completed",
+    "label": "Completion of the Winter Palace",
+    "sort_year": 1762,
+    "date_display": "1762",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Winter_Palace"
+  },
+  {
+    "id": "pantheon_paris_completed",
+    "label": "Completion of the Panthéon in Paris",
+    "sort_year": 1790,
+    "date_display": "1790",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Panth%C3%A9on,_Paris"
+  },
+  {
+    "id": "palace_of_westminster_completed",
+    "label": "Completion of the Palace of Westminster",
+    "sort_year": 1870,
+    "date_display": "1870",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+  },
+  {
+    "id": "cologne_cathedral_completed",
+    "label": "Completion of Cologne Cathedral",
+    "sort_year": 1880,
+    "date_display": "14 August 1880",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cologne_Cathedral"
+  },
+  {
+    "id": "sagrada_familia_construction_begins",
+    "label": "Construction begins on the Sagrada Família",
+    "sort_year": 1882,
+    "date_display": "19 March 1882",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+  },
+  {
+    "id": "pentagon_completed",
+    "label": "Completion of the Pentagon",
+    "sort_year": 1943,
+    "date_display": "15 January 1943",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Pentagon"
+  },
+  {
+    "id": "gateway_arch_completed",
+    "label": "Completion of the Gateway Arch",
+    "sort_year": 1965,
+    "date_display": "28 October 1965",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Gateway_Arch"
+  },
+  {
+    "id": "cn_tower_completed",
+    "label": "Completion of the CN Tower",
+    "sort_year": 1976,
+    "date_display": "26 June 1976",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/CN_Tower"
+  },
+  {
+    "id": "channel_tunnel_opened",
+    "label": "Opening of the Channel Tunnel",
+    "sort_year": 1994,
+    "date_display": "6 May 1994",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Channel_Tunnel"
+  },
+  {
+    "id": "guggenheim_bilbao_opened",
+    "label": "Opening of the Guggenheim Museum Bilbao",
+    "sort_year": 1997,
+    "date_display": "18 October 1997",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+  },
+  {
+    "id": "petronas_towers_completed",
+    "label": "Completion of the Petronas Towers",
+    "sort_year": 1998,
+    "date_display": "1998",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Petronas_Towers"
+  },
+  {
+    "id": "taipei_101_completed",
+    "label": "Completion of Taipei 101",
+    "sort_year": 2004,
+    "date_display": "31 December 2004",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Taipei_101"
+  },
+  {
+    "id": "three_gorges_dam_completed",
+    "label": "Completion of the Three Gorges Dam",
+    "sort_year": 2012,
+    "date_display": "4 July 2012",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Three_Gorges_Dam"
+  },
+  {
+    "id": "one_world_trade_center_completed",
+    "label": "Opening of One World Trade Center",
+    "sort_year": 2014,
+    "date_display": "3 November 2014",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/One_World_Trade_Center"
+  },
+  {
+    "id": "shanghai_tower_completed",
+    "label": "Completion of Shanghai Tower",
+    "sort_year": 2015,
+    "date_display": "2015",
+    "category": "monuments_construction",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Shanghai_Tower"
   }
 ]
