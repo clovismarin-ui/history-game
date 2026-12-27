@@ -31,16 +31,14 @@ EVENT_GROUPS = {
 }
 
 # Unified spacing rules (years) — independent of game mode.
-# The earlier event of a pair determines the base gap: older => wider.
-GAP_OLD = 250           # earlier event < 1000
-GAP_MID = 80            # 1000 <= earlier event < 1800
-GAP_RECENT = 30         # earlier event >= 1800
+GAP_OLD = 250
+GAP_MID = 80
+GAP_RECENT = 30
 GAP_OLD_THRESHOLD = 1000
 GAP_RECENT_THRESHOLD = 1800
 
-# As the player scores, required gaps shrink so runs can go on longer.
-GAP_SCORE_DECAY = 0.005   # each point reduces gap by 0.5%
-GAP_MIN_SCALE = 0.2       # never below 20% of the base gap
+GAP_SCORE_DECAY = 0.005
+GAP_MIN_SCALE = 0.2
 
 
 def load_events_by_group() -> dict[str, list[Event]]:
@@ -83,9 +81,10 @@ class Game:
         self.state = "MENU"
         self.mode = None
 
-        # Run configuration (preserved across R-restart)
         self.selected_groups = ["people", "inventions", "general"]
         self.unlimited = False
+        self.difficulty = "normal"
+        self.difficulty_multiplier = 1.0
         self.active_events: list[Event] = []
 
         self.used_ids = set()
@@ -102,7 +101,6 @@ class Game:
         self.max_hearts = 3
         self.hearts = self.max_hearts
 
-        # Incremental state
         self.timeline: list[Event] = []
         self.new_event: Event | None = None
         self.insert_index = 0
@@ -113,12 +111,23 @@ class Game:
     def remaining_events(self):
         return [e for e in self.active_events if e.id not in self.used_ids]
 
-    def start_new_run(self, mode: str, selected_groups=None, unlimited=None):
+    def start_new_run(
+        self,
+        mode: str,
+        selected_groups=None,
+        unlimited=None,
+        difficulty=None,
+        difficulty_multiplier=None,
+    ):
         self.mode = mode
         if selected_groups is not None:
             self.selected_groups = list(selected_groups)
         if unlimited is not None:
             self.unlimited = bool(unlimited)
+        if difficulty is not None:
+            self.difficulty = difficulty
+        if difficulty_multiplier is not None:
+            self.difficulty_multiplier = float(difficulty_multiplier)
 
         self.active_events = []
         for g in self.selected_groups:
@@ -146,8 +155,7 @@ class Game:
 
     # ---------- Unified spacing ----------
 
-    @staticmethod
-    def required_gap(year_a: int, year_b: int, score: int) -> float:
+    def required_gap(self, year_a: int, year_b: int, score: int) -> float:
         earlier = min(year_a, year_b)
         if earlier < GAP_OLD_THRESHOLD:
             base = GAP_OLD
@@ -157,7 +165,7 @@ class Game:
             base = GAP_RECENT
 
         scale = max(GAP_MIN_SCALE, 1.0 - score * GAP_SCORE_DECAY)
-        return base * scale
+        return base * scale * self.difficulty_multiplier
 
     def _events_spaced(self, events, score: int) -> bool:
         years = sorted(e.sort_year for e in events)
@@ -401,10 +409,18 @@ class Game:
         elif action == "START":
             groups = self.setup_menu.selected_groups()
             unlimited = self.setup_menu.unlimited()
+            diff_key = self.setup_menu.difficulty_key()
+            diff_mult = self.setup_menu.difficulty_multiplier()
             mode = self.pending_mode
             self.setup_menu = None
             self.pending_mode = None
-            self.start_new_run(mode, selected_groups=groups, unlimited=unlimited)
+            self.start_new_run(
+                mode,
+                selected_groups=groups,
+                unlimited=unlimited,
+                difficulty=diff_key,
+                difficulty_multiplier=diff_mult,
+            )
 
     def handle_guessing_key(self, key):
         if self.mode == "classic":

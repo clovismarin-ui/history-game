@@ -29,8 +29,7 @@ class Menu:
     def draw(self, screen, fonts):
         cx = WIDTH // 2
         title_surf = fonts["title"].render("History-Game", True, (235, 235, 240))
-        title_rect = title_surf.get_rect(center=(cx, 160))
-        screen.blit(title_surf, title_rect)
+        screen.blit(title_surf, title_surf.get_rect(center=(cx, 160)))
 
         start_y = 280
         spacing_y = 115
@@ -67,13 +66,20 @@ class SetupMenu:
 
     def __init__(self, mode: str):
         self.mode = mode
-        self.row = 0  # 0 = categories, 1 = lives/unlimited
+        self.row = 0  # 0 = categories, 1 = lives/unlimited, 2 = difficulty
         self.cat_index = 0
         self.life_index = 0  # 0 = lives, 1 = unlimited
+        self.difficulty_index = 1  # 0 = Easy, 1 = Normal, 2 = Hard
+
         self.categories = [
             ["people", "Births / Deaths", True],
             ["inventions", "Inventions", True],
             ["general", "General Knowledge", True],
+        ]
+        self.difficulties = [
+            ("easy", "Easy", 2.0, (120, 225, 140)),
+            ("normal", "Normal", 1.0, (255, 205, 60)),
+            ("hard", "Hard", 0.5, (245, 110, 110)),
         ]
 
     def selected_groups(self) -> list[str]:
@@ -82,6 +88,12 @@ class SetupMenu:
     def unlimited(self) -> bool:
         return self.life_index == 1
 
+    def difficulty_key(self) -> str:
+        return self.difficulties[self.difficulty_index][0]
+
+    def difficulty_multiplier(self) -> float:
+        return self.difficulties[self.difficulty_index][2]
+
     def handle_key(self, key):
         if key == pygame.K_ESCAPE:
             return "BACK"
@@ -89,22 +101,28 @@ class SetupMenu:
         if key == pygame.K_UP:
             self.row = max(0, self.row - 1)
         elif key == pygame.K_DOWN:
-            self.row = min(1, self.row + 1)
+            self.row = min(2, self.row + 1)
         elif key == pygame.K_LEFT:
             if self.row == 0:
                 self.cat_index = max(0, self.cat_index - 1)
-            else:
+            elif self.row == 1:
                 self.life_index = 0
+            else:
+                self.difficulty_index = max(0, self.difficulty_index - 1)
         elif key == pygame.K_RIGHT:
             if self.row == 0:
                 self.cat_index = min(len(self.categories) - 1, self.cat_index + 1)
-            else:
+            elif self.row == 1:
                 self.life_index = 1
+            else:
+                self.difficulty_index = min(len(self.difficulties) - 1, self.difficulty_index + 1)
         elif key == pygame.K_SPACE:
             if self.row == 0:
                 self.categories[self.cat_index][2] = not self.categories[self.cat_index][2]
-            else:
+            elif self.row == 1:
                 self.life_index = 1 - self.life_index
+            else:
+                self.difficulty_index = (self.difficulty_index + 1) % len(self.difficulties)
         elif key in (pygame.K_RETURN, pygame.K_KP_ENTER):
             if not self.selected_groups():
                 return None
@@ -117,18 +135,18 @@ class SetupMenu:
 
         mode_title = self.MODE_TITLES.get(self.mode, self.mode)
         title_surf = fonts["title"].render(f"{mode_title} — Setup", True, (235, 235, 240))
-        screen.blit(title_surf, title_surf.get_rect(center=(cx, 130)))
+        screen.blit(title_surf, title_surf.get_rect(center=(cx, 105)))
 
         # Row 1: Event types
         row1_label = fonts["hud"].render("Types of events", True, (190, 195, 210))
-        screen.blit(row1_label, row1_label.get_rect(center=(cx, 230)))
+        screen.blit(row1_label, row1_label.get_rect(center=(cx, 185)))
 
         pill_w = 260
         pill_h = 64
         gap = 26
         total_w = 3 * pill_w + 2 * gap
         start_x = cx - total_w // 2
-        y1 = 305
+        y1 = 250
 
         for i, (_key, label, selected) in enumerate(self.categories):
             x = start_x + i * (pill_w + gap)
@@ -154,15 +172,15 @@ class SetupMenu:
             warn = fonts["hud_small"].render(
                 "Select at least one event type", True, (245, 110, 110)
             )
-            screen.blit(warn, warn.get_rect(center=(cx, y1 + 62)))
+            screen.blit(warn, warn.get_rect(center=(cx, y1 + 56)))
 
         # Row 2: Lives vs Unlimited
         row2_label = fonts["hud"].render("Lives mode", True, (190, 195, 210))
-        screen.blit(row2_label, row2_label.get_rect(center=(cx, 430)))
+        screen.blit(row2_label, row2_label.get_rect(center=(cx, 355)))
 
         opt_w = 260
         opt_h = 64
-        y2 = 505
+        y2 = 415
         left_rect = pygame.Rect(cx - opt_w - 15, y2 - opt_h // 2, opt_w, opt_h)
         right_rect = pygame.Rect(cx + 15, y2 - opt_h // 2, opt_w, opt_h)
 
@@ -190,9 +208,41 @@ class SetupMenu:
             txt = fonts["hud"].render(label, True, text_color)
             screen.blit(txt, txt.get_rect(center=rect.center))
 
+        # Row 3: Difficulty
+        row3_label = fonts["hud"].render("Difficulty", True, (190, 195, 210))
+        screen.blit(row3_label, row3_label.get_rect(center=(cx, 495)))
+
+        d_w = 260
+        d_h = 64
+        d_gap = 26
+        d_total = 3 * d_w + 2 * d_gap
+        d_start_x = cx - d_total // 2
+        y3 = 555
+
+        for i, (_key, label, _mult, color_on) in enumerate(self.difficulties):
+            x = d_start_x + i * (d_w + d_gap)
+            rect = pygame.Rect(x, y3 - d_h // 2, d_w, d_h)
+            selected = self.difficulty_index == i
+            focused = self.row == 2 and self.difficulty_index == i
+
+            if selected:
+                bg = (48, 54, 68)
+                border = color_on
+                text_color = (245, 248, 255)
+            else:
+                bg = (36, 39, 48)
+                border = (170, 175, 190) if focused else (75, 80, 95)
+                text_color = (145, 150, 165)
+
+            pygame.draw.rect(screen, bg, rect, border_radius=32)
+            pygame.draw.rect(screen, border, rect, width=3 if focused else 2, border_radius=32)
+
+            txt = fonts["hud"].render(label, True, text_color)
+            screen.blit(txt, txt.get_rect(center=rect.center))
+
         hint = fonts["hud_small"].render(
             "Up/Down: row   Left/Right: navigate   Space: toggle   Enter: start   Esc: back",
             True,
             (140, 145, 160),
         )
-        screen.blit(hint, hint.get_rect(center=(cx, HEIGHT - 55)))
+        screen.blit(hint, hint.get_rect(center=(cx, HEIGHT - 40)))
