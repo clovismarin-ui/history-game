@@ -1,5 +1,8 @@
 import time
+import pygame
+
 from cards import WIDTH, HEIGHT, draw_hearts
+import scores
 
 
 def draw_hud(screen, game, fonts):
@@ -59,6 +62,17 @@ def draw_gameover(screen, game, fonts):
     )
     screen.blit(score_surf, score_surf.get_rect(center=(cx, cy - 5)))
 
+    # Best score for this run's configuration
+    best = scores.get_best(game.best_scores, game.mode, game.difficulty, game.unlimited)
+    if game.is_new_best:
+        best_text = f"NEW BEST!  Best: {best}"
+        best_color = (120, 225, 140)
+    else:
+        best_text = f"Best: {best}"
+        best_color = (180, 185, 200)
+    best_surf = fonts["hud"].render(best_text, True, best_color)
+    screen.blit(best_surf, best_surf.get_rect(center=(cx, cy + 35)))
+
     if game.mode == "classic":
         detail = f"Reached round {game.round_num}"
     elif game.mode == "compare":
@@ -66,7 +80,7 @@ def draw_gameover(screen, game, fonts):
     else:
         detail = f"{len(game.timeline)} events placed on the timeline"
     detail_surf = fonts["hud"].render(detail, True, (180, 185, 200))
-    screen.blit(detail_surf, detail_surf.get_rect(center=(cx, cy + 35)))
+    screen.blit(detail_surf, detail_surf.get_rect(center=(cx, cy + 75)))
 
     end_ts = game.run_end_time if game.run_end_time is not None else time.time()
     elapsed = max(0, int(end_ts - game.run_start_time))
@@ -82,16 +96,16 @@ def draw_gameover(screen, game, fonts):
     time_surf = fonts["hud_small"].render(
         f"Time played: {time_str}", True, (180, 185, 200)
     )
-    screen.blit(time_surf, time_surf.get_rect(center=(cx, cy + 75)))
+    screen.blit(time_surf, time_surf.get_rect(center=(cx, cy + 115)))
 
     diff_names = {"easy": "Easy", "normal": "Normal", "hard": "Hard"}
     diff_label = diff_names.get(getattr(game, "difficulty", "normal"), "Normal")
     diff_surf = fonts["hud_small"].render(
         f"Difficulty: {diff_label}", True, (180, 185, 200)
     )
-    screen.blit(diff_surf, diff_surf.get_rect(center=(cx, cy + 115)))
+    screen.blit(diff_surf, diff_surf.get_rect(center=(cx, cy + 155)))
 
     hint_surf = fonts["hud_small"].render(
         "R: Restart     Enter / M: Lobby Menu     Esc: Quit", True, (150, 155, 170)
     )
-    screen.blit(hint_surf, hint_surf.get_rect(center=(cx, cy + 165)))
+    screen.blit(hint_surf, hint_surf.get_rect(center=(cx, cy + 205)))

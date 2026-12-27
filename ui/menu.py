@@ -26,7 +26,14 @@ class Menu:
             return "compare"
         return None
 
-    def draw(self, screen, fonts):
+    @staticmethod
+    def _mode_best(mode: str, best_scores: dict) -> int:
+        prefix = mode + "_"
+        vals = [v for k, v in best_scores.items() if k.startswith(prefix)]
+        return max(vals) if vals else 0
+
+    def draw(self, screen, fonts, best_scores=None):
+        best_scores = best_scores or {}
         cx = WIDTH // 2
         title_surf = fonts["title"].render("History-Game", True, (235, 235, 240))
         screen.blit(title_surf, title_surf.get_rect(center=(cx, 160)))
@@ -36,18 +43,23 @@ class Menu:
         for i, (mode, key_letter, title, desc, color) in enumerate(self.options):
             y = start_y + i * spacing_y
             if i == self.selected:
-                highlight = pygame.Surface((520, 88), pygame.SRCALPHA)
+                highlight = pygame.Surface((520, 108), pygame.SRCALPHA)
                 pygame.draw.rect(
                     highlight, (255, 255, 255, 22), highlight.get_rect(), border_radius=14
                 )
-                screen.blit(highlight, highlight.get_rect(center=(cx, y + 8)))
-                rect = highlight.get_rect(center=(cx, y + 8))
+                screen.blit(highlight, highlight.get_rect(center=(cx, y + 10)))
+                rect = highlight.get_rect(center=(cx, y + 10))
                 pygame.draw.rect(screen, color, rect, width=2, border_radius=14)
 
             opt_surf = fonts["banner"].render(f"[{key_letter}]  {title}", True, color)
-            screen.blit(opt_surf, opt_surf.get_rect(center=(cx, y - 14)))
+            screen.blit(opt_surf, opt_surf.get_rect(center=(cx, y - 22)))
             desc_surf = fonts["hud_small"].render(desc, True, (175, 180, 195))
-            screen.blit(desc_surf, desc_surf.get_rect(center=(cx, y + 24)))
+            screen.blit(desc_surf, desc_surf.get_rect(center=(cx, y + 12)))
+
+            best = self._mode_best(mode, best_scores)
+            best_text = f"Best: {best}" if best > 0 else "Best: —"
+            best_surf = fonts["hud_small"].render(best_text, True, (130, 135, 150))
+            screen.blit(best_surf, best_surf.get_rect(center=(cx, y + 40)))
 
         hint = fonts["hud_small"].render(
             "Up/Down: select   Enter: start   or press A / B / C   Esc: quit",
@@ -66,10 +78,10 @@ class SetupMenu:
 
     def __init__(self, mode: str):
         self.mode = mode
-        self.row = 0  # 0 = categories, 1 = lives/unlimited, 2 = difficulty
+        self.row = 0
         self.cat_index = 0
-        self.life_index = 0  # 0 = lives, 1 = unlimited
-        self.difficulty_index = 1  # 0 = Easy, 1 = Normal, 2 = Hard
+        self.life_index = 0
+        self.difficulty_index = 1
 
         self.categories = [
             ["people", "Births / Deaths", True],
@@ -137,7 +149,6 @@ class SetupMenu:
         title_surf = fonts["title"].render(f"{mode_title} — Setup", True, (235, 235, 240))
         screen.blit(title_surf, title_surf.get_rect(center=(cx, 105)))
 
-        # Row 1: Event types
         row1_label = fonts["hud"].render("Types of events", True, (190, 195, 210))
         screen.blit(row1_label, row1_label.get_rect(center=(cx, 185)))
 
@@ -174,7 +185,6 @@ class SetupMenu:
             )
             screen.blit(warn, warn.get_rect(center=(cx, y1 + 56)))
 
-        # Row 2: Lives vs Unlimited
         row2_label = fonts["hud"].render("Lives mode", True, (190, 195, 210))
         screen.blit(row2_label, row2_label.get_rect(center=(cx, 355)))
 
@@ -208,7 +218,6 @@ class SetupMenu:
             txt = fonts["hud"].render(label, True, text_color)
             screen.blit(txt, txt.get_rect(center=rect.center))
 
-        # Row 3: Difficulty
         row3_label = fonts["hud"].render("Difficulty", True, (190, 195, 210))
         screen.blit(row3_label, row3_label.get_rect(center=(cx, 495)))
 

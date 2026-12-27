@@ -20,6 +20,7 @@ from ui import classic as ui_classic
 from ui import incremental as ui_incremental
 from ui import compare as ui_compare
 from ui import common as ui_common
+import scores
 
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -30,7 +31,6 @@ EVENT_GROUPS = {
     "general": os.path.join(DATA_DIR, "general.json"),
 }
 
-# Unified spacing rules (years) — independent of game mode.
 GAP_OLD = 250
 GAP_MID = 80
 GAP_RECENT = 30
@@ -108,8 +108,29 @@ class Game:
         self.run_start_time = time.time()
         self.run_end_time = None
 
+        # Best-score tracking
+        self.best_scores = scores.load_scores()
+        self.is_new_best = False
+
     def remaining_events(self):
         return [e for e in self.active_events if e.id not in self.used_ids]
+
+    def _game_over(self, victory: bool):
+        self.state = "GAME_OVER"
+        self.victory = victory
+        self.run_end_time = time.time()
+        updated = scores.update_best(
+            self.best_scores,
+            self.mode,
+            self.difficulty,
+            self.unlimited,
+            self.score,
+        )
+        if updated:
+            scores.save_scores(self.best_scores)
+            self.is_new_best = True
+        else:
+            self.is_new_best = False
 
     def start_new_run(
         self,
@@ -145,6 +166,7 @@ class Game:
         self.insert_index = 0
         self.run_start_time = time.time()
         self.run_end_time = None
+        self.is_new_best = False
 
         if mode == "classic":
             self.start_classic_round()
@@ -214,16 +236,14 @@ class Game:
         pool = self.remaining_events()
 
         if len(pool) < self.round_size:
-            self.state = "GAME_OVER"
-            self.victory = True
+            self._game_over(True)
             return
 
         chosen = self._pick_spaced_events(pool, self.round_size, self.score)
         if chosen is None:
             chosen = self._pick_distinct_year_events(pool, self.round_size)
             if chosen is None:
-                self.state = "GAME_OVER"
-                self.victory = True
+                self._game_over(True)
                 return
 
         for e in chosen:
@@ -250,8 +270,7 @@ class Game:
     def start_incremental_run(self):
         pool = self.remaining_events()
         if not pool:
-            self.state = "GAME_OVER"
-            self.victory = True
+            self._game_over(True)
             return
 
         first = random.choice(pool)
@@ -271,8 +290,7 @@ class Game:
                 break
 
         if candidate is None:
-            self.state = "GAME_OVER"
-            self.victory = True
+            self._game_over(True)
             return
 
         self.new_event = candidate
@@ -318,14 +336,12 @@ class Game:
     def start_compare_round(self):
         pool = self.remaining_events()
         if len(pool) < 2:
-            self.state = "GAME_OVER"
-            self.victory = True
+            self._game_over(True)
             return
 
         pair = self._pick_compare_pair(pool)
         if pair is None:
-            self.state = "GAME_OVER"
-            self.victory = True
+            self._game_over(True)
             return
 
         for e in pair:
@@ -493,8 +509,7 @@ class Game:
                 self.focus_index += 1
         elif key in (pygame.K_RETURN, pygame.K_KP_ENTER, pygame.K_SPACE):
             if not self.round_passed and not self.unlimited and self.hearts <= 0:
-                self.state = "GAME_OVER"
-                self.victory = False
+                self._game_over(False)
                 return
 
             if self.mode == "classic":
@@ -583,13 +598,10 @@ class Game:
         self.screen.fill(BG_COLOR)
 
         if self.state == "MENU":
-            self.menu.draw(self.screen, self.fonts)
+            self.menu.draw(self.screen, self.fonts, self.best_scores)
         elif self.state == "SETUP":
             self.setup_menu.draw(self.screen, self.fonts)
         else:
-            if self.state == "GAME_OVER" and self.run_end_time is None:
-                self.run_end_time = time.time()
-
             ui_common.draw_hud(self.screen, self, self.fonts)
 
             if self.state in ("GUESSING", "REVEALING"):
@@ -643,4 +655,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
